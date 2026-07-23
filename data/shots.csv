@@ -1,0 +1,1495 @@
+match_id,home_team,away_team,player,team,minute,x,y,body_part,shot_type,technique,under_pressure,first_time,outcome,statsbomb_xg,n_defenders_in_frame,goalkeeper_visible,goal
+3857276,Canada,Morocco,Mark Anthony Kaye,Canada,2,96.5,40.7,Left Foot,Open Play,Normal,True,True,Blocked,0.038882375,11,True,0
+3857276,Canada,Morocco,Hakim Ziyech,Morocco,3,83.9,45.0,Left Foot,Open Play,Lob,False,True,Goal,0.024477394,6,True,1
+3857276,Canada,Morocco,Abdelhamid Sabiri,Morocco,8,86.8,38.4,Right Foot,Free Kick,Normal,False,False,Blocked,0.02207015,11,True,0
+3857276,Canada,Morocco,Sofiane Boufal,Morocco,9,107.0,48.3,Left Foot,Open Play,Half Volley,False,False,Wayward,0.06158555,10,True,0
+3857276,Canada,Morocco,Tajon Buchanan,Canada,14,113.3,34.9,Right Foot,Open Play,Half Volley,False,True,Off T,0.27914461,7,True,0
+3857276,Canada,Morocco,Hakim Ziyech,Morocco,15,97.5,54.0,Left Foot,Open Play,Normal,False,False,Off T,0.022624016,8,True,0
+3857276,Canada,Morocco,Youssef En-Nesyri,Morocco,22,107.6,53.2,Right Foot,Open Play,Half Volley,False,False,Goal,0.10405799,4,True,1
+3857276,Canada,Morocco,Abdelhamid Sabiri,Morocco,32,107.9,34.2,Right Foot,Open Play,Normal,False,True,Blocked,0.09711841,8,True,0
+3857276,Canada,Morocco,Youssef En-Nesyri,Morocco,47,106.8,46.7,Right Foot,Open Play,Volley,False,True,Wayward,0.094470315,10,True,0
+3857276,Canada,Morocco,Alphonso Davies,Canada,57,105.1,41.2,Left Foot,Open Play,Volley,False,True,Off T,0.051903803,6,True,0
+3857276,Canada,Morocco,Atiba Hutchinson,Canada,70,112.2,37.7,Head,Open Play,Normal,True,False,Post,0.086874224,11,True,0
+3857276,Canada,Morocco,Alistair Johnston,Canada,70,118.8,41.6,Head,Open Play,Normal,True,False,Off T,0.638813,9,True,0
+3857271,England,Iran,Harry Maguire,England,7,115.4,29.4,Left Foot,Open Play,Half Volley,False,True,Off T,0.23307544,11,True,0
+3857271,England,Iran,Bukayo Saka,England,26,101.1,55.3,Left Foot,Open Play,Normal,False,False,Saved,0.028282227,10,True,0
+3857271,England,Iran,Mason Mount,England,29,113.4,49.1,Right Foot,Open Play,Normal,False,True,Off T,0.06697492,10,True,0
+3857271,England,Iran,Harry Maguire,England,31,110.5,40.7,Head,Open Play,Normal,True,False,Post,0.06988547,11,True,0
+3857271,England,Iran,Jude Bellingham,England,34,112.0,38.0,Head,Open Play,Normal,True,False,Goal,0.08285139,9,True,1
+3857271,England,Iran,Bukayo Saka,England,42,104.1,38.5,Left Foot,Open Play,Half Volley,False,True,Goal,0.061030492,11,True,1
+3857271,England,Iran,Raheem Sterling,England,45,111.0,42.8,Right Foot,Open Play,Volley,False,True,Goal,0.1885282,7,True,1
+3857271,England,Iran,Alireza Jahanbakhsh,Iran,55,106.4,48.8,Right Foot,Open Play,Volley,False,True,Off T,0.11232807,7,True,0
+3857271,England,Iran,Kieran Trippier,England,50,93.9,27.7,Right Foot,Free Kick,Normal,False,False,Blocked,0.042866398,11,True,0
+3857271,England,Iran,Luke Shaw,England,58,97.9,25.1,Left Foot,Open Play,Normal,False,True,Blocked,0.021548782,9,True,0
+3857271,England,Iran,Saeid Ezatolahi Afagh,Iran,60,83.8,35.5,Right Foot,Open Play,Normal,False,False,Off T,0.0065368367,10,True,0
+3857271,England,Iran,Bukayo Saka,England,61,105.3,46.3,Left Foot,Open Play,Normal,False,False,Goal,0.080026746,8,True,1
+3857271,England,Iran,Mehdi Taremi,Iran,64,109.7,48.0,Right Foot,Open Play,Normal,True,True,Goal,0.065701395,10,True,1
+3857271,England,Iran,Mehdi Torabi,Iran,69,103.5,32.3,Right Foot,Open Play,Normal,False,False,Blocked,0.045791544,9,True,0
+3857271,England,Iran,Ahmad Nourollahi,Iran,69,97.8,34.8,Left Foot,Open Play,Volley,False,True,Off T,0.028478073,9,True,0
+3857271,England,Iran,Marcus Rashford,England,70,109.7,47.7,Left Foot,Open Play,Normal,False,False,Goal,0.40810898,7,True,1
+3857271,England,Iran,Mehdi Taremi,Iran,76,105.1,54.6,Right Foot,Open Play,Half Volley,True,True,Off T,0.06202265,3,True,0
+3857271,England,Iran,Marcus Rashford,England,83,108.6,50.7,Left Foot,Open Play,Normal,False,False,Blocked,0.0776978,9,True,0
+3857271,England,Iran,Jack Grealish,England,89,112.0,39.9,Right Foot,Open Play,Normal,False,True,Goal,0.6262809,4,True,1
+3857271,England,Iran,Sardar Azmoun,Iran,97,110.9,30.5,Right Foot,Open Play,Normal,False,False,Saved to Post,0.35130003,4,True,0
+3857271,England,Iran,Mehdi Taremi,Iran,102,108.0,40.0,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3857296,Croatia,Belgium,Ivan Perišić,Croatia,0,102.9,23.8,Right Foot,Open Play,Half Volley,False,False,Off T,0.03397081,9,True,0
+3857296,Croatia,Belgium,Yannick Ferreira Carrasco,Belgium,9,105.3,27.8,Right Foot,Open Play,Normal,False,False,Blocked,0.05519996,10,True,0
+3857296,Croatia,Belgium,Yannick Ferreira Carrasco,Belgium,10,117.0,29.2,Right Foot,Open Play,Normal,False,False,Blocked,0.020840297,8,True,0
+3857296,Croatia,Belgium,Dries Mertens,Belgium,12,105.2,33.9,Right Foot,Open Play,Normal,True,True,Off T,0.1934709,7,True,0
+3857296,Croatia,Belgium,Axel Witsel,Belgium,24,92.7,34.9,Right Foot,Open Play,Normal,False,False,Blocked,0.025340356,10,True,0
+3857296,Croatia,Belgium,Marcelo Brozović,Croatia,32,99.8,36.6,Left Foot,Open Play,Normal,False,False,Blocked,0.054300383,10,True,0
+3857296,Croatia,Belgium,Marko Livaja,Croatia,32,112.2,42.5,Head,Open Play,Normal,True,False,Off T,0.104244776,9,True,0
+3857296,Croatia,Belgium,Dries Mertens,Belgium,41,116.9,49.2,Left Foot,Open Play,Volley,False,True,Wayward,0.108029366,10,True,0
+3857296,Croatia,Belgium,Borna Sosa,Croatia,44,94.9,25.7,Left Foot,Open Play,Normal,False,False,Off T,0.024362085,11,True,0
+3857296,Croatia,Belgium,Ivan Perišić,Croatia,48,108.5,38.0,Head,Open Play,Normal,False,False,Wayward,0.08771692,9,True,0
+3857296,Croatia,Belgium,Josip Juranović,Croatia,48,103.1,51.5,Right Foot,Open Play,Volley,False,True,Off T,0.041306578,10,True,0
+3857296,Croatia,Belgium,Yannick Ferreira Carrasco,Belgium,47,100.9,28.3,Left Foot,Open Play,Half Volley,False,True,Wayward,0.026916144,11,True,0
+3857296,Croatia,Belgium,Romelu Lukaku Menama,Belgium,48,117.5,34.2,Head,Open Play,Normal,True,False,Saved,0.1189759,11,True,0
+3857296,Croatia,Belgium,Mateo Kovačić,Croatia,49,103.9,29.2,Right Foot,Open Play,Normal,False,False,Saved,0.07960723,10,True,0
+3857296,Croatia,Belgium,Borna Sosa,Croatia,49,94.7,35.3,Left Foot,Open Play,Half Volley,False,False,Off T,0.024012579,11,True,0
+3857296,Croatia,Belgium,Kevin De Bruyne,Belgium,50,100.9,32.5,Left Foot,Open Play,Normal,True,False,Off T,0.048855886,9,True,0
+3857296,Croatia,Belgium,Marcelo Brozović,Croatia,53,100.6,37.7,Left Foot,Open Play,Normal,True,True,Saved,0.10219261,10,True,0
+3857296,Croatia,Belgium,Luka Modrić,Croatia,53,105.6,52.9,Left Foot,Open Play,Normal,True,False,Saved,0.071706615,9,True,0
+3857296,Croatia,Belgium,Yannick Ferreira Carrasco,Belgium,59,112.8,36.3,Right Foot,Open Play,Normal,False,False,Blocked,0.09935363,7,True,0
+3857296,Croatia,Belgium,Romelu Lukaku Menama,Belgium,59,110.7,45.1,Right Foot,Open Play,Normal,True,True,Post,0.19960539,7,True,0
+3857296,Croatia,Belgium,Romelu Lukaku Menama,Belgium,61,113.1,42.1,Head,Open Play,Normal,False,False,Off T,0.30245224,8,True,0
+3857296,Croatia,Belgium,Luka Modrić,Croatia,67,106.7,39.0,Right Foot,Open Play,Half Volley,False,False,Saved,0.07160131,9,True,0
+3857296,Croatia,Belgium,Kevin De Bruyne,Belgium,68,111.9,60.4,Right Foot,Open Play,Normal,True,True,Saved,0.0061408128,9,True,0
+3857296,Croatia,Belgium,Jan Vertonghen,Belgium,77,112.6,36.5,Head,Open Play,Normal,True,False,Blocked,0.07045005,11,True,0
+3857296,Croatia,Belgium,Thomas Meunier,Belgium,86,110.5,53.1,Right Foot,Open Play,Volley,False,True,Blocked,0.04308796,9,True,0
+3857296,Croatia,Belgium,Romelu Lukaku Menama,Belgium,86,115.5,43.8,Left Foot,Open Play,Half Volley,False,False,Off T,0.4909717,9,True,0
+3857296,Croatia,Belgium,Romelu Lukaku Menama,Belgium,89,117.4,37.3,Other,Open Play,Normal,False,False,Saved,0.5721495,10,True,0
+3857274,Netherlands,Ecuador,Cody Mathès Gakpo,Netherlands,5,100.6,31.0,Left Foot,Open Play,Normal,False,False,Goal,0.059259485,8,True,1
+3857274,Netherlands,Ecuador,Enner Remberto Valencia Lastra,Ecuador,10,107.0,30.0,Left Foot,Open Play,Half Volley,False,True,Blocked,0.062208217,9,True,0
+3857274,Netherlands,Ecuador,Moisés Isaac Caicedo Corozo,Ecuador,23,94.8,37.9,Right Foot,Open Play,Normal,False,False,Blocked,0.030668529,8,True,0
+3857274,Netherlands,Ecuador,Michael Steveen Estrada Martínez,Ecuador,26,112.1,34.6,Left Foot,Open Play,Backheel,False,True,Wayward,0.069653474,9,True,0
+3857274,Netherlands,Ecuador,Enner Remberto Valencia Lastra,Ecuador,31,100.6,23.5,Right Foot,Open Play,Normal,False,False,Saved,0.029882463,7,True,0
+3857274,Netherlands,Ecuador,Enner Remberto Valencia Lastra,Ecuador,46,110.2,47.9,Head,Open Play,Normal,True,False,Blocked,0.024015462,11,True,0
+3857274,Netherlands,Ecuador,Angelo Smit Preciado Quiñónez,Ecuador,47,100.6,54.0,Right Foot,Open Play,Half Volley,True,True,Blocked,0.022953799,11,True,0
+3857274,Netherlands,Ecuador,Pervis Josué Estupiñán Tenorio,Ecuador,47,112.0,44.1,Left Foot,Open Play,Half Volley,False,False,Wayward,0.18923391,11,True,0
+3857274,Netherlands,Ecuador,Pervis Josué Estupiñán Tenorio,Ecuador,48,105.8,28.7,Left Foot,Open Play,Normal,False,False,Saved,0.08083876,6,True,0
+3857274,Netherlands,Ecuador,Enner Remberto Valencia Lastra,Ecuador,48,116.0,38.1,Right Foot,Open Play,Half Volley,False,True,Goal,0.790909,6,True,1
+3857274,Netherlands,Ecuador,Enner Remberto Valencia Lastra,Ecuador,58,102.0,37.5,Right Foot,Open Play,Normal,False,True,Blocked,0.09564507,8,True,0
+3857274,Netherlands,Ecuador,Gonzalo Jordy Plata Jiménez,Ecuador,58,104.2,52.6,Left Foot,Open Play,Normal,False,False,Post,0.046335444,9,True,0
+3857274,Netherlands,Ecuador,Michael Steveen Estrada Martínez,Ecuador,63,105.1,38.0,Left Foot,Open Play,Normal,True,True,Wayward,0.13418972,8,True,0
+3857274,Netherlands,Ecuador,Teun Koopmeiners,Netherlands,65,96.5,40.9,Left Foot,Open Play,Normal,False,True,Off T,0.04520454,9,True,0
+3857274,Netherlands,Ecuador,Moisés Isaac Caicedo Corozo,Ecuador,72,103.2,29.4,Right Foot,Open Play,Half Volley,True,False,Blocked,0.03323832,10,True,0
+3857274,Netherlands,Ecuador,Angelo Smit Preciado Quiñónez,Ecuador,80,95.3,57.9,Right Foot,Open Play,Half Volley,False,True,Off T,0.007451811,11,True,0
+3857274,Netherlands,Ecuador,Angelo Smit Preciado Quiñónez,Ecuador,91,98.9,38.2,Head,Open Play,Normal,False,False,Saved,0.033830326,9,True,0
+3857255,Japan,Spain,Sergio Busquets i Burgos,Spain,6,97.0,46.1,Left Foot,Open Play,Normal,False,False,Off T,0.03268242,10,True,0
+3857255,Japan,Spain,Junya Ito,Japan,7,114.0,53.5,Right Foot,Open Play,Normal,False,False,Off T,0.04214545,9,True,0
+3857255,Japan,Spain,Álvaro Borja Morata Martín,Spain,8,109.9,35.6,Head,Open Play,Normal,False,False,Saved,0.06376064,11,True,0
+3857255,Japan,Spain,Álvaro Borja Morata Martín,Spain,11,115.3,38.3,Head,Open Play,Normal,True,False,Goal,0.33106714,11,True,1
+3857255,Japan,Spain,Álvaro Borja Morata Martín,Spain,22,104.7,51.6,Right Foot,Open Play,Normal,False,True,Saved,0.10093839,7,True,0
+3857255,Japan,Spain,Daichi Kamada,Japan,35,107.0,54.5,Right Foot,Open Play,Normal,False,False,Blocked,0.03356069,9,True,0
+3857255,Japan,Spain,Daniel Olmo Carvajal,Spain,41,102.8,35.2,Right Foot,Open Play,Normal,False,False,Blocked,0.10385344,9,True,0
+3857255,Japan,Spain,Ritsu Doan,Japan,47,100.5,55.8,Left Foot,Open Play,Normal,False,False,Goal,0.027777622,8,True,1
+3857255,Japan,Spain,Ao Tanaka,Japan,50,118.7,40.2,Other,Open Play,Normal,False,False,Goal,0.87261814,9,True,1
+3857255,Japan,Spain,Takuma Asano,Japan,69,100.5,36.3,Right Foot,Open Play,Normal,False,True,Off T,0.13121767,6,True,0
+3857255,Japan,Spain,Marco Asensio Willemsen,Spain,73,104.8,23.5,Left Foot,Open Play,Normal,False,False,Blocked,0.016301522,11,True,0
+3857255,Japan,Spain,Daniel Olmo Carvajal,Spain,79,86.3,46.3,Right Foot,Open Play,Normal,False,False,Blocked,0.01649772,11,True,0
+3857255,Japan,Spain,Ko Itakura,Japan,82,104.0,39.0,Head,Open Play,Normal,False,False,Saved,0.0504811,11,True,0
+3857255,Japan,Spain,Marco Asensio Willemsen,Spain,84,96.8,52.1,Left Foot,Open Play,Normal,False,False,Blocked,0.02842248,11,True,0
+3857255,Japan,Spain,Jordi Alba Ramos,Spain,88,97.9,27.0,Right Foot,Open Play,Normal,False,False,Blocked,0.0241939,11,True,0
+3857255,Japan,Spain,Marco Asensio Willemsen,Spain,88,94.8,61.9,Left Foot,Open Play,Normal,False,False,Saved,0.007735879,11,True,0
+3857255,Japan,Spain,Daniel Olmo Carvajal,Spain,89,111.0,52.0,Right Foot,Open Play,Normal,False,True,Saved,0.12373556,10,True,0
+3857255,Japan,Spain,Daniel Olmo Carvajal,Spain,95,94.2,57.0,Right Foot,Open Play,Normal,False,False,Off T,0.008523117,11,True,0
+3857272,England,United States,Harry Kane,England,9,108.9,42.6,Right Foot,Open Play,Normal,False,True,Blocked,0.10607713,8,True,0
+3857272,England,United States,John Stones,England,9,109.2,38.6,Head,Open Play,Normal,True,False,Wayward,0.04222343,11,True,0
+3857272,England,United States,Mason Mount,England,10,94.2,27.2,Right Foot,Open Play,Normal,False,True,Off T,0.019677445,11,True,0
+3857272,England,United States,Haji Wright,United States,16,108.1,43.9,Head,Open Play,Normal,True,False,Off T,0.048006557,9,True,0
+3857272,England,United States,Weston McKennie,United States,25,110.5,39.5,Right Foot,Open Play,Half Volley,False,True,Off T,0.18268152,10,True,0
+3857272,England,United States,Yunus Dimoara Musah,United States,28,93.0,25.1,Right Foot,Open Play,Normal,False,False,Saved,0.016826272,10,True,0
+3857272,England,United States,Christian Pulisic,United States,32,106.4,24.4,Left Foot,Open Play,Normal,False,False,Post,0.023374733,9,True,0
+3857272,England,United States,Sergino Dest,United States,40,108.6,51.2,Left Foot,Open Play,Normal,False,False,Blocked,0.056137927,6,True,0
+3857272,England,United States,Christian Pulisic,United States,42,110.0,42.8,Head,Open Play,Normal,True,False,Off T,0.05394238,10,True,0
+3857272,England,United States,Bukayo Saka,England,44,113.2,36.1,Left Foot,Open Play,Normal,True,True,Off T,0.08680134,9,True,0
+3857272,England,United States,Mason Mount,England,45,100.1,32.9,Right Foot,Open Play,Normal,False,True,Saved,0.0710417,7,True,0
+3857272,England,United States,Haji Wright,United States,48,106.5,28.3,Right Foot,Open Play,Normal,False,False,Blocked,0.0422633,8,True,0
+3857272,England,United States,Weston McKennie,United States,48,99.2,53.9,Right Foot,Open Play,Normal,False,False,Off T,0.032319076,9,True,0
+3857272,England,United States,Christian Pulisic,United States,57,98.8,24.7,Right Foot,Open Play,Normal,False,False,Blocked,0.025169194,7,True,0
+3857272,England,United States,Christian Pulisic,United States,61,95.3,40.1,Left Foot,Open Play,Normal,False,False,Blocked,0.033566043,10,True,0
+3857272,England,United States,Marcus Rashford,England,86,105.3,20.7,Right Foot,Open Play,Normal,False,False,Saved,0.009332121,11,True,0
+3857272,England,United States,Harry Maguire,England,90,109.9,37.5,Head,Open Play,Normal,True,False,Saved,0.05556727,11,True,0
+3857272,England,United States,Harry Kane,England,92,111.2,40.8,Head,Open Play,Normal,True,False,Off T,0.06991791,11,True,0
+3857278,Iran,United States,Yunus Dimoara Musah,United States,8,100.5,38.2,Left Foot,Open Play,Volley,False,False,Off T,0.045798708,10,True,0
+3857278,Iran,United States,Christian Pulisic,United States,10,110.1,35.6,Head,Open Play,Normal,True,False,Saved,0.080380306,9,True,0
+3857278,Iran,United States,Joshua Sargent,United States,27,99.0,32.1,Right Foot,Open Play,Normal,False,False,Blocked,0.040954046,10,True,0
+3857278,Iran,United States,Timothy Weah,United States,27,109.7,35.9,Head,Open Play,Normal,False,False,Saved,0.12157792,9,True,0
+3857278,Iran,United States,Sergino Dest,United States,29,101.3,48.2,Left Foot,Open Play,Normal,False,False,Blocked,0.05512647,9,True,0
+3857278,Iran,United States,Timothy Weah,United States,32,108.7,54.1,Right Foot,Open Play,Normal,False,True,Off T,0.04585104,10,True,0
+3857278,Iran,United States,Sergino Dest,United States,36,102.0,50.5,Right Foot,Open Play,Normal,False,True,Blocked,0.043695714,10,True,0
+3857278,Iran,United States,Christian Pulisic,United States,37,115.1,38.7,Right Foot,Open Play,Half Volley,False,True,Goal,0.5303789,9,True,1
+3857278,Iran,United States,Joshua Sargent,United States,41,114.2,56.9,Right Foot,Open Play,Half Volley,False,False,Wayward,0.011004616,8,True,0
+3857278,Iran,United States,Joshua Sargent,United States,46,110.0,25.2,Left Foot,Open Play,Normal,False,True,Saved,0.05674209,8,True,0
+3857278,Iran,United States,Saman Ghoddos,Iran,51,114.1,38.7,Head,Open Play,Diving Header,True,False,Off T,0.39133456,7,True,0
+3857278,Iran,United States,Yunus Dimoara Musah,United States,68,97.0,43.3,Right Foot,Free Kick,Normal,False,False,Off T,0.080397844,11,True,0
+3857278,Iran,United States,Saeid Ezatolahi Afagh,Iran,69,90.8,21.8,Right Foot,Open Play,Normal,False,False,Off T,0.006830182,10,True,0
+3857278,Iran,United States,Morteza Pouraliganji,Iran,92,111.0,35.6,Head,Open Play,Diving Header,True,False,Off T,0.21722858,11,True,0
+3857278,Iran,United States,Mehdi Taremi,Iran,97,111.1,39.5,Left Foot,Open Play,Volley,False,True,Saved,0.30539662,7,True,0
+3857278,Iran,United States,Haji Wright,United States,99,105.1,23.9,Left Foot,Open Play,Normal,False,True,Saved,0.057746947,6,True,0
+3857277,Morocco,Croatia,Noussair Mazraoui,Morocco,6,96.9,32.0,Right Foot,Open Play,Half Volley,True,False,Blocked,0.026111592,10,True,0
+3857277,Morocco,Croatia,Hakim Ziyech,Morocco,12,101.9,43.3,Left Foot,Open Play,Normal,False,False,Blocked,0.052363984,9,True,0
+3857277,Morocco,Croatia,Ivan Perišić,Croatia,16,82.9,33.6,Left Foot,Open Play,Normal,False,False,Off T,0.00976612,7,True,0
+3857277,Morocco,Croatia,Sofiane Boufal,Morocco,18,96.7,46.7,Left Foot,Open Play,Normal,False,False,Blocked,0.04188839,9,True,0
+3857277,Morocco,Croatia,Hakim Ziyech,Morocco,20,94.5,37.4,Left Foot,Free Kick,Normal,False,False,Blocked,0.06625415,11,True,0
+3857277,Morocco,Croatia,Youssef En-Nesyri,Morocco,24,117.8,31.5,Left Foot,Open Play,Half Volley,True,False,Blocked,0.03416934,7,True,0
+3857277,Morocco,Croatia,Nikola Vlašić,Croatia,45,114.7,35.7,Right Foot,Open Play,Normal,False,True,Saved,0.44776994,8,True,0
+3857277,Morocco,Croatia,Nikola Vlašić,Croatia,46,105.2,33.9,Right Foot,Open Play,Half Volley,False,True,Blocked,0.06879163,9,True,0
+3857277,Morocco,Croatia,Luka Modrić,Croatia,46,98.8,39.3,Left Foot,Open Play,Normal,False,True,Off T,0.073204115,9,True,0
+3857277,Morocco,Croatia,Sofiane Boufal,Morocco,50,94.0,38.6,Left Foot,Open Play,Normal,False,False,Blocked,0.042848527,8,True,0
+3857277,Morocco,Croatia,Noussair Mazraoui,Morocco,50,115.3,29.2,Head,Open Play,Diving Header,True,False,Saved,0.07962643,8,True,0
+3857277,Morocco,Croatia,Dejan Lovren,Croatia,51,112.7,38.8,Left Foot,Open Play,Normal,False,True,Blocked,0.2503287,9,True,0
+3857277,Morocco,Croatia,Achraf Hakimi Mouh,Morocco,64,88.5,31.5,Right Foot,Open Play,Normal,False,True,Saved,0.019376563,11,True,0
+3857273,Wales,Iran,Neco Williams,Wales,2,99.5,23.0,Right Foot,Open Play,Normal,True,False,Off T,0.023614733,8,True,0
+3857273,Wales,Iran,Sardar Azmoun,Iran,6,97.2,31.2,Right Foot,Open Play,Normal,False,False,Saved,0.035244513,8,True,0
+3857273,Wales,Iran,Kieffer Roberto Francisco Moore,Wales,11,111.6,44.5,Right Foot,Open Play,Volley,False,True,Saved,0.12850787,9,True,0
+3857273,Wales,Iran,Ahmad Nourollahi,Iran,19,95.5,34.0,Right Foot,Open Play,Normal,False,False,Blocked,0.017788952,9,True,0
+3857273,Wales,Iran,Sardar Azmoun,Iran,22,109.6,34.7,Head,Open Play,Normal,True,False,Off T,0.07202582,11,True,0
+3857273,Wales,Iran,Gareth Frank Bale,Wales,28,88.9,36.5,Left Foot,Open Play,Volley,False,True,Saved,0.02170084,9,True,0
+3857273,Wales,Iran,Harry Wilson,Wales,41,105.5,25.4,Left Foot,Open Play,Normal,False,True,Blocked,0.030164797,8,True,0
+3857273,Wales,Iran,Mehdi Taremi,Iran,48,105.7,38.8,Left Foot,Open Play,Normal,False,True,Wayward,0.08566745,11,True,0
+3857273,Wales,Iran,Ahmad Nourollahi,Iran,49,86.4,48.2,Right Foot,Open Play,Half Volley,False,False,Saved,0.011584845,11,True,0
+3857273,Wales,Iran,Sardar Azmoun,Iran,50,110.0,49.7,Right Foot,Open Play,Normal,True,False,Post,0.28799564,5,True,0
+3857273,Wales,Iran,Ali Gholizadeh,Iran,51,97.2,48.0,Left Foot,Open Play,Normal,False,False,Post,0.04282673,10,True,0
+3857273,Wales,Iran,Sardar Azmoun,Iran,51,111.0,36.2,Head,Open Play,Normal,False,False,Saved,0.21401532,9,True,0
+3857273,Wales,Iran,Kieffer Roberto Francisco Moore,Wales,52,114.4,39.9,Head,Open Play,Normal,False,False,Off T,0.22100283,9,True,0
+3857273,Wales,Iran,Ehsan Hajsafi,Iran,55,104.6,33.1,Left Foot,Open Play,Half Volley,False,True,Blocked,0.068153165,10,True,0
+3857273,Wales,Iran,Mehdi Taremi,Iran,63,107.1,29.4,Right Foot,Open Play,Normal,True,False,Blocked,0.075855605,6,True,0
+3857273,Wales,Iran,Ahmad Nourollahi,Iran,69,90.5,45.6,Right Foot,Open Play,Normal,True,True,Blocked,0.015279148,8,True,0
+3857273,Wales,Iran,Morteza Pouraliganji,Iran,71,100.8,38.5,Left Foot,Open Play,Half Volley,False,True,Blocked,0.05160931,10,True,0
+3857273,Wales,Iran,Saeid Ezatolahi Afagh,Iran,72,99.5,49.3,Right Foot,Open Play,Normal,False,False,Saved,0.047915842,7,True,0
+3857273,Wales,Iran,Ahmad Nourollahi,Iran,74,85.8,53.5,Right Foot,Open Play,Normal,False,False,Blocked,0.0072957636,11,True,0
+3857273,Wales,Iran,Aaron Ramsey,Wales,82,104.0,53.9,Right Foot,Open Play,Volley,False,True,Wayward,0.025361432,9,True,0
+3857273,Wales,Iran,Neco Williams,Wales,82,98.6,51.1,Right Foot,Open Play,Normal,False,True,Blocked,0.031851415,10,True,0
+3857273,Wales,Iran,Ben Davies,Wales,82,101.7,30.8,Left Foot,Open Play,Normal,False,True,Saved,0.053537875,10,True,0
+3857273,Wales,Iran,Karim Ansarifard,Iran,87,99.5,36.2,Right Foot,Open Play,Normal,False,True,Blocked,0.06399969,8,True,0
+3857273,Wales,Iran,Mehdi Torabi,Iran,87,99.1,39.0,Right Foot,Open Play,Normal,False,False,Off T,0.051057886,8,True,0
+3857273,Wales,Iran,Neco Williams,Wales,95,89.9,45.0,Right Foot,Open Play,Normal,False,True,Wayward,0.020104993,11,True,0
+3857273,Wales,Iran,Brennan Johnson,Wales,95,114.4,52.4,Right Foot,Open Play,Half Volley,True,False,Saved Off Target,0.059788406,8,True,0
+3857273,Wales,Iran,Ramin Rezaeian,Iran,95,98.3,52.1,Right Foot,Open Play,Normal,False,False,Blocked,0.031046849,6,True,0
+3857273,Wales,Iran,Alireza Jahanbakhsh,Iran,96,99.2,46.5,Right Foot,Open Play,Normal,False,False,Blocked,0.031239294,7,True,0
+3857273,Wales,Iran,Alireza Jahanbakhsh,Iran,97,91.4,24.9,Right Foot,Open Play,Normal,False,False,Blocked,0.011336825,8,True,0
+3857273,Wales,Iran,Roozbeh Cheshmi,Iran,97,95.1,37.5,Right Foot,Open Play,Normal,False,False,Goal,0.03268815,8,True,1
+3857273,Wales,Iran,Ramin Rezaeian,Iran,100,104.8,45.3,Right Foot,Open Play,Lob,False,False,Goal,0.19933115,3,True,1
+3857275,Tunisia,France,Kingsley Coman,France,24,112.3,29.9,Left Foot,Open Play,Normal,False,False,Off T,0.08786314,8,True,0
+3857275,Tunisia,France,Anis Ben Slimane,Tunisia,29,110.9,41.0,Head,Open Play,Normal,False,False,Saved,0.1007914,10,True,0
+3857275,Tunisia,France,Wahbi Khazri,Tunisia,34,95.1,52.3,Left Foot,Open Play,Half Volley,False,False,Saved,0.016592033,10,True,0
+3857275,Tunisia,France,Youssouf Fofana,France,46,99.9,53.4,Right Foot,Open Play,Normal,False,False,Blocked,0.041162748,9,True,0
+3857275,Tunisia,France,Wahbi Khazri,Tunisia,46,97.9,19.8,Right Foot,Open Play,Normal,False,False,Off T,0.010898009,9,True,0
+3857275,Tunisia,France,Aïssa Bilal Laïdouni,Tunisia,51,114.8,22.4,Right Foot,Open Play,Normal,False,False,Off T,0.013856714,8,True,0
+3857275,Tunisia,France,Wahbi Khazri,Tunisia,57,103.3,37.8,Left Foot,Open Play,Normal,True,False,Goal,0.15620883,6,True,1
+3857275,Tunisia,France,Axel Disasi,France,79,111.3,41.5,Head,Open Play,Normal,True,False,Blocked,0.061025612,11,True,0
+3857275,Tunisia,France,Adrien Rabiot,France,81,113.8,47.7,Right Foot,Open Play,Volley,False,True,Wayward,0.080746524,11,True,0
+3857275,Tunisia,France,Ousmane Dembélé,France,81,95.9,53.5,Right Foot,Open Play,Normal,False,False,Saved,0.020325886,11,True,0
+3857275,Tunisia,France,Adrien Rabiot,France,84,108.7,29.1,Left Foot,Open Play,Volley,False,False,Wayward,0.06369618,10,True,0
+3857275,Tunisia,France,Kylian Mbappé Lottin,France,88,116.8,24.7,Right Foot,Open Play,Normal,False,False,Saved,0.01194291,10,True,0
+3857275,Tunisia,France,Randal Kolo Muani,France,89,96.4,37.1,Right Foot,Open Play,Normal,False,False,Blocked,0.041042205,11,True,0
+3857275,Tunisia,France,Kylian Mbappé Lottin,France,92,95.6,30.2,Right Foot,Free Kick,Normal,False,False,Blocked,0.06416701,11,True,0
+3857275,Tunisia,France,Kylian Mbappé Lottin,France,92,87.6,15.0,Right Foot,Open Play,Normal,False,False,Saved,0.005017159,11,True,0
+3857261,Wales,England,Marcus Rashford,England,9,104.0,39.5,Right Foot,Open Play,Normal,False,True,Saved,0.28441095,6,True,0
+3857261,Wales,England,Phil Foden,England,14,97.4,54.6,Left Foot,Open Play,Normal,False,False,Off T,0.02354375,11,True,0
+3857261,Wales,England,Harry Maguire,England,17,120.0,54.6,Head,Open Play,Normal,True,False,Off T,0.01084097,11,True,0
+3857261,Wales,England,Marcus Rashford,England,23,98.2,19.5,Right Foot,Open Play,Normal,False,False,Blocked,0.010357286,11,True,0
+3857261,Wales,England,Phil Foden,England,37,105.5,47.4,Left Foot,Open Play,Normal,False,False,Off T,0.05725451,9,True,0
+3857261,Wales,England,Joe Allen,Wales,38,94.1,47.0,Right Foot,Open Play,Normal,False,True,Blocked,0.022615774,11,True,0
+3857261,Wales,England,Marcus Rashford,England,38,108.4,35.0,Right Foot,Open Play,Overhead Kick,False,True,Off T,0.081256144,9,True,0
+3857261,Wales,England,Harry Kane,England,43,101.5,35.7,Left Foot,Open Play,Normal,False,True,Blocked,0.028181294,10,True,0
+3857261,Wales,England,Harry Kane,England,47,101.2,27.6,Right Foot,Open Play,Normal,False,False,Blocked,0.030065771,10,True,0
+3857261,Wales,England,John Stones,England,47,112.8,55.4,Head,Open Play,Normal,True,False,Saved,0.006450981,11,True,0
+3857261,Wales,England,Joe Allen,Wales,49,100.7,51.3,Left Foot,Open Play,Normal,False,False,Off T,0.04109325,11,True,0
+3857261,Wales,England,Marcus Rashford,England,49,96.1,29.3,Right Foot,Free Kick,Normal,False,False,Goal,0.05780817,11,True,1
+3857261,Wales,England,Phil Foden,England,50,114.5,34.1,Left Foot,Open Play,Normal,False,True,Goal,0.44030064,6,True,1
+3857261,Wales,England,Kieffer Roberto Francisco Moore,Wales,55,90.1,22.3,Right Foot,Open Play,Normal,False,False,Saved,0.00753591,10,True,0
+3857261,Wales,England,Marcus Rashford,England,67,109.9,50.3,Left Foot,Open Play,Normal,False,False,Goal,0.096602984,7,True,1
+3857261,Wales,England,Marcus Rashford,England,71,110.3,52.4,Right Foot,Open Play,Normal,False,True,Saved,0.13184288,7,True,0
+3857261,Wales,England,Brennan Johnson,Wales,72,104.5,57.3,Right Foot,Open Play,Normal,False,False,Blocked,0.02192258,7,True,0
+3857261,Wales,England,Jude Bellingham,England,76,104.3,32.8,Right Foot,Open Play,Normal,False,True,Saved,0.25030845,5,True,0
+3857261,Wales,England,Jude Bellingham,England,76,112.7,29.3,Left Foot,Open Play,Normal,False,True,Wayward,0.24362406,7,True,0
+3857261,Wales,England,Phil Foden,England,76,116.1,39.5,Left Foot,Open Play,Half Volley,False,True,Off T,0.6100251,7,True,0
+3857261,Wales,England,Harry Wilson,Wales,82,92.6,52.6,Left Foot,Free Kick,Normal,False,False,Blocked,0.031328887,11,True,0
+3857261,Wales,England,Rubin Colwill,Wales,83,98.3,26.1,Right Foot,Open Play,Normal,False,True,Off T,0.025066664,11,True,0
+3857261,Wales,England,Kieffer Roberto Francisco Moore,Wales,86,102.1,34.6,Right Foot,Open Play,Normal,False,False,Off T,0.058446433,8,True,0
+3857261,Wales,England,John Stones,England,90,114.4,43.9,Left Foot,Open Play,Half Volley,True,True,Post,0.45507616,10,True,0
+3857261,Wales,England,Phil Foden,England,93,111.0,48.5,Left Foot,Open Play,Normal,False,True,Blocked,0.09753507,8,True,0
+3857290,Switzerland,Cameroon,Bryan Mbeumo,Cameroon,9,109.4,22.7,Left Foot,Open Play,Normal,False,True,Saved,0.016072592,5,True,0
+3857290,Switzerland,Cameroon,Karl Brillant Toko Ekambi,Cameroon,9,108.7,32.1,Right Foot,Open Play,Half Volley,False,True,Off T,0.15900026,5,True,0
+3857290,Switzerland,Cameroon,Granit Xhaka,Switzerland,11,88.1,28.2,Left Foot,Open Play,Normal,False,False,Off T,0.012105021,10,True,0
+3857290,Switzerland,Cameroon,Ngoran Suiru Fai Collins,Cameroon,25,98.8,59.8,Right Foot,Open Play,Normal,False,False,Off T,0.009452554,10,True,0
+3857290,Switzerland,Cameroon,Martin Hongla Yma II,Cameroon,29,110.6,53.8,Right Foot,Open Play,Normal,True,False,Saved,0.08237888,6,True,0
+3857290,Switzerland,Cameroon,Nico Elvedi,Switzerland,39,113.3,38.7,Head,Open Play,Normal,True,False,Off T,0.19001445,9,True,0
+3857290,Switzerland,Cameroon,Jean-Eric Maxim Choupo-Moting,Cameroon,40,105.2,53.5,Right Foot,Open Play,Normal,False,False,Blocked,0.041722767,7,True,0
+3857290,Switzerland,Cameroon,Manuel Obafemi Akanji,Switzerland,45,114.7,38.7,Head,Open Play,Normal,False,False,Off T,0.15555824,9,True,0
+3857290,Switzerland,Cameroon,Breel-Donald Embolo,Switzerland,47,111.9,39.5,Right Foot,Open Play,Normal,True,True,Goal,0.55189455,8,True,1
+3857290,Switzerland,Cameroon,Nicolas Alexis Julio N'Koulou Ndoubena,Cameroon,49,116.1,35.1,Head,Open Play,Normal,False,False,Saved,0.24569963,9,True,0
+3857290,Switzerland,Cameroon,Jean-Eric Maxim Choupo-Moting,Cameroon,56,119.2,47.9,Right Foot,Open Play,Normal,False,False,Saved,0.0123953605,8,True,0
+3857290,Switzerland,Cameroon,André-Frank Zambo Anguissa,Cameroon,65,107.5,44.3,Head,Open Play,Normal,True,False,Saved,0.046351306,10,True,0
+3857290,Switzerland,Cameroon,Ruben Vargas,Switzerland,65,107.5,41.8,Right Foot,Open Play,Normal,False,True,Saved,0.1977995,7,True,0
+3857290,Switzerland,Cameroon,Granit Xhaka,Switzerland,88,96.2,37.3,Left Foot,Open Play,Normal,False,False,Saved,0.048882935,9,True,0
+3857290,Switzerland,Cameroon,Haris Seferović,Switzerland,94,108.0,45.8,Left Foot,Open Play,Normal,False,False,Blocked,0.27028984,5,True,0
+3857298,Portugal,Ghana,Otávio Edmilson da Silva Monteiro,Portugal,4,96.6,34.3,Right Foot,Open Play,Volley,False,True,Off T,0.02513017,11,True,0
+3857298,Portugal,Ghana,Rúben Diogo Da Silva Neves,Portugal,5,98.1,36.6,Right Foot,Open Play,Normal,False,True,Blocked,0.07171052,9,True,0
+3857298,Portugal,Ghana,Cristiano Ronaldo dos Santos Aveiro,Portugal,9,107.7,39.2,Right Foot,Open Play,Normal,False,False,Saved,0.4577736,7,True,0
+3857298,Portugal,Ghana,Cristiano Ronaldo dos Santos Aveiro,Portugal,12,116.3,43.7,Head,Open Play,Normal,True,False,Off T,0.2074416,11,True,0
+3857298,Portugal,Ghana,João Félix Sequeira,Portugal,27,104.2,35.6,Left Foot,Open Play,Normal,False,True,Off T,0.07848694,10,True,0
+3857298,Portugal,Ghana,Otávio Edmilson da Silva Monteiro,Portugal,35,99.9,32.5,Right Foot,Open Play,Normal,False,False,Saved,0.045895047,11,True,0
+3857298,Portugal,Ghana,Cristiano Ronaldo dos Santos Aveiro,Portugal,41,110.0,25.1,Left Foot,Open Play,Normal,False,True,Blocked,0.030432492,9,True,0
+3857298,Portugal,Ghana,Alidu Seidu,Ghana,53,88.8,44.2,Left Foot,Open Play,Half Volley,False,True,Off T,0.015372672,11,True,0
+3857298,Portugal,Ghana,Mohammed Kudus,Ghana,54,92.9,31.0,Left Foot,Open Play,Normal,False,False,Off T,0.030134441,6,True,0
+3857298,Portugal,Ghana,Cristiano Ronaldo dos Santos Aveiro,Portugal,64,108.1,40.1,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3857298,Portugal,Ghana,Iñaki Williams Arthuer,Ghana,66,91.1,47.3,Right Foot,Open Play,Normal,False,False,Blocked,0.020453067,10,True,0
+3857298,Portugal,Ghana,Thomas Teye Partey,Ghana,68,92.4,52.5,Right Foot,Open Play,Normal,True,False,Off T,0.021057075,11,True,0
+3857298,Portugal,Ghana,Mohammed Kudus,Ghana,71,90.8,34.5,Left Foot,Open Play,Half Volley,False,False,Saved,0.02159481,9,True,0
+3857298,Portugal,Ghana,André Ayew Pelé,Ghana,72,115.6,39.8,Right Foot,Open Play,Half Volley,False,True,Goal,0.48524466,6,True,1
+3857298,Portugal,Ghana,João Félix Sequeira,Portugal,77,107.5,52.6,Right Foot,Open Play,Normal,False,False,Goal,0.21504128,6,True,1
+3857298,Portugal,Ghana,Rafael Alexandre Conceição Leão,Portugal,79,111.7,28.3,Right Foot,Open Play,Normal,False,True,Goal,0.15539157,7,True,1
+3857298,Portugal,Ghana,Osman Bukari,Ghana,88,113.5,40.2,Head,Open Play,Normal,False,False,Goal,0.15547352,6,True,1
+3857298,Portugal,Ghana,Mohamed Salisu,Ghana,91,106.9,30.6,Head,Open Play,Normal,True,False,Off T,0.02431712,10,True,0
+3857298,Portugal,Ghana,Rafael Alexandre Conceição Leão,Portugal,95,95.5,29.9,Right Foot,Open Play,Normal,False,False,Blocked,0.026070174,8,True,0
+3857298,Portugal,Ghana,Osman Bukari,Ghana,97,103.3,12.6,Right Foot,Open Play,Normal,False,False,Off T,0.0063759447,11,True,0
+3857285,Senegal,Netherlands,Boulaye Dia,Senegal,0,107.0,27.1,Left Foot,Open Play,Half Volley,False,False,Blocked,0.034865376,8,True,0
+3857285,Senegal,Netherlands,Vincent Janssen,Netherlands,3,103.2,34.3,Left Foot,Open Play,Normal,False,True,Blocked,0.12169348,10,True,0
+3857285,Senegal,Netherlands,Ismaïla Sarr,Senegal,8,97.5,44.1,Left Foot,Open Play,Normal,True,False,Off T,0.059537582,9,True,0
+3857285,Senegal,Netherlands,Daley Blind,Netherlands,16,112.8,32.9,Head,Open Play,Normal,True,False,Off T,0.04866169,9,True,0
+3857285,Senegal,Netherlands,Vincent Janssen,Netherlands,18,98.3,44.3,Left Foot,Open Play,Normal,True,False,Blocked,0.03382374,11,True,0
+3857285,Senegal,Netherlands,Ismaïla Sarr,Senegal,24,102.7,25.9,Right Foot,Open Play,Normal,False,False,Blocked,0.034923773,9,True,0
+3857285,Senegal,Netherlands,Virgil van Dijk,Netherlands,26,109.4,38.0,Head,Open Play,Normal,True,False,Off T,0.045367446,11,True,0
+3857285,Senegal,Netherlands,Idrissa Gana Gueye,Senegal,28,100.9,48.4,Right Foot,Open Play,Normal,False,False,Blocked,0.025139945,9,True,0
+3857285,Senegal,Netherlands,Krépin Diatta,Senegal,28,100.0,56.6,Left Foot,Open Play,Normal,False,False,Off T,0.03131155,9,True,0
+3857285,Senegal,Netherlands,Youssouf Sabaly,Senegal,32,84.7,54.0,Right Foot,Open Play,Normal,False,False,Saved,0.0068181115,11,True,0
+3857285,Senegal,Netherlands,Steven Berghuis,Netherlands,39,97.2,47.3,Left Foot,Open Play,Volley,False,False,Off T,0.030127633,10,True,0
+3857285,Senegal,Netherlands,Virgil van Dijk,Netherlands,52,111.1,40.2,Head,Open Play,Normal,True,False,Off T,0.06871433,11,True,0
+3857285,Senegal,Netherlands,Youssouf Sabaly,Senegal,53,96.9,57.9,Right Foot,Open Play,Normal,False,False,Blocked,0.011074076,7,True,0
+3857285,Senegal,Netherlands,Krépin Diatta,Senegal,57,115.2,50.5,Right Foot,Open Play,Half Volley,False,True,Wayward,0.058196757,7,True,0
+3857285,Senegal,Netherlands,Steven Berghuis,Netherlands,59,95.3,32.8,Left Foot,Open Play,Normal,False,False,Blocked,0.038496487,10,True,0
+3857285,Senegal,Netherlands,Boulaye Dia,Senegal,64,107.6,56.5,Right Foot,Open Play,Normal,False,True,Saved,0.04221427,6,True,0
+3857285,Senegal,Netherlands,Idrissa Gana Gueye,Senegal,72,103.3,40.4,Right Foot,Open Play,Half Volley,True,False,Saved,0.06520781,8,True,0
+3857285,Senegal,Netherlands,Cheikh Ahmadou Bamba Mbacke Dieng,Senegal,74,104.3,31.7,Left Foot,Open Play,Half Volley,False,True,Off T,0.07416881,8,True,0
+3857285,Senegal,Netherlands,Ismaïla Sarr,Senegal,81,111.3,40.6,Head,Open Play,Normal,True,False,Off T,0.06430619,9,True,0
+3857285,Senegal,Netherlands,Cody Mathès Gakpo,Netherlands,83,112.3,39.0,Head,Open Play,Normal,False,False,Goal,0.28603274,11,True,1
+3857285,Senegal,Netherlands,Pape Gueye,Senegal,85,93.8,56.8,Left Foot,Open Play,Normal,False,False,Saved,0.008650101,10,True,0
+3857285,Senegal,Netherlands,Ismail Jakobs,Senegal,91,91.0,27.5,Left Foot,Open Play,Half Volley,False,True,Off T,0.014392905,8,True,0
+3857285,Senegal,Netherlands,Cheikh Ahmadou Bamba Mbacke Dieng,Senegal,92,112.8,35.7,Head,Open Play,Normal,False,False,Off T,0.16068545,10,True,0
+3857285,Senegal,Netherlands,Memphis Depay,Netherlands,98,101.2,50.1,Left Foot,Open Play,Normal,False,False,Saved,0.102816984,4,True,0
+3857285,Senegal,Netherlands,Davy Klaassen,Netherlands,98,109.5,34.8,Left Foot,Open Play,Normal,False,True,Goal,0.34814927,4,True,1
+3857282,United States,Wales,Joshua Sargent,United States,9,116.0,35.3,Head,Open Play,Normal,False,False,Post,0.25332773,9,True,0
+3857282,United States,Wales,Ethan Ampadu,Wales,13,87.6,43.1,Right Foot,Open Play,Half Volley,False,False,Off T,0.013776194,11,True,0
+3857282,United States,Wales,Sergino Dest,United States,28,90.9,56.6,Right Foot,Open Play,Normal,False,False,Off T,0.0066337776,9,True,0
+3857282,United States,Wales,Timothy Weah,United States,35,107.7,37.8,Right Foot,Open Play,Normal,True,True,Goal,0.20100605,7,True,1
+3857282,United States,Wales,Ben Davies,Wales,44,114.7,37.5,Head,Open Play,Normal,True,False,Off T,0.14399761,11,True,0
+3857282,United States,Wales,Kieffer Roberto Francisco Moore,Wales,60,93.4,42.2,Left Foot,Open Play,Half Volley,False,False,Blocked,0.032130886,8,True,0
+3857282,United States,Wales,Ben Davies,Wales,63,109.2,38.3,Head,Open Play,Diving Header,False,False,Saved,0.18666926,11,True,0
+3857282,United States,Wales,Kieffer Roberto Francisco Moore,Wales,64,116.3,43.4,Head,Open Play,Normal,False,False,Off T,0.19270518,10,True,0
+3857282,United States,Wales,Haji Wright,United States,74,106.6,46.9,Head,Open Play,Normal,True,False,Off T,0.027433796,9,True,0
+3857282,United States,Wales,Brenden Aaronson,United States,76,116.3,46.7,Head,Open Play,Normal,True,False,Off T,0.09428854,10,True,0
+3857282,United States,Wales,Gareth Frank Bale,Wales,81,108.0,40.0,Left Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3857282,United States,Wales,Brennan Johnson,Wales,88,109.9,56.2,Right Foot,Open Play,Normal,False,False,Saved,0.042556882,6,True,0
+3857282,United States,Wales,Tyler Adams,United States,91,92.8,35.5,Right Foot,Open Play,Half Volley,False,False,Blocked,0.019808901,10,True,0
+3857297,Poland,Saudi Arabia,Mohammed Al Burayk,Saudi Arabia,7,91.6,24.8,Right Foot,Open Play,Normal,False,False,Blocked,0.012477021,10,True,0
+3857297,Poland,Saudi Arabia,Mohammed Kanoo,Saudi Arabia,12,105.5,54.5,Right Foot,Open Play,Normal,False,True,Saved,0.03839731,9,True,0
+3857297,Poland,Saudi Arabia,Krystian Bielik,Poland,25,111.7,39.3,Head,Open Play,Normal,True,False,Blocked,0.075333446,11,True,0
+3857297,Poland,Saudi Arabia,Saleh Khalid Al Shehri,Saudi Arabia,32,108.5,45.0,Head,Open Play,Normal,False,False,Wayward,0.044610713,8,True,0
+3857297,Poland,Saudi Arabia,Piotr Zieliński,Poland,38,111.9,44.7,Right Foot,Open Play,Half Volley,False,True,Goal,0.23496674,8,True,1
+3857297,Poland,Saudi Arabia,Robert Lewandowski,Poland,40,112.9,58.5,Right Foot,Open Play,Half Volley,False,False,Wayward,0.009729679,5,True,0
+3857297,Poland,Saudi Arabia,Salem Mohammed Al Dawsari,Saudi Arabia,45,108.1,40.1,Right Foot,Penalty,Normal,False,False,Saved,0.7835,0,False,0
+3857297,Poland,Saudi Arabia,Mohammed Al Burayk,Saudi Arabia,45,112.7,32.9,Right Foot,Open Play,Normal,False,True,Saved,0.35719204,6,True,0
+3857297,Poland,Saudi Arabia,Saud Abdullah Abdul Hamid,Saudi Arabia,50,85.9,24.5,Right Foot,Open Play,Normal,False,False,Blocked,0.005913877,11,True,0
+3857297,Poland,Saudi Arabia,Mohammed Kanoo,Saudi Arabia,50,104.2,39.3,Right Foot,Open Play,Overhead Kick,False,True,Off T,0.03705331,11,True,0
+3857297,Poland,Saudi Arabia,Salem Mohammed Al Dawsari,Saudi Arabia,53,97.6,21.6,Right Foot,Open Play,Normal,False,False,Off T,0.010959039,10,True,0
+3857297,Poland,Saudi Arabia,Salem Mohammed Al Dawsari,Saudi Arabia,54,114.6,36.1,Left Foot,Open Play,Normal,False,False,Saved,0.16438472,8,True,0
+3857297,Poland,Saudi Arabia,Abdulelah Saad Hameed Al-Malki,Saudi Arabia,54,97.0,40.0,Right Foot,Open Play,Volley,False,True,Off T,0.0391187,9,True,0
+3857297,Poland,Saudi Arabia,Firas Tariq Nasser Al Albirakan,Saudi Arabia,59,112.9,27.5,Left Foot,Open Play,Normal,True,False,Off T,0.11089649,9,True,0
+3857297,Poland,Saudi Arabia,Mohammed Kanoo,Saudi Arabia,60,107.3,49.4,Right Foot,Open Play,Normal,False,True,Off T,0.07597345,8,True,0
+3857297,Poland,Saudi Arabia,Arkadiusz Milik,Poland,62,111.0,38.8,Head,Open Play,Normal,False,False,Post,0.13519733,7,True,0
+3857297,Poland,Saudi Arabia,Robert Lewandowski,Poland,65,115.1,44.4,Other,Open Play,Normal,False,False,Post,0.25903136,7,True,0
+3857297,Poland,Saudi Arabia,Nawaf Shaker Al Abid,Saudi Arabia,67,95.1,46.7,Left Foot,Free Kick,Normal,False,False,Blocked,0.0660456,11,True,0
+3857297,Poland,Saudi Arabia,Salem Mohammed Al Dawsari,Saudi Arabia,68,96.0,34.2,Right Foot,Open Play,Normal,False,False,Saved,0.03677261,10,True,0
+3857297,Poland,Saudi Arabia,Robert Lewandowski,Poland,72,107.3,49.0,Right Foot,Open Play,Normal,False,True,Blocked,0.09536816,9,True,0
+3857297,Poland,Saudi Arabia,Abdulelah Saad Hameed Al-Malki,Saudi Arabia,77,103.2,34.7,Left Foot,Open Play,Normal,False,True,Off T,0.10027991,10,True,0
+3857297,Poland,Saudi Arabia,Krzysztof Piątek,Poland,80,107.4,41.4,Head,Open Play,Normal,True,False,Off T,0.02819521,7,True,0
+3857297,Poland,Saudi Arabia,Robert Lewandowski,Poland,81,107.2,44.6,Left Foot,Open Play,Normal,False,False,Goal,0.47824246,5,True,1
+3857297,Poland,Saudi Arabia,Abdulrahman Al-Obood,Saudi Arabia,86,118.0,48.2,Head,Open Play,Normal,True,False,Off T,0.041744728,6,True,0
+3857297,Poland,Saudi Arabia,Robert Lewandowski,Poland,89,109.9,48.1,Right Foot,Open Play,Lob,False,False,Saved,0.4181081,6,True,0
+3857297,Poland,Saudi Arabia,Mohammed Kanoo,Saudi Arabia,95,95.3,32.9,Right Foot,Open Play,Normal,False,False,Off T,0.046656966,10,True,0
+3857294,Netherlands,Qatar,Memphis Depay,Netherlands,0,114.9,52.7,Right Foot,Open Play,Half Volley,False,True,Off T,0.04113277,8,True,0
+3857294,Netherlands,Qatar,Hassan Khalid Al Heidos,Qatar,2,89.6,52.0,Right Foot,Open Play,Normal,False,False,Saved,0.015712837,7,True,0
+3857294,Netherlands,Qatar,Daley Blind,Netherlands,3,114.1,29.0,Right Foot,Open Play,Normal,False,True,Saved,0.10723932,8,True,0
+3857294,Netherlands,Qatar,Daley Blind,Netherlands,3,115.2,28.6,Right Foot,Open Play,Volley,True,True,Off T,0.042171385,9,True,0
+3857294,Netherlands,Qatar,Cody Mathès Gakpo,Netherlands,6,93.2,29.5,Right Foot,Open Play,Normal,True,False,Blocked,0.023612352,8,True,0
+3857294,Netherlands,Qatar,Frenkie de Jong,Netherlands,13,96.9,32.3,Right Foot,Open Play,Normal,False,False,Blocked,0.032602046,9,True,0
+3857294,Netherlands,Qatar,Memphis Depay,Netherlands,13,107.4,31.3,Right Foot,Open Play,Half Volley,False,True,Off T,0.14338174,8,True,0
+3857294,Netherlands,Qatar,Davy Klaassen,Netherlands,18,113.0,44.5,Head,Open Play,Normal,True,False,Off T,0.08364612,10,True,0
+3857294,Netherlands,Qatar,Abdelkarim Hassan Al Haj Fadlalla,Qatar,24,109.2,45.5,Right Foot,Open Play,Volley,False,True,Off T,0.067132466,11,True,0
+3857294,Netherlands,Qatar,Memphis Depay,Netherlands,25,113.6,30.5,Right Foot,Open Play,Normal,True,False,Blocked,0.0753362,7,True,0
+3857294,Netherlands,Qatar,Cody Mathès Gakpo,Netherlands,25,103.3,39.8,Right Foot,Open Play,Normal,True,False,Goal,0.14035599,8,True,1
+3857294,Netherlands,Qatar,Ismaeel Mohammad Mohammad,Qatar,28,93.9,39.3,Right Foot,Open Play,Normal,True,False,Saved,0.03016361,7,True,0
+3857294,Netherlands,Qatar,Memphis Depay,Netherlands,47,93.6,49.7,Right Foot,Open Play,Half Volley,False,True,Off T,0.029451067,9,True,0
+3857294,Netherlands,Qatar,Memphis Depay,Netherlands,48,116.4,34.2,Right Foot,Open Play,Volley,True,False,Saved,0.2959347,7,True,0
+3857294,Netherlands,Qatar,Frenkie de Jong,Netherlands,48,117.6,40.3,Right Foot,Open Play,Half Volley,False,True,Goal,0.6883914,6,True,1
+3857294,Netherlands,Qatar,Abdulaziz Hatem Mohammed Abdullah,Qatar,76,94.7,53.1,Right Foot,Open Play,Normal,False,False,Saved,0.024495702,8,True,0
+3857294,Netherlands,Qatar,Pedro Miguel Correia,Qatar,87,88.8,53.2,Right Foot,Open Play,Normal,False,False,Off T,0.00621196,9,True,0
+3857294,Netherlands,Qatar,Steven Berghuis,Netherlands,91,102.2,59.1,Left Foot,Open Play,Normal,False,False,Post,0.010698183,8,True,0
+3857266,France,Denmark,Ousmane Dembélé,France,5,97.8,38.0,Right Foot,Open Play,Normal,False,False,Blocked,0.04759094,10,True,0
+3857266,France,Denmark,Adrien Rabiot,France,9,115.0,45.6,Head,Open Play,Normal,True,False,Blocked,0.10936305,9,True,0
+3857266,France,Denmark,Raphaël Varane,France,12,112.4,46.9,Head,Open Play,Normal,True,False,Wayward,0.0425816,11,True,0
+3857266,France,Denmark,Olivier Giroud,France,14,111.9,38.9,Head,Open Play,Normal,True,False,Wayward,0.11903284,9,True,0
+3857266,France,Denmark,Adrien Rabiot,France,20,108.9,44.3,Head,Open Play,Normal,False,False,Saved,0.04225832,11,True,0
+3857266,France,Denmark,Jules Koundé,France,29,109.0,56.2,Right Foot,Open Play,Half Volley,True,False,Blocked,0.02881258,10,True,0
+3857266,France,Denmark,Antoine Griezmann,France,32,118.2,23.1,Left Foot,Open Play,Normal,True,False,Saved,0.010852635,8,True,0
+3857266,France,Denmark,Aurélien Djani Tchouaméni,France,32,99.7,39.1,Right Foot,Open Play,Normal,False,True,Blocked,0.054124165,9,True,0
+3857266,France,Denmark,Ousmane Dembélé,France,32,108.2,48.0,Left Foot,Open Play,Volley,False,False,Blocked,0.046849832,9,True,0
+3857266,France,Denmark,Adrien Rabiot,France,33,100.1,24.5,Left Foot,Open Play,Normal,False,False,Blocked,0.02230111,10,True,0
+3857266,France,Denmark,Andreas Evald Cornelius,Denmark,35,107.4,55.8,Right Foot,Open Play,Normal,False,True,Off T,0.048269883,5,True,0
+3857266,France,Denmark,Olivier Giroud,France,36,108.6,45.2,Head,Open Play,Normal,True,False,Off T,0.045027424,10,True,0
+3857266,France,Denmark,Kylian Mbappé Lottin,France,39,106.0,43.8,Right Foot,Open Play,Normal,False,True,Off T,0.18605462,9,True,0
+3857266,France,Denmark,Christian Dannemann Eriksen,Denmark,44,83.0,42.5,Right Foot,Open Play,Normal,False,False,Off T,0.006951803,11,True,0
+3857266,France,Denmark,Kylian Mbappé Lottin,France,47,98.6,18.5,Right Foot,Open Play,Normal,False,False,Blocked,0.011081066,9,True,0
+3857266,France,Denmark,Kylian Mbappé Lottin,France,55,104.1,30.1,Left Foot,Open Play,Normal,False,False,Saved,0.03630777,8,True,0
+3857266,France,Denmark,Antoine Griezmann,France,59,102.6,38.8,Left Foot,Open Play,Half Volley,False,False,Off T,0.21733604,5,True,0
+3857266,France,Denmark,Kylian Mbappé Lottin,France,60,110.8,31.3,Right Foot,Open Play,Half Volley,False,True,Goal,0.08505598,7,True,1
+3857266,France,Denmark,Joachim Andersen,Denmark,67,112.2,43.9,Head,Open Play,Normal,True,False,Wayward,0.082872435,10,True,0
+3857266,France,Denmark,Andreas Christensen,Denmark,67,113.0,37.6,Head,Open Play,Normal,False,False,Goal,0.25384808,10,True,1
+3857266,France,Denmark,Jesper Lindstrøm,Denmark,72,107.4,33.0,Right Foot,Open Play,Normal,False,True,Saved,0.18929456,8,True,0
+3857266,France,Denmark,Christian Dannemann Eriksen,Denmark,73,93.3,45.1,Left Foot,Open Play,Normal,False,False,Blocked,0.0264413,11,True,0
+3857266,France,Denmark,Aurélien Djani Tchouaméni,France,77,113.7,37.7,Head,Open Play,Diving Header,False,False,Blocked,0.22405402,11,True,0
+3857266,France,Denmark,Jules Koundé,France,78,110.7,40.7,Head,Open Play,Normal,True,False,Off T,0.106879756,10,True,0
+3857266,France,Denmark,Adrien Rabiot,France,79,112.7,47.3,Left Foot,Open Play,Overhead Kick,False,True,Off T,0.080693014,11,True,0
+3857266,France,Denmark,Martin Braithwaite Christensen,Denmark,80,110.0,45.1,Right Foot,Open Play,Normal,False,True,Post,0.23786028,10,True,0
+3857266,France,Denmark,Pierre-Emile Højbjerg,Denmark,83,87.2,48.7,Right Foot,Open Play,Normal,False,True,Off T,0.015153575,11,True,0
+3857266,France,Denmark,Kylian Mbappé Lottin,France,85,117.8,36.5,Other,Open Play,Normal,False,True,Goal,0.38353118,8,True,1
+3857266,France,Denmark,Joachim Andersen,Denmark,88,94.3,53.4,Left Foot,Open Play,Normal,False,False,Blocked,0.014218964,11,True,0
+3857266,France,Denmark,Kylian Mbappé Lottin,France,90,99.4,25.5,Right Foot,Open Play,Half Volley,False,True,Saved,0.033781487,3,True,0
+3857266,France,Denmark,Joakim Mæhle,Denmark,96,87.5,42.4,Right Foot,Open Play,Half Volley,False,True,Off T,0.013632962,11,True,0
+3857284,Germany,Japan,Joshua Kimmich,Germany,13,93.0,31.2,Right Foot,Open Play,Normal,False,False,Blocked,0.022911863,9,True,0
+3857284,Germany,Japan,Antonio Rüdiger,Germany,15,110.5,50.6,Head,Open Play,Normal,True,False,Off T,0.026021937,11,True,0
+3857284,Germany,Japan,Joshua Kimmich,Germany,19,96.9,39.6,Right Foot,Open Play,Normal,True,True,Saved,0.05193508,10,True,0
+3857284,Germany,Japan,İlkay Gündoğan,Germany,25,99.7,29.6,Right Foot,Open Play,Normal,False,False,Blocked,0.042519,10,True,0
+3857284,Germany,Japan,İlkay Gündoğan,Germany,27,94.4,42.8,Right Foot,Open Play,Normal,False,True,Saved,0.041637745,10,True,0
+3857284,Germany,Japan,İlkay Gündoğan,Germany,28,105.3,36.8,Right Foot,Open Play,Normal,False,True,Blocked,0.12241382,10,True,0
+3857284,Germany,Japan,İlkay Gündoğan,Germany,32,108.0,40.0,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3857284,Germany,Japan,Serge Gnabry,Germany,37,93.1,48.2,Left Foot,Open Play,Normal,False,False,Blocked,0.028658802,8,True,0
+3857284,Germany,Japan,Jamal Musiala,Germany,37,108.5,28.3,Right Foot,Open Play,Normal,False,False,Blocked,0.03933018,10,True,0
+3857284,Germany,Japan,İlkay Gündoğan,Germany,40,93.3,39.0,Right Foot,Open Play,Normal,False,False,Saved,0.031919174,9,True,0
+3857284,Germany,Japan,Joshua Kimmich,Germany,41,97.0,42.2,Right Foot,Open Play,Normal,False,True,Off T,0.05113006,9,True,0
+3857284,Germany,Japan,Jamal Musiala,Germany,44,101.9,45.1,Right Foot,Open Play,Normal,False,False,Off T,0.06614002,10,True,0
+3857284,Germany,Japan,Joshua Kimmich,Germany,48,100.3,40.5,Left Foot,Open Play,Half Volley,False,True,Saved,0.047906045,8,True,0
+3857284,Germany,Japan,Serge Gnabry,Germany,48,114.3,29.9,Left Foot,Open Play,Normal,False,True,Wayward,0.21508263,8,True,0
+3857284,Germany,Japan,Daizen Maeda,Japan,50,111.0,34.3,Head,Open Play,Normal,False,False,Off T,0.07710243,9,True,0
+3857284,Germany,Japan,Serge Gnabry,Germany,46,108.3,57.9,Right Foot,Open Play,Normal,False,False,Post,0.013327111,7,True,0
+3857284,Germany,Japan,Daichi Kamada,Japan,49,103.3,47.4,Right Foot,Open Play,Normal,False,True,Blocked,0.06444196,10,True,0
+3857284,Germany,Japan,Jamal Musiala,Germany,50,107.2,41.0,Right Foot,Open Play,Normal,False,False,Off T,0.15860753,9,True,0
+3857284,Germany,Japan,Takuma Asano,Japan,57,114.7,49.4,Head,Open Play,Normal,True,False,Off T,0.06737846,7,True,0
+3857284,Germany,Japan,İlkay Gündoğan,Germany,59,103.0,40.0,Right Foot,Open Play,Normal,False,False,Post,0.10696415,8,True,0
+3857284,Germany,Japan,Takuma Asano,Japan,60,106.4,25.8,Left Foot,Open Play,Normal,False,False,Off T,0.06586899,5,True,0
+3857284,Germany,Japan,Takuma Asano,Japan,65,106.9,26.5,Left Foot,Open Play,Normal,False,False,Blocked,0.029970925,10,True,0
+3857284,Germany,Japan,Ko Itakura,Japan,66,112.6,51.3,Head,Open Play,Normal,False,False,Blocked,0.034016185,10,True,0
+3857284,Germany,Japan,Takuma Asano,Japan,67,112.5,51.1,Right Foot,Open Play,Normal,True,False,Blocked,0.0360808,4,True,0
+3857284,Germany,Japan,Jonas Hofmann,Germany,69,111.1,48.5,Right Foot,Open Play,Half Volley,False,True,Saved,0.32657883,8,True,0
+3857284,Germany,Japan,Serge Gnabry,Germany,69,103.3,57.9,Left Foot,Open Play,Normal,False,False,Saved,0.02483029,8,True,0
+3857284,Germany,Japan,Serge Gnabry,Germany,70,112.2,43.5,Head,Open Play,Normal,False,False,Saved,0.11167552,8,True,0
+3857284,Germany,Japan,Serge Gnabry,Germany,70,117.7,49.5,Right Foot,Open Play,Normal,False,True,Saved,0.0550312,8,True,0
+3857284,Germany,Japan,Junya Ito,Japan,72,109.2,36.3,Right Foot,Open Play,Half Volley,False,False,Saved,0.06845111,8,True,0
+3857284,Germany,Japan,Hiroki Sakai,Japan,72,113.4,46.3,Right Foot,Open Play,Half Volley,False,True,Off T,0.28772855,7,True,0
+3857284,Germany,Japan,Takumi Minamino,Japan,74,112.8,24.4,Left Foot,Open Play,Normal,False,True,Saved,0.013784891,9,True,0
+3857284,Germany,Japan,Ritsu Doan,Japan,74,112.1,41.5,Left Foot,Open Play,Normal,False,True,Goal,0.4777511,9,True,1
+3857284,Germany,Japan,Antonio Rüdiger,Germany,79,115.5,39.4,Head,Open Play,Normal,True,False,Off T,0.18550046,10,True,0
+3857284,Germany,Japan,Takuma Asano,Japan,82,117.7,50.2,Right Foot,Open Play,Normal,False,False,Goal,0.02668418,5,True,1
+3857284,Germany,Japan,Niclas Füllkrug,Germany,89,106.9,41.0,Head,Open Play,Normal,True,False,Off T,0.031593546,10,True,0
+3857284,Germany,Japan,Antonio Rüdiger,Germany,93,86.2,37.2,Right Foot,Open Play,Normal,False,False,Off T,0.017847534,11,True,0
+3857284,Germany,Japan,Leon Goretzka,Germany,94,100.3,40.9,Right Foot,Open Play,Half Volley,False,True,Off T,0.088851534,9,True,0
+3857284,Germany,Japan,Niklas Süle,Germany,97,116.5,31.6,Right Foot,Open Play,Volley,False,False,Blocked,0.07610536,10,True,0
+3857254,Denmark,Tunisia,Youssef Msakni,Tunisia,2,92.6,52.0,Right Foot,Open Play,Normal,False,False,Blocked,0.023819994,9,True,0
+3857254,Denmark,Tunisia,Issam Jebali,Tunisia,4,114.0,54.8,Left Foot,Open Play,Normal,False,False,Blocked,0.014059674,10,True,0
+3857254,Denmark,Tunisia,Mohamed Dräger,Tunisia,10,93.4,44.5,Right Foot,Open Play,Normal,False,False,Blocked,0.033114884,10,True,0
+3857254,Denmark,Tunisia,Youssef Msakni,Tunisia,11,114.7,29.6,Head,Open Play,Normal,False,False,Off T,0.04366076,10,True,0
+3857254,Denmark,Tunisia,Kasper Dolberg,Denmark,22,115.3,32.5,Right Foot,Open Play,Volley,False,True,Blocked,0.124032564,11,True,0
+3857254,Denmark,Tunisia,Joachim Andersen,Denmark,22,99.7,30.3,Left Foot,Open Play,Half Volley,False,True,Saved,0.02765422,11,True,0
+3857254,Denmark,Tunisia,Pierre-Emile Højbjerg,Denmark,32,95.4,19.0,Right Foot,Open Play,Normal,False,False,Saved,0.008709067,11,True,0
+3857254,Denmark,Tunisia,Yassine Meriah,Tunisia,38,111.4,49.3,Right Foot,Open Play,Half Volley,False,True,Blocked,0.046073906,11,True,0
+3857254,Denmark,Tunisia,Aïssa Bilal Laïdouni,Tunisia,38,115.0,52.2,Right Foot,Open Play,Normal,False,True,Off T,0.06712157,10,True,0
+3857254,Denmark,Tunisia,Issam Jebali,Tunisia,42,112.0,44.9,Right Foot,Open Play,Lob,False,False,Saved,0.4656446,6,True,0
+3857254,Denmark,Tunisia,Ellyes Joris Skhiri,Tunisia,42,99.8,40.9,Left Foot,Open Play,Half Volley,False,True,Off T,0.059586592,11,True,0
+3857254,Denmark,Tunisia,Issam Jebali,Tunisia,45,112.1,47.5,Head,Open Play,Normal,True,False,Wayward,0.11338296,9,True,0
+3857254,Denmark,Tunisia,Youssef Msakni,Tunisia,45,114.7,48.7,Right Foot,Open Play,Volley,False,True,Off T,0.07208876,10,True,0
+3857254,Denmark,Tunisia,Mohamed Dräger,Tunisia,50,92.2,49.3,Right Foot,Open Play,Normal,False,False,Blocked,0.020917216,11,True,0
+3857254,Denmark,Tunisia,Ellyes Joris Skhiri,Tunisia,52,99.5,39.6,Right Foot,Open Play,Volley,False,True,Blocked,0.041405495,11,True,0
+3857254,Denmark,Tunisia,Dylan Daniel Mahmoud Bronn,Tunisia,52,103.9,36.4,Right Foot,Open Play,Half Volley,False,False,Blocked,0.059058707,11,True,0
+3857254,Denmark,Tunisia,Kasper Dolberg,Denmark,56,117.0,35.0,Head,Open Play,Normal,False,False,Wayward,0.25651878,9,True,0
+3857254,Denmark,Tunisia,Christian Dannemann Eriksen,Denmark,68,99.2,36.8,Left Foot,Open Play,Normal,False,False,Saved,0.08509644,7,True,0
+3857254,Denmark,Tunisia,Andreas Christensen,Denmark,69,117.4,37.0,Head,Open Play,Normal,True,False,Wayward,0.27134958,10,True,0
+3857254,Denmark,Tunisia,Andreas Evald Cornelius,Denmark,69,118.2,43.9,Head,Open Play,Normal,False,False,Post,0.5683119,9,True,0
+3857254,Denmark,Tunisia,Mathias Jensen,Denmark,75,102.5,24.2,Right Foot,Open Play,Normal,False,False,Off T,0.02872357,9,True,0
+3857254,Denmark,Tunisia,Andreas Evald Cornelius,Denmark,91,114.4,36.8,Head,Open Play,Normal,True,False,Saved,0.14539434,10,True,0
+3857254,Denmark,Tunisia,Joakim Mæhle,Denmark,91,95.0,30.2,Right Foot,Open Play,Normal,False,False,Blocked,0.028684001,9,True,0
+3857254,Denmark,Tunisia,Andreas Evald Cornelius,Denmark,96,108.8,46.4,Head,Open Play,Normal,True,False,Saved,0.022084296,11,True,0
+3857265,Mexico,Poland,Robert Lewandowski,Poland,6,110.6,37.2,Head,Open Play,Normal,True,False,Blocked,0.056964528,11,True,0
+3857265,Mexico,Poland,Héctor Alfredo Moreno Herrera,Mexico,11,114.5,42.4,Head,Open Play,Normal,True,False,Off T,0.1766503,11,True,0
+3857265,Mexico,Poland,Ernesto Alexis Vega Rojas,Mexico,25,113.2,34.6,Head,Open Play,Normal,True,False,Off T,0.098180205,9,True,0
+3857265,Mexico,Poland,Ernesto Alexis Vega Rojas,Mexico,43,108.5,23.7,Left Foot,Open Play,Volley,False,True,Blocked,0.025630916,10,True,0
+3857265,Mexico,Poland,Jorge Eduardo Sánchez Ramos,Mexico,44,110.1,60.7,Right Foot,Open Play,Normal,False,True,Saved,0.0069717234,10,True,0
+3857265,Mexico,Poland,Luis Gerardo Chávez Magallón,Mexico,46,92.1,56.9,Left Foot,Open Play,Normal,True,False,Blocked,0.008207667,10,True,0
+3857265,Mexico,Poland,Hirving Rodrigo Lozano Bahena,Mexico,51,93.9,25.2,Right Foot,Open Play,Normal,False,False,Saved,0.02413981,10,True,0
+3857265,Mexico,Poland,Robert Lewandowski,Poland,57,108.1,40.0,Right Foot,Penalty,Normal,False,False,Saved,0.7835,0,False,0
+3857265,Mexico,Poland,Jakub Kamiński,Poland,57,113.4,48.8,Right Foot,Open Play,Normal,False,True,Blocked,0.10166888,8,True,0
+3857265,Mexico,Poland,Ernesto Alexis Vega Rojas,Mexico,59,107.9,29.9,Right Foot,Open Play,Normal,False,False,Blocked,0.0609232,8,True,0
+3857265,Mexico,Poland,Henry Josué Martín Mex,Mexico,63,106.7,35.1,Head,Open Play,Normal,False,False,Saved,0.06434309,10,True,0
+3857265,Mexico,Poland,Ernesto Alexis Vega Rojas,Mexico,65,102.7,60.6,Right Foot,Open Play,Normal,False,False,Off T,0.009746956,10,True,0
+3857265,Mexico,Poland,Ernesto Alexis Vega Rojas,Mexico,79,93.0,24.5,Right Foot,Open Play,Half Volley,False,True,Off T,0.014301864,11,True,0
+3857265,Mexico,Poland,Jakub Piotr Kiwior,Poland,81,113.3,41.7,Head,Open Play,Normal,True,False,Wayward,0.12449861,11,True,0
+3857265,Mexico,Poland,Jakub Kamiński,Poland,93,109.4,24.8,Left Foot,Open Play,Normal,True,True,Saved,0.04959144,7,True,0
+3857265,Mexico,Poland,Grzegorz Krychowiak,Poland,95,90.9,48.7,Right Foot,Open Play,Normal,False,False,Off T,0.02170277,9,True,0
+3857265,Mexico,Poland,Carlos Uriel Antuna Romero,Mexico,95,101.9,56.4,Left Foot,Open Play,Normal,True,False,Saved,0.0400392,8,True,0
+3857301,Qatar,Senegal,Ismaïla Sarr,Senegal,3,113.5,52.4,Right Foot,Open Play,Normal,True,False,Off T,0.07323868,9,True,0
+3857301,Qatar,Senegal,Nampalys Mendy,Senegal,8,93.8,39.3,Right Foot,Open Play,Half Volley,False,False,Off T,0.025409508,10,True,0
+3857301,Qatar,Senegal,Akram Hassan Afif,Qatar,14,92.5,41.5,Right Foot,Open Play,Half Volley,False,True,Off T,0.019990891,11,True,0
+3857301,Qatar,Senegal,Krépin Diatta,Senegal,15,111.2,26.7,Left Foot,Open Play,Normal,True,False,Saved,0.039485876,8,True,0
+3857301,Qatar,Senegal,Famara Diedhiou,Senegal,16,112.9,38.6,Head,Open Play,Normal,False,False,Off T,0.14633009,11,True,0
+3857301,Qatar,Senegal,Idrissa Gana Gueye,Senegal,23,95.4,52.7,Right Foot,Open Play,Normal,False,True,Off T,0.029332913,11,True,0
+3857301,Qatar,Senegal,Abdelkarim Hassan Al Haj Fadlalla,Qatar,25,93.6,20.3,Left Foot,Open Play,Normal,False,False,Blocked,0.009041326,6,True,0
+3857301,Qatar,Senegal,Boulaye Dia,Senegal,40,107.2,33.3,Right Foot,Open Play,Normal,False,True,Goal,0.23054633,8,True,1
+3857301,Qatar,Senegal,Famara Diedhiou,Senegal,47,112.5,48.1,Head,Open Play,Normal,False,False,Goal,0.038498666,11,True,1
+3857301,Qatar,Senegal,Abdelkarim Hassan Al Haj Fadlalla,Qatar,54,111.6,39.3,Right Foot,Open Play,Half Volley,False,True,Blocked,0.16305494,11,True,0
+3857301,Qatar,Senegal,Ismaïla Sarr,Senegal,56,112.1,27.2,Left Foot,Open Play,Half Volley,False,False,Blocked,0.030363984,9,True,0
+3857301,Qatar,Senegal,Famara Diedhiou,Senegal,58,108.8,48.6,Right Foot,Open Play,Half Volley,True,True,Blocked,0.05329144,9,True,0
+3857301,Qatar,Senegal,Abdelkarim Hassan Al Haj Fadlalla,Qatar,60,89.5,22.9,Right Foot,Open Play,Normal,False,False,Off T,0.006098259,11,True,0
+3857301,Qatar,Senegal,Almoez Ali Zainalabiddin Abdulla,Qatar,62,102.6,34.4,Left Foot,Open Play,Normal,False,False,Saved,0.21404111,7,True,0
+3857301,Qatar,Senegal,Ismaeel Mohammad Mohammad,Qatar,66,113.2,40.5,Other,Open Play,Normal,False,False,Saved,0.3277431,9,True,0
+3857301,Qatar,Senegal,Nampalys Mendy,Senegal,68,107.3,53.4,Right Foot,Open Play,Normal,False,False,Off T,0.067961,8,True,0
+3857301,Qatar,Senegal,Mohammed Muntari,Qatar,77,110.1,38.7,Head,Open Play,Normal,True,False,Goal,0.072239615,9,True,1
+3857301,Qatar,Senegal,Boulaye Dia,Senegal,80,107.1,38.8,Head,Open Play,Normal,True,False,Wayward,0.052429575,11,True,0
+3857301,Qatar,Senegal,Cheikh Ahmadou Bamba Mbacke Dieng,Senegal,83,107.8,45.3,Right Foot,Open Play,Normal,False,True,Goal,0.11607656,8,True,1
+3857301,Qatar,Senegal,Abdelkarim Hassan Al Haj Fadlalla,Qatar,88,95.4,52.1,Left Foot,Open Play,Normal,False,True,Off T,0.023370314,11,True,0
+3857301,Qatar,Senegal,Mohammed Muntari,Qatar,89,110.5,39.5,Head,Open Play,Normal,True,False,Blocked,0.06740542,9,True,0
+3857301,Qatar,Senegal,Almoez Ali Zainalabiddin Abdulla,Qatar,93,97.1,41.8,Left Foot,Open Play,Normal,False,False,Off T,0.057101198,6,True,0
+3857268,Belgium,Canada,Michy Batshuayi Tunga,Belgium,0,91.7,31.8,Right Foot,Open Play,Normal,False,False,Saved,0.017552001,7,True,0
+3857268,Belgium,Canada,Stephen Antunes Eustáquio,Canada,1,109.8,50.0,Right Foot,Open Play,Normal,False,False,Blocked,0.0798905,9,True,0
+3857268,Belgium,Canada,Jonathan David,Canada,6,111.4,42.8,Right Foot,Open Play,Half Volley,False,True,Blocked,0.12589528,7,True,0
+3857268,Belgium,Canada,Tajon Buchanan,Canada,7,106.2,35.6,Right Foot,Open Play,Half Volley,False,False,Blocked,0.05664073,11,True,0
+3857268,Belgium,Canada,Alphonso Davies,Canada,10,108.1,40.1,Left Foot,Penalty,Normal,False,False,Saved,0.7835,0,False,0
+3857268,Belgium,Canada,Jonathan David,Canada,10,110.4,34.6,Right Foot,Open Play,Volley,False,True,Off T,0.20472932,8,True,0
+3857268,Belgium,Canada,Richie Laryea,Canada,12,105.0,56.4,Left Foot,Open Play,Normal,True,False,Off T,0.033730526,9,True,0
+3857268,Belgium,Canada,Jonathan David,Canada,12,107.7,45.9,Left Foot,Open Play,Normal,False,False,Blocked,0.08619453,10,True,0
+3857268,Belgium,Canada,David Junior Hoilett,Canada,15,104.9,53.9,Left Foot,Open Play,Normal,False,False,Off T,0.04071268,8,True,0
+3857268,Belgium,Canada,Michy Batshuayi Tunga,Belgium,22,112.3,50.2,Right Foot,Open Play,Normal,False,False,Blocked,0.04664896,8,True,0
+3857268,Belgium,Canada,Atiba Hutchinson,Canada,26,98.1,44.7,Right Foot,Open Play,Normal,False,True,Off T,0.04634635,9,True,0
+3857268,Belgium,Canada,Alistair Johnston,Canada,29,108.1,56.3,Right Foot,Open Play,Normal,False,False,Saved,0.033541974,8,True,0
+3857268,Belgium,Canada,Jonathan David,Canada,30,104.4,37.5,Right Foot,Open Play,Normal,False,False,Blocked,0.08845105,9,True,0
+3857268,Belgium,Canada,Jonathan David,Canada,31,111.1,34.1,Head,Open Play,Normal,False,False,Off T,0.088843234,8,True,0
+3857268,Belgium,Canada,Michy Batshuayi Tunga,Belgium,32,111.8,51.3,Right Foot,Open Play,Volley,False,True,Off T,0.08121458,7,True,0
+3857268,Belgium,Canada,Michy Batshuayi Tunga,Belgium,43,109.0,36.1,Left Foot,Open Play,Half Volley,False,True,Goal,0.24992359,5,True,1
+3857268,Belgium,Canada,Tajon Buchanan,Canada,46,112.6,42.5,Left Foot,Open Play,Half Volley,True,True,Off T,0.29588586,8,True,0
+3857268,Belgium,Canada,Stephen Antunes Eustáquio,Canada,48,100.5,38.5,Right Foot,Open Play,Half Volley,False,True,Blocked,0.048581414,11,True,0
+3857268,Belgium,Canada,Jonathan David,Canada,47,111.7,36.9,Head,Open Play,Normal,True,False,Off T,0.120068476,10,True,0
+3857268,Belgium,Canada,Stephen Antunes Eustáquio,Canada,49,97.8,52.7,Right Foot,Open Play,Normal,False,False,Off T,0.03604073,10,True,0
+3857268,Belgium,Canada,Tajon Buchanan,Canada,62,98.3,34.5,Right Foot,Open Play,Normal,False,True,Off T,0.0587075,10,True,0
+3857268,Belgium,Canada,Richie Laryea,Canada,66,101.7,54.6,Right Foot,Open Play,Normal,False,False,Off T,0.022910038,9,True,0
+3857268,Belgium,Canada,Michy Batshuayi Tunga,Belgium,66,103.9,43.0,Right Foot,Open Play,Normal,False,True,Blocked,0.0897183,5,True,0
+3857268,Belgium,Canada,Jonathan David,Canada,76,103.1,38.1,Left Foot,Open Play,Normal,False,False,Blocked,0.04574546,9,True,0
+3857268,Belgium,Canada,Cyle Larin,Canada,79,108.2,44.1,Head,Open Play,Normal,False,False,Saved,0.07200206,10,True,0
+3857268,Belgium,Canada,Leander Dendoncker,Belgium,84,112.5,43.5,Head,Open Play,Normal,True,False,Off T,0.08894938,10,True,0
+3857268,Belgium,Canada,Kevin De Bruyne,Belgium,85,96.6,39.5,Right Foot,Open Play,Normal,False,False,Off T,0.061057936,10,True,0
+3857268,Belgium,Canada,Cyle Larin,Canada,85,111.7,37.5,Head,Open Play,Normal,True,False,Off T,0.111036494,7,True,0
+3857268,Belgium,Canada,Thomas Meunier,Belgium,90,98.0,55.5,Right Foot,Open Play,Normal,False,False,Blocked,0.025805552,6,True,0
+3857268,Belgium,Canada,Kevin De Bruyne,Belgium,90,114.3,59.2,Right Foot,Open Play,Normal,False,False,Saved,0.009170555,9,True,0
+3857268,Belgium,Canada,Cyle Larin,Canada,91,111.1,36.1,Head,Open Play,Normal,True,False,Blocked,0.06675813,10,True,0
+3857269,Brazil,Switzerland,Silvan Widmer,Switzerland,5,114.9,30.0,Right Foot,Open Play,Volley,False,True,Off T,0.05117428,11,True,0
+3857269,Brazil,Switzerland,Vinícius José Paixão de Oliveira Júnior,Brazil,26,112.1,34.0,Right Foot,Open Play,Volley,False,True,Saved,0.21638125,10,True,0
+3857269,Brazil,Switzerland,Carlos Henrique Casimiro,Brazil,27,94.3,39.7,Right Foot,Open Play,Half Volley,False,True,Wayward,0.023129713,11,True,0
+3857269,Brazil,Switzerland,Raphael Dias Belloli,Brazil,30,90.1,46.2,Left Foot,Open Play,Normal,False,False,Saved,0.02201561,10,True,0
+3857269,Brazil,Switzerland,Richarlison de Andrade,Brazil,31,104.2,41.2,Head,Open Play,Normal,True,False,Blocked,0.022230485,8,True,0
+3857269,Brazil,Switzerland,Éder Gabriel Militão,Brazil,36,93.2,45.0,Right Foot,Open Play,Normal,False,False,Blocked,0.02857021,10,True,0
+3857269,Brazil,Switzerland,Thiago Emiliano da Silva,Brazil,43,115.0,43.5,Head,Open Play,Normal,True,False,Blocked,0.14148508,11,True,0
+3857269,Brazil,Switzerland,Djibril Sow,Switzerland,52,112.6,48.8,Right Foot,Open Play,Normal,False,True,Blocked,0.087867536,8,True,0
+3857269,Brazil,Switzerland,Ruben Vargas,Switzerland,53,104.3,26.2,Right Foot,Open Play,Normal,False,False,Blocked,0.029704679,8,True,0
+3857269,Brazil,Switzerland,Manuel Obafemi Akanji,Switzerland,54,103.5,43.9,Head,Open Play,Normal,False,False,Wayward,0.028123023,11,True,0
+3857269,Brazil,Switzerland,Djibril Sow,Switzerland,59,99.4,37.0,Right Foot,Open Play,Normal,False,True,Blocked,0.0625126,9,True,0
+3857269,Brazil,Switzerland,Edimilson Fernandes,Switzerland,59,97.4,42.8,Right Foot,Open Play,Normal,False,False,Blocked,0.029247057,9,True,0
+3857269,Brazil,Switzerland,Marcos Aoás Corrêa,Brazil,69,110.6,37.4,Head,Open Play,Normal,True,False,Wayward,0.07814184,10,True,0
+3857269,Brazil,Switzerland,Richarlison de Andrade,Brazil,71,107.0,26.5,Left Foot,Open Play,Normal,False,True,Blocked,0.038312852,7,True,0
+3857269,Brazil,Switzerland,Bruno Guimarães Rodriguez Moura,Brazil,80,102.2,47.4,Head,Open Play,Normal,False,False,Saved,0.021188514,11,True,0
+3857269,Brazil,Switzerland,Carlos Henrique Casimiro,Brazil,82,106.3,29.4,Right Foot,Open Play,Half Volley,False,True,Goal,0.068805926,11,True,1
+3857269,Brazil,Switzerland,Rodrygo Silva de Goes,Brazil,86,109.7,25.4,Right Foot,Open Play,Normal,False,False,Saved,0.04824855,10,True,0
+3857269,Brazil,Switzerland,Antony Matheus dos Santos,Brazil,86,102.1,56.6,Left Foot,Open Play,Normal,False,False,Off T,0.020722246,11,True,0
+3857269,Brazil,Switzerland,Rodrygo Silva de Goes,Brazil,93,105.8,41.8,Right Foot,Open Play,Normal,False,True,Blocked,0.19349767,7,True,0
+3869321,Netherlands,Argentina,Rodrigo Javier De Paul,Argentina,4,101.6,53.3,Right Foot,Open Play,Half Volley,False,True,Blocked,0.02377054,9,True,0
+3869321,Netherlands,Argentina,Lionel Andrés Messi Cuccittini,Argentina,21,96.6,50.3,Left Foot,Open Play,Normal,False,False,Off T,0.037832856,9,True,0
+3869321,Netherlands,Argentina,Steven Bergwijn,Netherlands,23,101.6,32.9,Left Foot,Open Play,Half Volley,False,False,Off T,0.089517,9,True,0
+3869321,Netherlands,Argentina,Rodrigo Javier De Paul,Argentina,32,97.6,42.3,Right Foot,Open Play,Normal,True,True,Saved,0.049762752,9,True,0
+3869321,Netherlands,Argentina,Nahuel Molina Lucero,Argentina,34,109.1,42.4,Right Foot,Open Play,Normal,False,False,Goal,0.43442267,8,True,1
+3869321,Netherlands,Argentina,Lionel Andrés Messi Cuccittini,Argentina,39,104.0,32.2,Right Foot,Open Play,Normal,True,False,Saved,0.03387043,8,True,0
+3869321,Netherlands,Argentina,Lionel Andrés Messi Cuccittini,Argentina,62,96.0,33.3,Left Foot,Free Kick,Normal,False,False,Off T,0.07608311,11,True,0
+3869321,Netherlands,Argentina,Lionel Andrés Messi Cuccittini,Argentina,72,108.0,40.0,Left Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869321,Netherlands,Argentina,Wout Weghorst,Netherlands,82,108.7,46.4,Head,Open Play,Normal,False,False,Goal,0.047416847,11,True,1
+3869321,Netherlands,Argentina,Steven Berghuis,Netherlands,84,104.6,53.3,Left Foot,Open Play,Half Volley,False,True,Blocked,0.032538008,9,True,0
+3869321,Netherlands,Argentina,Denzel Dumfries,Netherlands,89,113.5,52.9,Right Foot,Open Play,Half Volley,False,True,Off T,0.047394842,11,True,0
+3869321,Netherlands,Argentina,Steven Berghuis,Netherlands,92,97.2,37.9,Left Foot,Free Kick,Normal,False,False,Blocked,0.08017064,11,True,0
+3869321,Netherlands,Argentina,Wout Weghorst,Netherlands,100,111.8,39.9,Left Foot,Open Play,Normal,True,False,Goal,0.21959315,11,True,1
+3869321,Netherlands,Argentina,Lionel Andrés Messi Cuccittini,Argentina,109,101.1,53.3,Left Foot,Open Play,Normal,True,False,Off T,0.035418287,11,True,0
+3869321,Netherlands,Argentina,Luuk de Jong,Netherlands,112,110.9,28.4,Left Foot,Open Play,Volley,False,True,Blocked,0.05290734,11,True,0
+3869321,Netherlands,Argentina,Lautaro Javier Martínez,Argentina,113,109.5,45.9,Right Foot,Open Play,Normal,False,True,Blocked,0.2245604,11,True,0
+3869321,Netherlands,Argentina,Enzo Fernandez,Argentina,114,94.2,43.8,Left Foot,Open Play,Normal,False,False,Blocked,0.032085553,11,True,0
+3869321,Netherlands,Argentina,Germán Alejandro Pezzella,Argentina,115,112.5,31.3,Head,Open Play,Normal,True,False,Off T,0.04452438,11,True,0
+3869321,Netherlands,Argentina,Lautaro Javier Martínez,Argentina,118,97.6,38.6,Left Foot,Open Play,Normal,True,True,Saved,0.08241133,7,True,0
+3869321,Netherlands,Argentina,Lionel Andrés Messi Cuccittini,Argentina,119,96.6,41.6,Left Foot,Open Play,Normal,True,False,Blocked,0.04201436,10,True,0
+3869321,Netherlands,Argentina,Enzo Fernandez,Argentina,120,97.2,49.3,Right Foot,Open Play,Normal,False,False,Post,0.038940463,11,True,0
+3869321,Netherlands,Argentina,Virgil van Dijk,Netherlands,120,108.1,40.1,Right Foot,Penalty,Normal,False,False,Saved,0.7835,0,False,0
+3869321,Netherlands,Argentina,Lionel Andrés Messi Cuccittini,Argentina,121,108.1,40.1,Left Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869321,Netherlands,Argentina,Steven Berghuis,Netherlands,121,108.1,40.1,Left Foot,Penalty,Normal,False,False,Saved,0.7835,0,False,0
+3869321,Netherlands,Argentina,Leandro Daniel Paredes,Argentina,122,108.1,40.1,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869321,Netherlands,Argentina,Teun Koopmeiners,Netherlands,123,108.1,40.1,Left Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869321,Netherlands,Argentina,Gonzalo Ariel Montiel,Argentina,124,108.1,40.1,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869321,Netherlands,Argentina,Wout Weghorst,Netherlands,124,108.1,40.1,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869321,Netherlands,Argentina,Enzo Fernandez,Argentina,126,108.1,40.1,Right Foot,Penalty,Normal,False,False,Off T,0.7835,1,True,0
+3869321,Netherlands,Argentina,Luuk de Jong,Netherlands,126,108.1,40.1,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869321,Netherlands,Argentina,Lautaro Javier Martínez,Argentina,127,108.1,40.1,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3857292,Costa Rica,Germany,Jamal Musiala,Germany,1,99.6,29.7,Right Foot,Open Play,Normal,False,False,Saved,0.06331741,10,True,0
+3857292,Costa Rica,Germany,Leon Goretzka,Germany,6,109.5,48.0,Right Foot,Open Play,Normal,False,True,Wayward,0.15352516,10,True,0
+3857292,Costa Rica,Germany,Thomas Müller,Germany,8,108.2,42.4,Head,Open Play,Diving Header,False,False,Off T,0.14610097,9,True,0
+3857292,Costa Rica,Germany,Serge Gnabry,Germany,9,111.9,33.1,Head,Open Play,Normal,False,False,Goal,0.0895267,10,True,1
+3857292,Costa Rica,Germany,Leon Goretzka,Germany,13,113.1,35.8,Head,Open Play,Normal,False,False,Saved,0.18187125,8,True,0
+3857292,Costa Rica,Germany,Thomas Müller,Germany,20,111.6,41.1,Head,Open Play,Normal,True,False,Wayward,0.069567084,9,True,0
+3857292,Costa Rica,Germany,Serge Gnabry,Germany,29,105.2,30.9,Right Foot,Open Play,Normal,False,False,Blocked,0.044056788,10,True,0
+3857292,Costa Rica,Germany,Joshua Kimmich,Germany,34,92.4,55.8,Right Foot,Open Play,Normal,False,False,Saved,0.011488004,10,True,0
+3857292,Costa Rica,Germany,Jamal Musiala,Germany,35,105.7,33.6,Right Foot,Open Play,Normal,False,False,Off T,0.16202919,9,True,0
+3857292,Costa Rica,Germany,Serge Gnabry,Germany,38,106.4,28.9,Right Foot,Open Play,Normal,False,False,Off T,0.06251996,10,True,0
+3857292,Costa Rica,Germany,Keysher Fuller Spence,Costa Rica,41,107.3,51.1,Right Foot,Open Play,Half Volley,False,False,Saved,0.14103858,3,True,0
+3857292,Costa Rica,Germany,Leroy Sané,Germany,44,98.5,47.8,Left Foot,Open Play,Normal,True,False,Off T,0.080942705,9,True,0
+3857292,Costa Rica,Germany,Leroy Sané,Germany,45,99.5,44.5,Left Foot,Open Play,Normal,False,False,Blocked,0.078109905,10,True,0
+3857292,Costa Rica,Germany,Keysher Fuller Spence,Costa Rica,51,108.9,54.5,Right Foot,Open Play,Normal,False,True,Blocked,0.050267275,9,True,0
+3857292,Costa Rica,Germany,Yeltsin Ignacio Tejeda Valverde,Costa Rica,51,97.2,48.9,Right Foot,Open Play,Half Volley,True,False,Saved,0.042256437,10,True,0
+3857292,Costa Rica,Germany,Serge Gnabry,Germany,54,100.7,26.9,Right Foot,Open Play,Normal,False,True,Blocked,0.029866349,10,True,0
+3857292,Costa Rica,Germany,Leroy Sané,Germany,54,91.0,39.6,Left Foot,Open Play,Normal,False,False,Off T,0.02438984,10,True,0
+3857292,Costa Rica,Germany,Kendall Jamaal Waston Manley,Costa Rica,57,108.9,45.4,Head,Open Play,Diving Header,False,False,Saved,0.099276,6,True,0
+3857292,Costa Rica,Germany,Yeltsin Ignacio Tejeda Valverde,Costa Rica,57,114.3,38.1,Right Foot,Open Play,Normal,False,True,Goal,0.4798206,6,True,1
+3857292,Costa Rica,Germany,Jamal Musiala,Germany,60,111.2,28.5,Left Foot,Open Play,Normal,False,False,Post,0.082946144,8,True,0
+3857292,Costa Rica,Germany,Jamal Musiala,Germany,60,117.3,31.5,Right Foot,Open Play,Volley,False,True,Off T,0.1066145,7,True,0
+3857292,Costa Rica,Germany,Thomas Müller,Germany,61,106.3,47.2,Right Foot,Open Play,Normal,False,False,Blocked,0.05438086,8,True,0
+3857292,Costa Rica,Germany,Antonio Rüdiger,Germany,61,114.5,44.2,Right Foot,Open Play,Normal,True,True,Post,0.41498688,10,True,0
+3857292,Costa Rica,Germany,Jamal Musiala,Germany,66,100.6,27.6,Right Foot,Open Play,Normal,False,False,Post,0.037713535,10,True,0
+3857292,Costa Rica,Germany,Kai Havertz,Germany,66,107.3,35.1,Right Foot,Open Play,Half Volley,False,False,Off T,0.110909514,9,True,0
+3857292,Costa Rica,Germany,Juan Pablo Vargas Campos,Costa Rica,69,116.1,43.1,Left Foot,Open Play,Volley,False,True,Saved,0.18427365,8,True,0
+3857292,Costa Rica,Germany,Kai Havertz,Germany,72,109.3,42.6,Right Foot,Open Play,Half Volley,False,False,Goal,0.4749194,9,True,1
+3857292,Costa Rica,Germany,Kai Havertz,Germany,73,102.8,36.0,Left Foot,Open Play,Normal,False,True,Off T,0.14038351,9,True,0
+3857292,Costa Rica,Germany,Niclas Füllkrug,Germany,75,115.2,44.6,Right Foot,Open Play,Half Volley,False,True,Saved,0.36338806,5,True,0
+3857292,Costa Rica,Germany,Jewison Bennette,Costa Rica,79,94.4,46.4,Left Foot,Open Play,Normal,False,False,Off T,0.037811525,8,True,0
+3857292,Costa Rica,Germany,Jamal Musiala,Germany,83,104.6,30.8,Right Foot,Open Play,Normal,False,False,Off T,0.060394496,10,True,0
+3857292,Costa Rica,Germany,Kai Havertz,Germany,84,113.1,37.6,Left Foot,Open Play,Half Volley,False,True,Goal,0.31018513,9,True,1
+3857292,Costa Rica,Germany,Kai Havertz,Germany,85,110.4,27.0,Left Foot,Open Play,Normal,False,False,Saved,0.11890341,8,True,0
+3857292,Costa Rica,Germany,Mario Götze,Germany,85,107.0,43.6,Head,Open Play,Normal,False,False,Saved,0.066507556,8,True,0
+3857292,Costa Rica,Germany,Niclas Füllkrug,Germany,88,114.8,42.5,Left Foot,Open Play,Half Volley,False,True,Goal,0.510154,7,True,1
+3857292,Costa Rica,Germany,Niclas Füllkrug,Germany,94,101.1,39.1,Right Foot,Open Play,Half Volley,False,False,Blocked,0.046867393,10,True,0
+3857292,Costa Rica,Germany,Niclas Füllkrug,Germany,95,117.9,32.7,Head,Open Play,Normal,False,False,Off T,0.13407986,9,True,0
+3857292,Costa Rica,Germany,Jamal Musiala,Germany,99,107.5,40.3,Left Foot,Open Play,Normal,False,False,Saved,0.085460834,10,True,0
+3857295,Japan,Costa Rica,Ritsu Doan,Japan,2,91.7,53.8,Left Foot,Open Play,Half Volley,False,True,Wayward,0.015573137,10,True,0
+3857295,Japan,Costa Rica,Gerson Torres Barrantes,Costa Rica,3,90.1,47.7,Left Foot,Open Play,Volley,False,True,Wayward,0.01353695,11,True,0
+3857295,Japan,Costa Rica,Francisco Javier Calvo Quesada,Costa Rica,34,91.0,26.8,Left Foot,Open Play,Half Volley,False,True,Blocked,0.014244432,10,True,0
+3857295,Japan,Costa Rica,Joel Nathaniel Campbell Samuels,Costa Rica,34,101.0,29.1,Left Foot,Open Play,Normal,False,True,Off T,0.051288527,10,True,0
+3857295,Japan,Costa Rica,Wataru Endo,Japan,37,100.1,51.7,Left Foot,Open Play,Normal,False,False,Blocked,0.03132781,11,True,0
+3857295,Japan,Costa Rica,Hidemasa Morita,Japan,45,101.4,30.9,Right Foot,Open Play,Normal,False,False,Saved,0.09737273,11,True,0
+3857295,Japan,Costa Rica,Takuma Asano,Japan,45,104.1,50.2,Right Foot,Open Play,Volley,False,True,Blocked,0.051375452,10,True,0
+3857295,Japan,Costa Rica,Wataru Endo,Japan,47,95.2,41.1,Right Foot,Open Play,Normal,True,False,Blocked,0.042255066,9,True,0
+3857295,Japan,Costa Rica,Takuma Asano,Japan,47,107.6,37.5,Head,Open Play,Normal,False,False,Saved,0.08747226,10,True,0
+3857295,Japan,Costa Rica,Ko Itakura,Japan,49,105.0,40.0,Left Foot,Open Play,Normal,False,False,Blocked,0.07774679,10,True,0
+3857295,Japan,Costa Rica,Wataru Endo,Japan,49,103.1,34.1,Right Foot,Open Play,Normal,False,False,Blocked,0.04122181,10,True,0
+3857295,Japan,Costa Rica,Yuki Soma,Japan,56,105.4,22.1,Right Foot,Open Play,Normal,False,False,Wayward,0.022210024,9,True,0
+3857295,Japan,Costa Rica,Yuki Soma,Japan,62,98.1,35.7,Right Foot,Free Kick,Normal,False,False,Off T,0.08557594,11,True,0
+3857295,Japan,Costa Rica,Daichi Kamada,Japan,71,101.2,43.2,Right Foot,Free Kick,Normal,False,False,Blocked,0.10029054,11,True,0
+3857295,Japan,Costa Rica,Yuki Soma,Japan,71,95.7,44.3,Right Foot,Open Play,Half Volley,False,False,Blocked,0.027111016,11,True,0
+3857295,Japan,Costa Rica,Keysher Fuller Spence,Costa Rica,80,102.6,47.5,Left Foot,Open Play,Normal,False,False,Goal,0.120298475,8,True,1
+3857295,Japan,Costa Rica,Daichi Kamada,Japan,87,108.0,37.6,Right Foot,Open Play,Normal,False,True,Saved,0.09400092,9,True,0
+3869685,Argentina,France,Alexis Mac Allister,Argentina,4,92.4,30.0,Right Foot,Open Play,Normal,False,False,Saved,0.024542088,8,True,0
+3869685,Argentina,France,Rodrigo Javier De Paul,Argentina,7,99.2,47.9,Right Foot,Open Play,Normal,False,False,Blocked,0.062813334,11,True,0
+3869685,Argentina,France,Ángel Fabián Di María Hernández,Argentina,16,103.1,34.6,Right Foot,Open Play,Normal,False,True,Off T,0.106800534,7,True,0
+3869685,Argentina,France,Lionel Andrés Messi Cuccittini,Argentina,22,108.0,40.0,Left Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869685,Argentina,France,Alexis Mac Allister,Argentina,31,94.3,23.5,Right Foot,Open Play,Half Volley,False,True,Wayward,0.010577817,10,True,0
+3869685,Argentina,France,Ángel Fabián Di María Hernández,Argentina,35,111.8,32.1,Left Foot,Open Play,Normal,False,True,Goal,0.30340916,6,True,1
+3869685,Argentina,France,Rodrigo Javier De Paul,Argentina,48,103.3,52.3,Right Foot,Open Play,Volley,False,True,Saved,0.040216275,7,True,0
+3869685,Argentina,France,Julián Álvarez,Argentina,58,110.5,24.9,Left Foot,Open Play,Normal,False,False,Saved,0.05953379,6,True,0
+3869685,Argentina,France,Lionel Andrés Messi Cuccittini,Argentina,59,109.7,46.0,Right Foot,Open Play,Normal,False,False,Off T,0.11555985,9,True,0
+3869685,Argentina,France,Randal Kolo Muani,France,67,113.4,34.6,Head,Open Play,Normal,True,False,Off T,0.09618377,11,True,0
+3869685,Argentina,France,Kylian Mbappé Lottin,France,70,102.5,27.9,Right Foot,Open Play,Normal,False,False,Off T,0.050644457,10,True,0
+3869685,Argentina,France,Enzo Fernandez,Argentina,71,98.9,32.2,Right Foot,Open Play,Normal,False,False,Saved,0.041589838,10,True,0
+3869685,Argentina,France,Kylian Mbappé Lottin,France,79,108.0,40.0,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869685,Argentina,France,Kylian Mbappé Lottin,France,80,104.8,30.1,Right Foot,Open Play,Volley,False,True,Goal,0.1017027,8,True,1
+3869685,Argentina,France,Enzo Fernandez,Argentina,83,92.2,35.9,Right Foot,Open Play,Normal,False,False,Blocked,0.030159522,11,True,0
+3869685,Argentina,France,Kylian Mbappé Lottin,France,92,95.9,32.2,Right Foot,Open Play,Normal,False,False,Blocked,0.0324491,8,True,0
+3869685,Argentina,France,Adrien Rabiot,France,93,108.9,28.5,Left Foot,Open Play,Normal,False,True,Saved,0.09333491,10,True,0
+3869685,Argentina,France,Lionel Andrés Messi Cuccittini,Argentina,96,96.2,40.9,Left Foot,Open Play,Normal,False,False,Saved,0.0430315,9,True,0
+3869685,Argentina,France,Alexis Mac Allister,Argentina,92,98.2,23.8,Right Foot,Open Play,Half Volley,False,True,Off T,0.019259434,10,True,0
+3869685,Argentina,France,Youssouf Fofana,France,99,89.8,39.9,Right Foot,Open Play,Normal,False,False,Blocked,0.023031652,11,True,0
+3869685,Argentina,France,Lautaro Javier Martínez,Argentina,104,108.8,45.3,Right Foot,Open Play,Normal,False,False,Blocked,0.23260574,6,True,0
+3869685,Argentina,France,Gonzalo Ariel Montiel,Argentina,104,96.3,49.4,Right Foot,Open Play,Half Volley,False,True,Blocked,0.020604363,9,True,0
+3869685,Argentina,France,Lautaro Javier Martínez,Argentina,105,105.1,33.5,Left Foot,Open Play,Half Volley,False,False,Off T,0.14029205,4,True,0
+3869685,Argentina,France,Lionel Andrés Messi Cuccittini,Argentina,106,103.6,55.8,Left Foot,Open Play,Half Volley,False,True,Saved,0.024784861,10,True,0
+3869685,Argentina,France,Lautaro Javier Martínez,Argentina,107,114.4,52.0,Right Foot,Open Play,Normal,False,False,Saved,0.10407211,7,True,0
+3869685,Argentina,France,Lionel Andrés Messi Cuccittini,Argentina,107,116.6,43.0,Right Foot,Open Play,Half Volley,False,True,Goal,0.48840353,7,True,1
+3869685,Argentina,France,Kylian Mbappé Lottin,France,115,101.4,26.6,Right Foot,Open Play,Normal,False,False,Blocked,0.03075741,11,True,0
+3869685,Argentina,France,Kylian Mbappé Lottin,France,117,108.0,40.0,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869685,Argentina,France,Randal Kolo Muani,France,122,103.7,45.1,Right Foot,Open Play,Half Volley,False,True,Saved,0.27751395,5,True,0
+3869685,Argentina,France,Lautaro Javier Martínez,Argentina,122,110.8,41.6,Head,Open Play,Normal,False,False,Off T,0.10655013,7,True,0
+3869685,Argentina,France,Kylian Mbappé Lottin,France,120,108.1,40.1,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869685,Argentina,France,Lionel Andrés Messi Cuccittini,Argentina,121,108.1,40.1,Left Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869685,Argentina,France,Kingsley Coman,France,121,108.1,40.1,Right Foot,Penalty,Normal,False,False,Saved,0.7835,0,False,0
+3869685,Argentina,France,Paulo Bruno Exequiel Dybala,Argentina,122,108.1,40.1,Left Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869685,Argentina,France,Aurélien Djani Tchouaméni,France,123,108.1,40.1,Right Foot,Penalty,Normal,False,False,Off T,0.7835,1,True,0
+3869685,Argentina,France,Leandro Daniel Paredes,Argentina,124,108.1,40.1,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869685,Argentina,France,Randal Kolo Muani,France,125,108.1,40.1,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869685,Argentina,France,Gonzalo Ariel Montiel,Argentina,125,108.1,40.1,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869684,Croatia,Morocco,Joško Gvardiol,Croatia,6,108.8,38.0,Head,Open Play,Diving Header,False,False,Goal,0.1243582,11,True,1
+3869684,Croatia,Morocco,Achraf Dari,Morocco,8,115.6,39.0,Head,Open Play,Normal,False,False,Goal,0.4178385,10,True,1
+3869684,Croatia,Morocco,Mislav Oršić,Croatia,9,99.5,23.8,Right Foot,Open Play,Normal,False,False,Off T,0.02730659,11,True,0
+3869684,Croatia,Morocco,Josip Stanišić,Croatia,13,94.4,41.3,Right Foot,Open Play,Normal,False,True,Off T,0.040524755,9,True,0
+3869684,Croatia,Morocco,Mislav Oršić,Croatia,17,104.9,38.8,Right Foot,Open Play,Normal,False,False,Blocked,0.11308218,5,True,0
+3869684,Croatia,Morocco,Andrej Kramarić,Croatia,17,111.3,34.8,Head,Open Play,Normal,False,False,Saved,0.13429043,10,True,0
+3869684,Croatia,Morocco,Luka Modrić,Croatia,23,101.2,49.5,Left Foot,Open Play,Normal,False,False,Saved,0.07012748,11,True,0
+3869684,Croatia,Morocco,Sofiane Boufal,Morocco,32,112.4,29.5,Left Foot,Open Play,Volley,False,True,Off T,0.08611878,10,True,0
+3869684,Croatia,Morocco,Youssef En-Nesyri,Morocco,36,117.8,48.9,Head,Open Play,Normal,True,False,Off T,0.04761149,11,True,0
+3869684,Croatia,Morocco,Hakim Ziyech,Morocco,39,90.6,53.5,Left Foot,Open Play,Normal,False,False,Off T,0.014617449,10,True,0
+3869684,Croatia,Morocco,Mislav Oršić,Croatia,41,106.5,21.3,Right Foot,Open Play,Normal,False,True,Goal,0.013095795,9,True,1
+3869684,Croatia,Morocco,Marko Livaja,Croatia,46,90.5,39.5,Right Foot,Open Play,Normal,False,False,Blocked,0.02019975,9,True,0
+3869684,Croatia,Morocco,Mislav Oršić,Croatia,46,100.8,24.2,Right Foot,Open Play,Normal,False,False,Blocked,0.028195048,10,True,0
+3869684,Croatia,Morocco,Mislav Oršić,Croatia,54,87.5,26.6,Right Foot,Open Play,Normal,False,True,Off T,0.0065055056,11,True,0
+3869684,Croatia,Morocco,Youssef En-Nesyri,Morocco,64,110.6,40.5,Head,Open Play,Normal,True,False,Blocked,0.072652236,10,True,0
+3869684,Croatia,Morocco,Nikola Vlašić,Croatia,70,90.9,36.9,Right Foot,Open Play,Normal,False,False,Off T,0.03597725,8,True,0
+3869684,Croatia,Morocco,Youssef En-Nesyri,Morocco,74,115.5,48.3,Left Foot,Open Play,Half Volley,False,False,Saved,0.16040824,8,True,0
+3869684,Croatia,Morocco,Mateo Kovačić,Croatia,86,110.3,29.2,Left Foot,Open Play,Normal,False,False,Off T,0.23560598,8,True,0
+3869684,Croatia,Morocco,Youssef En-Nesyri,Morocco,89,110.9,36.5,Head,Open Play,Normal,True,False,Blocked,0.057190012,10,True,0
+3869684,Croatia,Morocco,Hakim Ziyech,Morocco,90,89.6,46.9,Left Foot,Open Play,Normal,False,False,Off T,0.021768013,11,True,0
+3869684,Croatia,Morocco,Youssef En-Nesyri,Morocco,95,113.6,43.4,Head,Open Play,Normal,True,False,Off T,0.1132524,10,True,0
+3857256,Serbia,Switzerland,Granit Xhaka,Switzerland,0,96.0,38.8,Left Foot,Open Play,Half Volley,False,True,Blocked,0.036565553,8,True,0
+3857256,Serbia,Switzerland,Breel-Donald Embolo,Switzerland,0,113.1,40.7,Left Foot,Open Play,Half Volley,False,True,Saved,0.35328916,7,True,0
+3857256,Serbia,Switzerland,Granit Xhaka,Switzerland,0,103.8,41.9,Right Foot,Open Play,Half Volley,False,True,Saved,0.06952749,10,True,0
+3857256,Serbia,Switzerland,Nikola Milenković,Serbia,4,112.2,36.8,Head,Open Play,Normal,False,False,Off T,0.08160872,11,True,0
+3857256,Serbia,Switzerland,Andrija Živković,Serbia,10,97.8,51.5,Left Foot,Open Play,Normal,False,False,Post,0.030001678,10,True,0
+3857256,Serbia,Switzerland,Dušan Vlahović,Serbia,10,115.4,38.6,Other,Open Play,Normal,False,False,Saved,0.5168786,9,True,0
+3857256,Serbia,Switzerland,Remo Freuler,Switzerland,13,107.8,35.9,Left Foot,Open Play,Half Volley,False,True,Blocked,0.09611784,8,True,0
+3857256,Serbia,Switzerland,Xherdan Shaqiri,Switzerland,19,107.5,50.6,Left Foot,Open Play,Normal,False,True,Goal,0.06969889,8,True,1
+3857256,Serbia,Switzerland,Granit Xhaka,Switzerland,21,97.3,33.7,Left Foot,Open Play,Normal,False,True,Saved,0.04476528,8,True,0
+3857256,Serbia,Switzerland,Dušan Vlahović,Serbia,22,109.6,35.4,Head,Open Play,Normal,False,False,Saved,0.08628477,10,True,0
+3857256,Serbia,Switzerland,Aleksandar Mitrović,Serbia,25,108.3,38.6,Head,Open Play,Normal,False,False,Goal,0.06371751,6,True,1
+3857256,Serbia,Switzerland,Xherdan Shaqiri,Switzerland,29,107.7,49.2,Left Foot,Open Play,Normal,True,False,Off T,0.3934682,8,True,0
+3857256,Serbia,Switzerland,Dušan Vlahović,Serbia,34,106.2,31.8,Left Foot,Open Play,Normal,False,True,Goal,0.15928414,8,True,1
+3857256,Serbia,Switzerland,Ruben Vargas,Switzerland,37,101.0,47.3,Right Foot,Open Play,Normal,False,True,Blocked,0.0683221,10,True,0
+3857256,Serbia,Switzerland,Breel-Donald Embolo,Switzerland,43,114.4,36.9,Right Foot,Open Play,Normal,False,True,Goal,0.72697556,8,True,1
+3857256,Serbia,Switzerland,Aleksandar Mitrović,Serbia,47,101.7,33.7,Right Foot,Open Play,Volley,False,True,Wayward,0.056521177,8,True,0
+3857256,Serbia,Switzerland,Remo Freuler,Switzerland,47,107.2,41.2,Left Foot,Open Play,Half Volley,False,True,Goal,0.15381548,9,True,1
+3857256,Serbia,Switzerland,Fabian Lukas Schär,Switzerland,56,110.7,30.5,Right Foot,Open Play,Volley,False,True,Blocked,0.07925899,11,True,0
+3857256,Serbia,Switzerland,Breel-Donald Embolo,Switzerland,56,116.1,39.3,Right Foot,Open Play,Half Volley,False,True,Off T,0.6647709,11,True,0
+3857256,Serbia,Switzerland,Dušan Tadić,Serbia,60,107.4,31.7,Left Foot,Open Play,Half Volley,False,False,Off T,0.061684445,10,True,0
+3857256,Serbia,Switzerland,Aleksandar Mitrović,Serbia,70,106.2,25.8,Right Foot,Open Play,Normal,False,False,Blocked,0.03203667,8,True,0
+3857256,Serbia,Switzerland,Luka Jović,Serbia,72,102.2,43.2,Head,Open Play,Normal,True,False,Blocked,0.02594082,11,True,0
+3857256,Serbia,Switzerland,Manuel Obafemi Akanji,Switzerland,81,99.4,52.7,Right Foot,Open Play,Normal,False,True,Off T,0.030122569,10,True,0
+3857256,Serbia,Switzerland,Christian Fassnacht,Switzerland,88,105.3,28.9,Right Foot,Open Play,Normal,False,False,Saved,0.31681746,7,True,0
+3857256,Serbia,Switzerland,Luka Jović,Serbia,91,105.0,39.8,Head,Open Play,Normal,True,False,Off T,0.03223471,10,True,0
+3857256,Serbia,Switzerland,Nemanja Radonjić,Serbia,99,105.7,51.3,Left Foot,Open Play,Half Volley,False,True,Off T,0.042810295,11,True,0
+3869151,Argentina,Australia,Alejandro Darío Gómez,Argentina,16,98.2,20.1,Right Foot,Open Play,Normal,False,False,Off T,0.011147299,10,True,0
+3869151,Argentina,Australia,Harry Souttar,Australia,28,111.9,44.0,Head,Open Play,Normal,True,False,Blocked,0.06809473,11,True,0
+3869151,Argentina,Australia,Lionel Andrés Messi Cuccittini,Argentina,34,104.2,48.9,Left Foot,Open Play,Normal,False,False,Goal,0.06663833,11,True,1
+3869151,Argentina,Australia,Lionel Andrés Messi Cuccittini,Argentina,49,99.8,38.5,Left Foot,Open Play,Normal,False,False,Saved,0.04517154,10,True,0
+3869151,Argentina,Australia,Julián Álvarez,Argentina,56,110.4,50.3,Right Foot,Open Play,Normal,False,False,Goal,0.28060678,7,True,1
+3869151,Argentina,Australia,Lionel Andrés Messi Cuccittini,Argentina,65,95.4,33.6,Left Foot,Open Play,Normal,False,False,Off T,0.032841697,10,True,0
+3869151,Argentina,Australia,Nicolás Alejandro Tagliafico,Argentina,74,103.2,24.9,Left Foot,Open Play,Normal,False,False,Off T,0.05181273,7,True,0
+3869151,Argentina,Australia,Craig Goodwin,Australia,76,98.2,22.6,Left Foot,Open Play,Half Volley,False,True,Blocked,0.013616442,9,True,0
+3869151,Argentina,Australia,Aziz Eraltay Behich,Australia,80,110.6,33.2,Right Foot,Open Play,Normal,False,False,Blocked,0.07721693,8,True,0
+3869151,Argentina,Australia,Ajdin Hrustic,Australia,80,100.0,52.7,Left Foot,Open Play,Normal,True,False,Off T,0.033247408,11,True,0
+3869151,Argentina,Australia,Lautaro Javier Martínez,Argentina,87,108.3,52.3,Right Foot,Open Play,Normal,False,True,Off T,0.051439364,7,True,0
+3869151,Argentina,Australia,Lautaro Javier Martínez,Argentina,88,107.6,31.9,Right Foot,Open Play,Normal,False,True,Off T,0.24890411,6,True,0
+3869151,Argentina,Australia,Lautaro Javier Martínez,Argentina,92,109.1,31.8,Left Foot,Open Play,Normal,False,False,Saved,0.37209997,6,True,0
+3869151,Argentina,Australia,Lionel Andrés Messi Cuccittini,Argentina,92,104.6,52.2,Left Foot,Open Play,Normal,False,False,Off T,0.055600196,7,True,0
+3869151,Argentina,Australia,Exequiel Alejandro Palacios,Argentina,93,103.6,50.1,Right Foot,Open Play,Normal,False,False,Blocked,0.046685893,6,True,0
+3869151,Argentina,Australia,Lionel Andrés Messi Cuccittini,Argentina,93,102.2,40.0,Left Foot,Open Play,Normal,True,False,Blocked,0.032042325,7,True,0
+3869151,Argentina,Australia,Lautaro Javier Martínez,Argentina,93,108.3,30.8,Left Foot,Open Play,Normal,False,False,Saved,0.076142184,7,True,0
+3869151,Argentina,Australia,Lionel Andrés Messi Cuccittini,Argentina,94,106.4,37.0,Left Foot,Open Play,Half Volley,False,True,Wayward,0.110446885,7,True,0
+3869151,Argentina,Australia,Garang Kuol,Australia,96,113.1,49.4,Right Foot,Open Play,Normal,False,False,Saved,0.23394231,8,True,0
+3857257,Australia,Denmark,Riley McGree,Australia,2,94.6,46.6,Left Foot,Open Play,Normal,False,False,Blocked,0.038979717,9,True,0
+3857257,Australia,Denmark,Jesper Lindstrøm,Denmark,10,110.1,43.9,Right Foot,Open Play,Normal,False,True,Blocked,0.09599891,9,True,0
+3857257,Australia,Denmark,Mathias Jensen,Denmark,10,112.7,56.3,Right Foot,Open Play,Normal,False,False,Saved,0.019605601,6,True,0
+3857257,Australia,Denmark,Andreas Skov Olsen,Denmark,13,104.7,50.7,Right Foot,Open Play,Normal,False,False,Off T,0.10059545,10,True,0
+3857257,Australia,Denmark,Riley McGree,Australia,21,101.3,59.0,Left Foot,Open Play,Half Volley,False,False,Saved,0.010740947,7,True,0
+3857257,Australia,Denmark,Andreas Skov Olsen,Denmark,24,109.6,50.5,Right Foot,Open Play,Normal,False,True,Saved,0.09373255,10,True,0
+3857257,Australia,Denmark,Christian Dannemann Eriksen,Denmark,28,102.9,25.6,Right Foot,Open Play,Normal,False,False,Off T,0.035615563,8,True,0
+3857257,Australia,Denmark,Mitchell Thomas Duke,Australia,31,102.5,36.7,Head,Open Play,Normal,False,False,Saved,0.037495814,10,True,0
+3857257,Australia,Denmark,Mitchell Thomas Duke,Australia,40,98.3,20.9,Right Foot,Open Play,Normal,False,False,Saved,0.010397313,10,True,0
+3857257,Australia,Denmark,Aziz Eraltay Behich,Australia,46,100.2,34.1,Right Foot,Open Play,Half Volley,False,True,Blocked,0.049681988,11,True,0
+3857257,Australia,Denmark,Jackson Irvine,Australia,47,109.6,30.8,Left Foot,Open Play,Half Volley,False,True,Off T,0.17342122,9,True,0
+3857257,Australia,Denmark,Andreas Skov Olsen,Denmark,51,107.2,52.9,Left Foot,Open Play,Normal,False,False,Blocked,0.046983063,10,True,0
+3857257,Australia,Denmark,Mathew Leckie,Australia,59,105.7,31.5,Left Foot,Open Play,Normal,False,False,Goal,0.11353828,4,True,1
+3857257,Australia,Denmark,Andreas Skov Olsen,Denmark,68,103.1,49.3,Left Foot,Open Play,Normal,True,False,Blocked,0.070518844,9,True,0
+3857257,Australia,Denmark,Joachim Andersen,Denmark,68,113.9,52.3,Head,Open Play,Normal,True,False,Off T,0.020115681,11,True,0
+3857257,Australia,Denmark,Alexander Hartmann Bah,Denmark,76,99.4,54.5,Right Foot,Open Play,Half Volley,False,True,Blocked,0.019515881,9,True,0
+3857257,Australia,Denmark,Kasper Dolberg,Denmark,76,105.2,39.6,Left Foot,Open Play,Backheel,False,True,Saved,0.049264465,9,True,0
+3857257,Australia,Denmark,Jesper Lindstrøm,Denmark,81,97.5,38.2,Right Foot,Open Play,Normal,False,False,Blocked,0.048889678,10,True,0
+3857257,Australia,Denmark,Keanu Baccus,Australia,84,97.7,47.5,Right Foot,Open Play,Normal,False,False,Blocked,0.035468098,8,True,0
+3857257,Australia,Denmark,Alexander Hartmann Bah,Denmark,87,108.6,57.0,Right Foot,Open Play,Normal,False,True,Off T,0.03670106,9,True,0
+3857257,Australia,Denmark,Kasper Dolberg,Denmark,94,117.6,33.5,Right Foot,Open Play,Backheel,False,True,Saved,0.08217044,10,True,0
+3857257,Australia,Denmark,Andreas Evald Cornelius,Denmark,94,116.6,51.6,Head,Open Play,Normal,False,False,Off T,0.017447446,11,True,0
+3857258,Brazil,Serbia,Neymar da Silva Santos Junior,Brazil,12,119.2,0.7,Right Foot,Corner,Normal,False,False,Saved,0.00018,11,True,0
+3857258,Brazil,Serbia,Neymar da Silva Santos Junior,Brazil,20,91.6,29.2,Right Foot,Open Play,Normal,False,False,Blocked,0.020173745,10,True,0
+3857258,Brazil,Serbia,Carlos Henrique Casimiro,Brazil,20,84.3,34.2,Right Foot,Open Play,Normal,False,False,Saved,0.0075366697,10,True,0
+3857258,Brazil,Serbia,Raphael Dias Belloli,Brazil,34,105.3,49.2,Left Foot,Open Play,Half Volley,True,False,Saved,0.119197816,10,True,0
+3857258,Brazil,Serbia,Filip Mladenović,Serbia,36,113.6,28.9,Head,Open Play,Normal,True,False,Off T,0.026318645,8,True,0
+3857258,Brazil,Serbia,Vinícius José Paixão de Oliveira Júnior,Brazil,40,113.2,27.0,Right Foot,Open Play,Half Volley,False,False,Off T,0.09814694,4,True,0
+3857258,Brazil,Serbia,Raphael Dias Belloli,Brazil,45,105.9,47.3,Left Foot,Open Play,Normal,False,False,Saved,0.4224228,6,True,0
+3857258,Brazil,Serbia,Neymar da Silva Santos Junior,Brazil,49,99.1,27.0,Right Foot,Free Kick,Normal,False,False,Blocked,0.06281959,11,True,0
+3857258,Brazil,Serbia,Thiago Emiliano da Silva,Brazil,50,113.1,34.1,Head,Open Play,Normal,False,False,Blocked,0.06673048,11,True,0
+3857258,Brazil,Serbia,Richarlison de Andrade,Brazil,50,115.8,29.3,Right Foot,Open Play,Half Volley,False,False,Blocked,0.0399856,11,True,0
+3857258,Brazil,Serbia,Danilo Luiz da Silva,Brazil,53,95.9,54.2,Right Foot,Open Play,Volley,False,True,Wayward,0.016877638,10,True,0
+3857258,Brazil,Serbia,Neymar da Silva Santos Junior,Brazil,54,107.5,38.9,Left Foot,Open Play,Half Volley,False,True,Off T,0.11246919,11,True,0
+3857258,Brazil,Serbia,Alex Sandro Lobo Silva,Brazil,59,88.0,32.0,Left Foot,Open Play,Normal,False,False,Post,0.021819543,10,True,0
+3857258,Brazil,Serbia,Vinícius José Paixão de Oliveira Júnior,Brazil,59,105.0,20.1,Right Foot,Open Play,Normal,False,False,Off T,0.009459062,10,True,0
+3857258,Brazil,Serbia,Vinícius José Paixão de Oliveira Júnior,Brazil,61,110.0,26.9,Right Foot,Open Play,Normal,False,True,Saved,0.07986015,10,True,0
+3857258,Brazil,Serbia,Richarlison de Andrade,Brazil,61,114.5,41.8,Right Foot,Open Play,Volley,False,True,Goal,0.568145,10,True,1
+3857258,Brazil,Serbia,Vinícius José Paixão de Oliveira Júnior,Brazil,66,109.1,28.2,Left Foot,Open Play,Normal,False,False,Off T,0.14253756,6,True,0
+3857258,Brazil,Serbia,Strahinja Pavlović,Serbia,68,111.8,38.5,Head,Open Play,Normal,True,False,Off T,0.098937765,10,True,0
+3857258,Brazil,Serbia,Darko Lazović,Serbia,69,95.6,50.9,Right Foot,Open Play,Half Volley,False,True,Off T,0.018288644,11,True,0
+3857258,Brazil,Serbia,Richarlison de Andrade,Brazil,72,107.1,39.6,Right Foot,Open Play,Volley,False,False,Goal,0.07569885,9,True,1
+3857258,Brazil,Serbia,Carlos Henrique Casimiro,Brazil,76,86.3,31.2,Right Foot,Open Play,Normal,True,True,Blocked,0.010592449,9,True,0
+3857258,Brazil,Serbia,Carlos Henrique Casimiro,Brazil,80,98.1,35.2,Right Foot,Open Play,Normal,False,True,Post,0.06218912,10,True,0
+3857258,Brazil,Serbia,Rodrygo Silva de Goes,Brazil,81,98.8,27.3,Right Foot,Open Play,Normal,False,True,Saved,0.03669105,9,True,0
+3857258,Brazil,Serbia,Frederico Rodrigues Santos,Brazil,82,95.6,43.5,Left Foot,Open Play,Normal,False,False,Saved,0.088970646,5,True,0
+3857258,Brazil,Serbia,Nikola Milenković,Serbia,84,99.3,59.6,Right Foot,Open Play,Normal,False,False,Blocked,0.011090157,8,True,0
+3857258,Brazil,Serbia,Rodrygo Silva de Goes,Brazil,86,101.5,30.6,Right Foot,Open Play,Normal,False,False,Off T,0.051727816,11,True,0
+3857258,Brazil,Serbia,Antony Matheus dos Santos,Brazil,87,99.4,59.1,Left Foot,Open Play,Normal,False,False,Off T,0.009657804,10,True,0
+3857258,Brazil,Serbia,Nemanja Radonjić,Serbia,97,93.8,21.5,Right Foot,Open Play,Normal,True,False,Blocked,0.008691933,11,True,0
+3857288,Tunisia,Australia,Fran Karačić,Australia,5,90.9,41.2,Right Foot,Open Play,Volley,True,True,Blocked,0.015131147,11,True,0
+3857288,Tunisia,Australia,Mohamed Dräger,Tunisia,20,92.0,42.5,Right Foot,Open Play,Normal,False,False,Off T,0.029703999,10,True,0
+3857288,Tunisia,Australia,Mitchell Thomas Duke,Australia,22,110.1,32.5,Head,Open Play,Normal,False,False,Goal,0.04459479,8,True,1
+3857288,Tunisia,Australia,Mitchell Thomas Duke,Australia,26,110.7,34.3,Head,Open Play,Normal,False,False,Blocked,0.03948435,11,True,0
+3857288,Tunisia,Australia,Jackson Irvine,Australia,33,114.3,48.2,Right Foot,Open Play,Backheel,False,True,Off T,0.07543106,11,True,0
+3857288,Tunisia,Australia,Youssef Msakni,Tunisia,37,102.8,54.8,Right Foot,Open Play,Normal,False,False,Blocked,0.031703874,7,True,0
+3857288,Tunisia,Australia,Mohamed Dräger,Tunisia,40,109.2,48.4,Right Foot,Open Play,Normal,False,True,Blocked,0.21984866,7,True,0
+3857288,Tunisia,Australia,Mitchell Thomas Duke,Australia,43,104.9,40.6,Head,Open Play,Normal,True,False,Saved,0.040856346,10,True,0
+3857288,Tunisia,Australia,Fran Karačić,Australia,43,106.4,54.9,Left Foot,Open Play,Half Volley,False,True,Blocked,0.035070673,9,True,0
+3857288,Tunisia,Australia,Fran Karačić,Australia,45,87.2,52.2,Right Foot,Open Play,Volley,False,True,Wayward,0.0052714557,11,True,0
+3857288,Tunisia,Australia,Youssef Msakni,Tunisia,47,111.0,45.5,Right Foot,Open Play,Normal,False,True,Off T,0.23484555,8,True,0
+3857288,Tunisia,Australia,Mitchell Thomas Duke,Australia,56,107.3,39.8,Head,Open Play,Normal,False,False,Wayward,0.06400663,7,True,0
+3857288,Tunisia,Australia,Ferjani Sassi,Tunisia,60,91.2,52.7,Right Foot,Open Play,Normal,False,False,Off T,0.020219443,10,True,0
+3857288,Tunisia,Australia,Youssef Msakni,Tunisia,65,101.8,31.8,Right Foot,Open Play,Normal,False,True,Blocked,0.058604978,9,True,0
+3857288,Tunisia,Australia,Youssef Msakni,Tunisia,71,108.1,25.0,Left Foot,Open Play,Normal,False,True,Saved,0.026706748,10,True,0
+3857288,Tunisia,Australia,Youssef Msakni,Tunisia,71,95.6,42.2,Right Foot,Open Play,Normal,False,False,Saved,0.048467197,10,True,0
+3857288,Tunisia,Australia,Aaron Mooy,Australia,73,95.6,44.1,Right Foot,Open Play,Half Volley,False,True,Off T,0.039191317,10,True,0
+3857288,Tunisia,Australia,Youssef Msakni,Tunisia,74,110.1,38.0,Head,Open Play,Normal,True,False,Off T,0.10262261,9,True,0
+3857288,Tunisia,Australia,Montassar Omar Talbi,Tunisia,83,89.6,34.9,Right Foot,Open Play,Volley,False,True,Saved,0.012159805,11,True,0
+3857288,Tunisia,Australia,Taha Yassine Khenissi,Tunisia,85,98.4,54.6,Right Foot,Open Play,Normal,False,False,Blocked,0.012915949,6,True,0
+3857288,Tunisia,Australia,Naïm Sliti,Tunisia,86,109.8,47.4,Left Foot,Open Play,Normal,False,False,Blocked,0.1403044,9,True,0
+3857288,Tunisia,Australia,Wahbi Khazri,Tunisia,87,109.9,49.4,Left Foot,Open Play,Normal,False,True,Saved,0.09264534,9,True,0
+3857288,Tunisia,Australia,Wahbi Khazri,Tunisia,91,108.4,24.1,Right Foot,Open Play,Normal,False,False,Blocked,0.021421792,11,True,0
+3857267,Ecuador,Senegal,Idrissa Gana Gueye,Senegal,2,106.9,45.7,Right Foot,Open Play,Normal,False,False,Off T,0.21271749,6,True,0
+3857267,Ecuador,Senegal,Boulaye Dia,Senegal,7,109.3,51.9,Right Foot,Open Play,Normal,False,True,Off T,0.16839646,7,True,0
+3857267,Ecuador,Senegal,Enner Remberto Valencia Lastra,Ecuador,9,86.9,40.9,Right Foot,Free Kick,Normal,False,False,Blocked,0.021615954,11,True,0
+3857267,Ecuador,Senegal,Enner Remberto Valencia Lastra,Ecuador,9,95.9,37.7,Right Foot,Open Play,Half Volley,False,True,Blocked,0.02803523,11,True,0
+3857267,Ecuador,Senegal,Ismaïla Sarr,Senegal,10,99.2,40.2,Right Foot,Open Play,Half Volley,False,False,Blocked,0.042373266,11,True,0
+3857267,Ecuador,Senegal,Iliman Ndiaye,Senegal,11,99.7,52.9,Left Foot,Open Play,Normal,False,False,Off T,0.02889044,9,True,0
+3857267,Ecuador,Senegal,Ismaïla Sarr,Senegal,23,104.1,25.5,Right Foot,Open Play,Normal,False,False,Blocked,0.023828069,8,True,0
+3857267,Ecuador,Senegal,Pape Gueye,Senegal,24,93.0,36.3,Left Foot,Open Play,Normal,False,False,Blocked,0.025696881,11,True,0
+3857267,Ecuador,Senegal,Abdou Diallo,Senegal,24,107.9,41.9,Head,Open Play,Normal,False,False,Wayward,0.035411544,10,True,0
+3857267,Ecuador,Senegal,Pathé Ismaël Ciss,Senegal,36,108.1,33.6,Head,Open Play,Normal,False,False,Off T,0.03057826,11,True,0
+3857267,Ecuador,Senegal,Ismaïla Sarr,Senegal,43,108.0,40.0,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3857267,Ecuador,Senegal,Iliman Ndiaye,Senegal,46,107.3,46.7,Left Foot,Open Play,Half Volley,False,False,Blocked,0.04522632,8,True,0
+3857267,Ecuador,Senegal,José Adoni Cifuentes Charcopa,Ecuador,48,93.8,51.3,Right Foot,Open Play,Normal,False,False,Saved,0.025271386,11,True,0
+3857267,Ecuador,Senegal,Michael Steveen Estrada Martínez,Ecuador,56,106.7,38.8,Head,Open Play,Normal,False,False,Off T,0.042533338,10,True,0
+3857267,Ecuador,Senegal,Felix Eduardo Torres Caicedo,Ecuador,66,113.7,42.7,Head,Open Play,Normal,False,False,Wayward,0.15397952,11,True,0
+3857267,Ecuador,Senegal,Moisés Isaac Caicedo Corozo,Ecuador,66,117.2,35.6,Right Foot,Open Play,Volley,False,True,Goal,0.5894187,11,True,1
+3857267,Ecuador,Senegal,Kalidou Koulibaly,Senegal,69,114.3,46.0,Right Foot,Open Play,Volley,False,True,Goal,0.23427999,9,True,1
+3857267,Ecuador,Senegal,Gonzalo Jordy Plata Jiménez,Ecuador,75,107.0,42.8,Left Foot,Open Play,Half Volley,False,False,Saved,0.058988493,9,True,0
+3857267,Ecuador,Senegal,Boulaye Dia,Senegal,81,101.3,54.6,Right Foot,Open Play,Normal,False,True,Off T,0.04455093,9,True,0
+3857267,Ecuador,Senegal,Pape Gueye,Senegal,87,102.6,54.8,Right Foot,Open Play,Normal,False,False,Saved,0.03201506,9,True,0
+3857267,Ecuador,Senegal,Jeremy Leonel Sarmiento Morante,Ecuador,88,105.3,32.1,Head,Open Play,Normal,False,False,Saved,0.02928531,10,True,0
+3857267,Ecuador,Senegal,Jackson Gabriel Porozo Vernaza,Ecuador,93,105.9,34.3,Head,Open Play,Normal,False,False,Off T,0.052534856,11,True,0
+3857287,Uruguay,South Korea,Matías Vecino Falero,Uruguay,12,109.5,28.6,Head,Open Play,Normal,False,False,Saved,0.052239094,8,True,0
+3857287,Uruguay,South Korea,Federico Santiago Valverde Dipetta,Uruguay,18,103.9,35.4,Left Foot,Open Play,Half Volley,True,False,Off T,0.05187739,8,True,0
+3857287,Uruguay,South Korea,Ui-Jo Hwang,South Korea,33,108.9,42.7,Right Foot,Open Play,Normal,False,True,Off T,0.323128,10,True,0
+3857287,Uruguay,South Korea,In-Beom Hwang,South Korea,38,89.7,57.6,Right Foot,Open Play,Normal,False,False,Off T,0.007071261,9,True,0
+3857287,Uruguay,South Korea,Diego Roberto Godín Leal,Uruguay,42,110.0,40.4,Head,Open Play,Normal,True,False,Post,0.054689027,11,True,0
+3857287,Uruguay,South Korea,José María Giménez de Vargas,Uruguay,45,103.5,35.9,Head,Open Play,Normal,False,False,Off T,0.046385217,10,True,0
+3857287,Uruguay,South Korea,Min Jae Kim,South Korea,52,111.5,46.1,Other,Open Play,Normal,False,False,Wayward,0.046898182,11,True,0
+3857287,Uruguay,South Korea,Rodrigo Bentancur Colmán,Uruguay,54,101.3,38.3,Right Foot,Open Play,Normal,False,False,Blocked,0.052523207,11,True,0
+3857287,Uruguay,South Korea,Federico Santiago Valverde Dipetta,Uruguay,68,90.5,27.4,Right Foot,Open Play,Half Volley,False,True,Wayward,0.014167523,10,True,0
+3857287,Uruguay,South Korea,Edinson Roberto Cavani Gómez,Uruguay,68,106.6,47.5,Right Foot,Open Play,Normal,False,False,Blocked,0.03804607,10,True,0
+3857287,Uruguay,South Korea,Kang-In Lee,South Korea,74,94.5,54.2,Left Foot,Open Play,Normal,False,False,Blocked,0.023162797,9,True,0
+3857287,Uruguay,South Korea,Gue-Sung Cho,South Korea,76,93.4,42.0,Left Foot,Open Play,Half Volley,False,False,Off T,0.036145955,8,True,0
+3857287,Uruguay,South Korea,Darwin Gabriel Núñez Ribeiro,Uruguay,80,100.6,28.3,Right Foot,Open Play,Normal,False,False,Off T,0.028178101,9,True,0
+3857287,Uruguay,South Korea,Edinson Roberto Cavani Gómez,Uruguay,86,110.5,39.7,Head,Open Play,Normal,False,False,Off T,0.06689449,9,True,0
+3857287,Uruguay,South Korea,Federico Santiago Valverde Dipetta,Uruguay,88,95.7,22.6,Right Foot,Open Play,Normal,False,False,Post,0.012294213,10,True,0
+3857287,Uruguay,South Korea,Heung-Min Son,South Korea,89,93.8,36.6,Left Foot,Open Play,Normal,False,False,Off T,0.0335565,8,True,0
+3857287,Uruguay,South Korea,In-Beom Hwang,South Korea,93,94.9,26.7,Left Foot,Open Play,Normal,False,False,Off T,0.023029828,8,True,0
+3869486,Morocco,Portugal,João Félix Sequeira,Portugal,3,106.8,44.2,Head,Open Play,Diving Header,False,False,Saved,0.0989785,9,True,0
+3869486,Morocco,Portugal,Youssef En-Nesyri,Morocco,5,112.7,39.4,Head,Open Play,Normal,False,False,Off T,0.117904566,11,True,0
+3869486,Morocco,Portugal,Raphaël Adelino José Guerreiro,Portugal,12,105.6,23.6,Left Foot,Open Play,Volley,False,True,Blocked,0.019215545,9,True,0
+3869486,Morocco,Portugal,Hakim Ziyech,Morocco,17,96.1,60.9,Left Foot,Open Play,Normal,False,False,Off T,0.008206696,9,True,0
+3869486,Morocco,Portugal,Youssef En-Nesyri,Morocco,25,106.7,39.8,Head,Open Play,Normal,False,False,Off T,0.043849364,11,True,0
+3869486,Morocco,Portugal,João Félix Sequeira,Portugal,30,100.9,27.7,Right Foot,Open Play,Half Volley,False,False,Blocked,0.027014187,11,True,0
+3869486,Morocco,Portugal,Selim Amallah,Morocco,34,108.7,31.3,Left Foot,Open Play,Half Volley,False,True,Off T,0.06053267,10,True,0
+3869486,Morocco,Portugal,Sofiane Boufal,Morocco,34,97.0,27.8,Right Foot,Open Play,Normal,False,False,Saved,0.03503226,11,True,0
+3869486,Morocco,Portugal,João Félix Sequeira,Portugal,38,102.2,35.4,Right Foot,Open Play,Half Volley,False,True,Off T,0.060545366,11,True,0
+3869486,Morocco,Portugal,Youssef En-Nesyri,Morocco,41,112.6,39.7,Head,Open Play,Normal,True,False,Goal,0.20030825,8,True,1
+3869486,Morocco,Portugal,Bruno Miguel Borges Fernandes,Portugal,44,108.0,62.3,Right Foot,Open Play,Half Volley,False,True,Post,0.0067060287,8,True,0
+3869486,Morocco,Portugal,Yahia Attiyat allah,Morocco,46,107.6,26.3,Left Foot,Open Play,Normal,False,True,Off T,0.082217455,6,True,0
+3869486,Morocco,Portugal,Azzedine Ounahi,Morocco,55,93.4,44.2,Right Foot,Open Play,Normal,False,True,Off T,0.032880384,8,True,0
+3869486,Morocco,Portugal,Gonçalo Matias Ramos,Portugal,57,108.7,40.0,Head,Open Play,Normal,False,False,Off T,0.10594022,11,True,0
+3869486,Morocco,Portugal,João Félix Sequeira,Portugal,60,109.7,29.4,Head,Open Play,Normal,True,False,Blocked,0.026895314,11,True,0
+3869486,Morocco,Portugal,Bruno Miguel Borges Fernandes,Portugal,63,101.0,35.5,Right Foot,Open Play,Normal,True,False,Off T,0.057325892,9,True,0
+3869486,Morocco,Portugal,Bernardo Mota Veiga de Carvalho e Silva,Portugal,70,109.8,35.9,Right Foot,Open Play,Normal,False,True,Wayward,0.10927713,11,True,0
+3869486,Morocco,Portugal,João Félix Sequeira,Portugal,81,102.0,57.1,Left Foot,Open Play,Normal,False,True,Saved,0.025960794,11,True,0
+3869486,Morocco,Portugal,Cristiano Ronaldo dos Santos Aveiro,Portugal,90,101.8,53.7,Right Foot,Open Play,Normal,True,True,Saved,0.05699573,7,True,0
+3869486,Morocco,Portugal,Zakaria Aboukhlal,Morocco,95,101.1,45.9,Right Foot,Open Play,Lob,False,False,Saved,0.39109123,3,True,0
+3869486,Morocco,Portugal,Kléper Laveran Lima Ferreira,Portugal,96,114.1,44.5,Head,Open Play,Normal,True,False,Off T,0.14926605,10,True,0
+3857260,Saudi Arabia,Mexico,Luis Gerardo Chávez Magallón,Mexico,1,91.7,51.5,Left Foot,Open Play,Normal,False,True,Off T,0.021919996,10,True,0
+3857260,Saudi Arabia,Mexico,Saleh Khalid Al Shehri,Saudi Arabia,2,92.9,41.7,Left Foot,Open Play,Volley,False,False,Saved,0.02182735,8,True,0
+3857260,Saudi Arabia,Mexico,Ernesto Alexis Vega Rojas,Mexico,2,101.6,38.9,Right Foot,Open Play,Normal,False,True,Saved,0.3665275,8,True,0
+3857260,Saudi Arabia,Mexico,Mohammed Kanoo,Saudi Arabia,7,113.0,54.1,Right Foot,Open Play,Half Volley,False,False,Off T,0.047937077,7,True,0
+3857260,Saudi Arabia,Mexico,Mohammed Kanoo,Saudi Arabia,12,96.3,33.5,Right Foot,Free Kick,Normal,False,False,Off T,0.073429175,11,True,0
+3857260,Saudi Arabia,Mexico,Luis Gerardo Chávez Magallón,Mexico,22,92.7,40.4,Left Foot,Open Play,Volley,False,True,Saved,0.01981399,10,True,0
+3857260,Saudi Arabia,Mexico,Orbelín Pineda Alvarado,Mexico,24,104.0,44.6,Right Foot,Open Play,Normal,False,True,Saved,0.0489465,8,True,0
+3857260,Saudi Arabia,Mexico,Orbelín Pineda Alvarado,Mexico,26,115.8,34.5,Head,Open Play,Diving Header,False,False,Wayward,0.30787364,10,True,0
+3857260,Saudi Arabia,Mexico,Luis Gerardo Chávez Magallón,Mexico,34,89.6,28.9,Left Foot,Open Play,Normal,False,False,Blocked,0.016814427,11,True,0
+3857260,Saudi Arabia,Mexico,Jesús Daniel Gallardo Vasconcelos,Mexico,35,106.8,43.3,Right Foot,Open Play,Half Volley,False,True,Off T,0.06430086,11,True,0
+3857260,Saudi Arabia,Mexico,Luis Gerardo Chávez Magallón,Mexico,40,84.6,49.2,Left Foot,Free Kick,Normal,False,False,Blocked,0.0066389865,11,True,0
+3857260,Saudi Arabia,Mexico,Orbelín Pineda Alvarado,Mexico,40,102.0,45.2,Left Foot,Open Play,Normal,False,False,Blocked,0.062194254,11,True,0
+3857260,Saudi Arabia,Mexico,Ernesto Alexis Vega Rojas,Mexico,44,106.1,29.3,Right Foot,Open Play,Normal,False,False,Blocked,0.04950449,8,True,0
+3857260,Saudi Arabia,Mexico,Luis Gerardo Chávez Magallón,Mexico,44,92.9,30.0,Left Foot,Open Play,Half Volley,False,False,Blocked,0.015146091,11,True,0
+3857260,Saudi Arabia,Mexico,Ali Al Hassan,Saudi Arabia,50,110.1,45.6,Head,Open Play,Diving Header,False,False,Off T,0.10154356,9,True,0
+3857260,Saudi Arabia,Mexico,Luis Gerardo Chávez Magallón,Mexico,46,85.5,41.2,Left Foot,Open Play,Normal,False,False,Saved,0.018109906,10,True,0
+3857260,Saudi Arabia,Mexico,Hirving Rodrigo Lozano Bahena,Mexico,46,102.7,19.2,Right Foot,Open Play,Normal,False,False,Blocked,0.0068189544,10,True,0
+3857260,Saudi Arabia,Mexico,Henry Josué Martín Mex,Mexico,46,116.7,40.2,Left Foot,Open Play,Volley,False,True,Goal,0.28809994,11,True,1
+3857260,Saudi Arabia,Mexico,Sultan Abdullah Salim Al Ghannam,Saudi Arabia,49,115.8,46.7,Right Foot,Open Play,Volley,False,True,Off T,0.21450256,11,True,0
+3857260,Saudi Arabia,Mexico,Luis Gerardo Chávez Magallón,Mexico,51,86.7,41.3,Left Foot,Free Kick,Normal,False,False,Goal,0.024289701,11,True,1
+3857260,Saudi Arabia,Mexico,Sultan Abdullah Salim Al Ghannam,Saudi Arabia,54,114.8,52.4,Head,Open Play,Normal,False,False,Off T,0.030311959,9,True,0
+3857260,Saudi Arabia,Mexico,Henry Josué Martín Mex,Mexico,58,112.0,40.0,Head,Open Play,Normal,True,False,Wayward,0.09122391,11,True,0
+3857260,Saudi Arabia,Mexico,Abdulelah Al Amri,Saudi Arabia,61,109.1,45.1,Head,Open Play,Normal,False,False,Off T,0.037819926,10,True,0
+3857260,Saudi Arabia,Mexico,Hirving Rodrigo Lozano Bahena,Mexico,66,97.5,31.3,Right Foot,Open Play,Normal,False,False,Saved,0.05300886,6,True,0
+3857260,Saudi Arabia,Mexico,Firas Tariq Nasser Al Albirakan,Saudi Arabia,66,101.4,25.4,Left Foot,Open Play,Half Volley,False,True,Blocked,0.013105479,7,True,0
+3857260,Saudi Arabia,Mexico,Henry Josué Martín Mex,Mexico,69,108.8,34.9,Left Foot,Open Play,Volley,False,True,Off T,0.22500646,10,True,0
+3857260,Saudi Arabia,Mexico,Luis Gerardo Chávez Magallón,Mexico,72,87.3,40.5,Left Foot,Free Kick,Normal,False,False,Saved,0.027150616,11,True,0
+3857260,Saudi Arabia,Mexico,Orbelín Pineda Alvarado,Mexico,75,100.5,32.9,Right Foot,Open Play,Normal,False,False,Off T,0.08600338,6,True,0
+3857260,Saudi Arabia,Mexico,Carlos Uriel Antuna Romero,Mexico,77,109.4,35.9,Right Foot,Open Play,Normal,False,True,Blocked,0.26870292,5,True,0
+3857260,Saudi Arabia,Mexico,Edson Omar Álvarez Velázquez,Mexico,77,85.8,42.8,Right Foot,Open Play,Half Volley,False,False,Saved,0.013687578,10,True,0
+3857260,Saudi Arabia,Mexico,Salem Mohammed Al Dawsari,Saudi Arabia,80,89.2,40.3,Right Foot,Open Play,Normal,False,False,Off T,0.019886926,11,True,0
+3857260,Saudi Arabia,Mexico,Luis Gerardo Chávez Magallón,Mexico,82,101.0,46.0,Left Foot,Open Play,Normal,False,True,Blocked,0.057560198,11,True,0
+3857260,Saudi Arabia,Mexico,Rogelio Gabriel Funes Mori,Mexico,88,98.8,37.4,Right Foot,Open Play,Normal,False,True,Blocked,0.06664524,8,True,0
+3857260,Saudi Arabia,Mexico,Hirving Rodrigo Lozano Bahena,Mexico,91,92.9,31.8,Right Foot,Free Kick,Normal,False,False,Saved,0.05359905,11,True,0
+3857260,Saudi Arabia,Mexico,Hirving Rodrigo Lozano Bahena,Mexico,93,101.9,28.3,Right Foot,Open Play,Normal,False,False,Off T,0.06253588,10,True,0
+3857260,Saudi Arabia,Mexico,Salem Mohammed Al Dawsari,Saudi Arabia,94,110.9,45.2,Right Foot,Open Play,Normal,False,False,Goal,0.51574713,7,True,1
+3857264,Poland,Argentina,Krystian Bielik,Poland,4,100.7,41.3,Left Foot,Open Play,Normal,False,True,Blocked,0.061495427,10,True,0
+3857264,Poland,Argentina,Lionel Andrés Messi Cuccittini,Argentina,6,99.0,37.7,Right Foot,Open Play,Normal,False,False,Saved,0.050872557,10,True,0
+3857264,Poland,Argentina,Ángel Fabián Di María Hernández,Argentina,8,94.3,40.5,Left Foot,Open Play,Normal,False,False,Blocked,0.034158513,10,True,0
+3857264,Poland,Argentina,Lionel Andrés Messi Cuccittini,Argentina,9,111.7,25.8,Left Foot,Open Play,Normal,False,False,Saved,0.053250678,8,True,0
+3857264,Poland,Argentina,Marcos Javier Acuña,Argentina,16,107.0,27.9,Right Foot,Open Play,Half Volley,False,False,Off T,0.05141401,9,True,0
+3857264,Poland,Argentina,Kamil Glik,Poland,21,105.9,43.5,Right Foot,Open Play,Backheel,False,True,Wayward,0.06557972,11,True,0
+3857264,Poland,Argentina,Julián Álvarez,Argentina,27,110.8,47.7,Right Foot,Open Play,Normal,False,True,Blocked,0.1493578,9,True,0
+3857264,Poland,Argentina,Marcos Javier Acuña,Argentina,27,102.9,22.5,Left Foot,Open Play,Normal,False,False,Off T,0.024708062,10,True,0
+3857264,Poland,Argentina,Ángel Fabián Di María Hernández,Argentina,32,119.6,79.2,Left Foot,Corner,Normal,False,False,Saved,0.00018,11,True,0
+3857264,Poland,Argentina,Enzo Fernandez,Argentina,34,91.6,39.7,Right Foot,Open Play,Normal,False,False,Off T,0.024548035,11,True,0
+3857264,Poland,Argentina,Julián Álvarez,Argentina,35,110.4,27.6,Left Foot,Open Play,Normal,False,False,Saved,0.19083758,9,True,0
+3857264,Poland,Argentina,Lionel Andrés Messi Cuccittini,Argentina,38,108.1,40.1,Left Foot,Penalty,Normal,False,False,Saved,0.7835,0,False,0
+3857264,Poland,Argentina,Julián Álvarez,Argentina,42,102.4,27.0,Right Foot,Open Play,Normal,False,False,Saved,0.03720347,10,True,0
+3857264,Poland,Argentina,Rodrigo Javier De Paul,Argentina,42,112.2,40.3,Other,Open Play,Normal,False,False,Saved,0.3152717,10,True,0
+3857264,Poland,Argentina,Ángel Fabián Di María Hernández,Argentina,43,106.7,58.4,Left Foot,Open Play,Normal,False,False,Saved,0.010134568,10,True,0
+3857264,Poland,Argentina,Alexis Mac Allister,Argentina,45,106.0,46.7,Right Foot,Open Play,Normal,False,True,Goal,0.107545994,10,True,1
+3857264,Poland,Argentina,Kamil Glik,Poland,49,108.8,43.5,Head,Open Play,Normal,True,False,Off T,0.04381306,11,True,0
+3857264,Poland,Argentina,Michał Skóraś,Poland,52,101.1,56.9,Left Foot,Open Play,Normal,False,False,Blocked,0.026707038,10,True,0
+3857264,Poland,Argentina,Lionel Andrés Messi Cuccittini,Argentina,52,105.8,28.4,Left Foot,Open Play,Normal,False,False,Wayward,0.06119443,8,True,0
+3857264,Poland,Argentina,Lionel Andrés Messi Cuccittini,Argentina,55,109.4,50.7,Left Foot,Open Play,Normal,True,False,Wayward,0.058334265,9,True,0
+3857264,Poland,Argentina,Julián Álvarez,Argentina,55,107.7,41.5,Left Foot,Open Play,Normal,False,False,Blocked,0.15200824,10,True,0
+3857264,Poland,Argentina,Alexis Mac Allister,Argentina,60,106.0,46.0,Left Foot,Open Play,Normal,False,True,Saved,0.13009955,9,True,0
+3857264,Poland,Argentina,Lionel Andrés Messi Cuccittini,Argentina,63,107.2,25.9,Left Foot,Open Play,Normal,False,False,Blocked,0.023947677,8,True,0
+3857264,Poland,Argentina,Julián Álvarez,Argentina,66,106.0,33.5,Right Foot,Open Play,Normal,False,False,Goal,0.10054177,9,True,1
+3857264,Poland,Argentina,Lionel Andrés Messi Cuccittini,Argentina,70,106.5,35.1,Left Foot,Open Play,Normal,False,True,Saved,0.13232325,9,True,0
+3857264,Poland,Argentina,Julián Álvarez,Argentina,72,106.1,52.6,Right Foot,Open Play,Normal,False,False,Off T,0.18145993,5,True,0
+3857264,Poland,Argentina,Lautaro Javier Martínez,Argentina,85,109.4,52.2,Right Foot,Open Play,Normal,False,False,Off T,0.17955275,5,True,0
+3857264,Poland,Argentina,Nicolás Alejandro Tagliafico,Argentina,91,108.2,30.2,Left Foot,Open Play,Lob,False,True,Saved,0.22421487,10,True,0
+3857289,Argentina,Mexico,César Jasib Montes Castro,Mexico,9,107.6,38.6,Left Foot,Open Play,Volley,True,True,Off T,0.0988946,11,True,0
+3857289,Argentina,Mexico,Lautaro Javier Martínez,Argentina,39,112.7,39.5,Head,Open Play,Normal,True,False,Off T,0.13799548,11,True,0
+3857289,Argentina,Mexico,Ernesto Alexis Vega Rojas,Mexico,44,92.4,35.8,Right Foot,Free Kick,Normal,False,False,Saved,0.05948228,11,True,0
+3857289,Argentina,Mexico,Ernesto Alexis Vega Rojas,Mexico,49,92.8,23.0,Right Foot,Open Play,Half Volley,False,False,Off T,0.0077116457,9,True,0
+3857289,Argentina,Mexico,Hirving Rodrigo Lozano Bahena,Mexico,47,93.5,36.8,Right Foot,Open Play,Normal,False,False,Blocked,0.040303126,6,True,0
+3857289,Argentina,Mexico,Lionel Andrés Messi Cuccittini,Argentina,50,94.8,41.9,Left Foot,Free Kick,Normal,False,False,Off T,0.067327775,11,True,0
+3857289,Argentina,Mexico,Lionel Andrés Messi Cuccittini,Argentina,63,94.9,37.4,Left Foot,Open Play,Normal,False,False,Goal,0.033919714,10,True,1
+3857289,Argentina,Mexico,Nahuel Molina Lucero,Argentina,69,101.5,49.2,Right Foot,Open Play,Half Volley,False,True,Off T,0.050896797,9,True,0
+3857289,Argentina,Mexico,Enzo Fernandez,Argentina,86,106.5,22.8,Right Foot,Open Play,Normal,False,False,Goal,0.035064373,10,True,1
+3869254,Portugal,Switzerland,Breel-Donald Embolo,Switzerland,4,104.1,27.2,Left Foot,Open Play,Normal,False,False,Blocked,0.06137733,8,True,0
+3869254,Portugal,Switzerland,Gonçalo Matias Ramos,Portugal,16,111.3,27.5,Left Foot,Open Play,Normal,False,False,Goal,0.10102074,10,True,1
+3869254,Portugal,Switzerland,Otávio Edmilson da Silva Monteiro,Portugal,21,101.4,36.8,Right Foot,Open Play,Half Volley,False,True,Saved,0.032515083,9,True,0
+3869254,Portugal,Switzerland,Gonçalo Matias Ramos,Portugal,21,100.7,32.2,Right Foot,Open Play,Normal,False,True,Saved,0.072023906,7,True,0
+3869254,Portugal,Switzerland,Xherdan Shaqiri,Switzerland,29,87.2,46.1,Left Foot,Free Kick,Normal,False,False,Saved,0.023890225,11,True,0
+3869254,Portugal,Switzerland,Kléper Laveran Lima Ferreira,Portugal,32,114.3,40.0,Head,Open Play,Normal,True,False,Goal,0.12779379,11,True,1
+3869254,Portugal,Switzerland,Remo Freuler,Switzerland,37,115.9,44.0,Head,Open Play,Normal,False,False,Saved,0.2948616,9,True,0
+3869254,Portugal,Switzerland,Fabian Lukas Schär,Switzerland,37,99.9,53.7,Right Foot,Open Play,Volley,False,False,Off T,0.024413843,10,True,0
+3869254,Portugal,Switzerland,Gonçalo Matias Ramos,Portugal,42,107.5,33.4,Left Foot,Open Play,Normal,False,True,Saved,0.31703457,5,True,0
+3869254,Portugal,Switzerland,Raphaël Adelino José Guerreiro,Portugal,47,96.0,25.0,Left Foot,Open Play,Normal,False,False,Off T,0.021823613,10,True,0
+3869254,Portugal,Switzerland,Gonçalo Matias Ramos,Portugal,48,114.4,35.1,Head,Open Play,Normal,True,False,Wayward,0.09938955,11,True,0
+3869254,Portugal,Switzerland,Gonçalo Matias Ramos,Portugal,50,115.8,44.4,Left Foot,Open Play,Normal,False,True,Goal,0.5086819,9,True,1
+3869254,Portugal,Switzerland,João Félix Sequeira,Portugal,52,103.5,26.4,Left Foot,Open Play,Normal,True,False,Blocked,0.043932665,7,True,0
+3869254,Portugal,Switzerland,Kléper Laveran Lima Ferreira,Portugal,53,110.8,35.6,Head,Open Play,Normal,True,False,Wayward,0.05800441,11,True,0
+3869254,Portugal,Switzerland,Raphaël Adelino José Guerreiro,Portugal,54,110.9,32.4,Left Foot,Open Play,Normal,True,False,Goal,0.35848966,6,True,1
+3869254,Portugal,Switzerland,Manuel Obafemi Akanji,Switzerland,57,118.7,35.4,Right Foot,Open Play,Volley,False,True,Goal,0.6688656,11,True,1
+3869254,Portugal,Switzerland,Xherdan Shaqiri,Switzerland,65,101.7,63.9,Left Foot,Open Play,Normal,False,False,Wayward,0.007870479,11,True,0
+3869254,Portugal,Switzerland,Gonçalo Matias Ramos,Portugal,66,112.6,45.8,Right Foot,Open Play,Lob,True,False,Goal,0.46699882,7,True,1
+3869254,Portugal,Switzerland,Denis Lemi Zakaria Lako Lado,Switzerland,70,97.5,36.4,Right Foot,Open Play,Normal,False,False,Blocked,0.04188712,11,True,0
+3869254,Portugal,Switzerland,Cristiano Ronaldo dos Santos Aveiro,Portugal,75,88.9,44.9,Right Foot,Free Kick,Normal,False,False,Blocked,0.028790973,11,True,0
+3869254,Portugal,Switzerland,Breel-Donald Embolo,Switzerland,79,102.1,39.2,Right Foot,Open Play,Overhead Kick,True,False,Blocked,0.032889098,10,True,0
+3869254,Portugal,Switzerland,Granit Xhaka,Switzerland,80,113.2,34.5,Head,Open Play,Normal,True,False,Off T,0.0836758,11,True,0
+3869254,Portugal,Switzerland,Noah Okafor,Switzerland,84,108.4,23.1,Right Foot,Open Play,Normal,False,False,Blocked,0.032096077,10,True,0
+3869254,Portugal,Switzerland,Rafael Alexandre Conceição Leão,Portugal,91,105.0,21.7,Right Foot,Open Play,Normal,True,False,Goal,0.010257767,6,True,1
+3869254,Portugal,Switzerland,Rúben Santos Gato Alves Dias,Portugal,93,108.0,41.9,Head,Open Play,Normal,False,False,Blocked,0.03750256,11,True,0
+3869118,England,Senegal,John Stones,England,20,113.5,45.4,Other,Open Play,Normal,False,False,Off T,0.08366814,11,True,0
+3869118,England,Senegal,Boulaye Dia,Senegal,21,108.6,42.7,Right Foot,Open Play,Volley,False,True,Blocked,0.05336251,6,True,0
+3869118,England,Senegal,Ismaïla Sarr,Senegal,22,115.7,40.5,Right Foot,Open Play,Half Volley,False,True,Off T,0.629174,6,True,0
+3869118,England,Senegal,Boulaye Dia,Senegal,31,112.8,28.9,Left Foot,Open Play,Normal,False,True,Saved,0.0358749,9,True,0
+3869118,England,Senegal,Jordan Brian Henderson,England,38,107.6,38.0,Left Foot,Open Play,Normal,False,True,Goal,0.13174866,6,True,1
+3869118,England,Senegal,Harry Kane,England,40,110.0,39.3,Right Foot,Open Play,Normal,False,True,Off T,0.18422936,9,True,0
+3869118,England,Senegal,Harry Kane,England,47,104.3,50.7,Right Foot,Open Play,Normal,True,False,Goal,0.20664306,7,True,1
+3869118,England,Senegal,Pape Matar Sarr,Senegal,49,92.8,35.2,Left Foot,Open Play,Half Volley,False,True,Off T,0.018660808,10,True,0
+3869118,England,Senegal,Bukayo Saka,England,53,107.7,53.4,Right Foot,Open Play,Normal,False,False,Off T,0.03518777,8,True,0
+3869118,England,Senegal,Harry Kane,England,55,90.5,27.1,Right Foot,Open Play,Normal,False,False,Saved,0.015214441,11,True,0
+3869118,England,Senegal,Bukayo Saka,England,56,111.0,35.9,Left Foot,Open Play,Normal,True,True,Goal,0.21738943,7,True,1
+3869118,England,Senegal,Pape Matar Sarr,Senegal,68,89.0,36.2,Right Foot,Open Play,Normal,False,False,Blocked,0.013223637,10,True,0
+3869118,England,Senegal,Pape Matar Sarr,Senegal,73,87.8,49.9,Right Foot,Free Kick,Normal,False,False,Off T,0.021199826,11,True,0
+3869118,England,Senegal,Ismaïla Sarr,Senegal,83,111.6,39.3,Head,Open Play,Normal,False,False,Off T,0.107544675,10,True,0
+3869118,England,Senegal,Pape Gueye,Senegal,86,96.7,52.4,Left Foot,Open Play,Normal,False,False,Blocked,0.027956013,11,True,0
+3869118,England,Senegal,Pape Matar Sarr,Senegal,88,93.1,38.3,Right Foot,Open Play,Normal,False,True,Off T,0.032847784,11,True,0
+3869118,England,Senegal,Marcus Rashford,England,90,117.8,45.9,Right Foot,Open Play,Half Volley,True,True,Off T,0.1459426,9,True,0
+3869118,England,Senegal,Cheikh Ahmadou Bamba Mbacke Dieng,Senegal,92,94.0,54.7,Right Foot,Free Kick,Normal,False,False,Blocked,0.03296228,11,True,0
+3869519,Argentina,Croatia,Dejan Lovren,Croatia,15,115.0,27.7,Head,Open Play,Normal,True,False,Off T,0.014029023,11,True,0
+3869519,Argentina,Croatia,Enzo Fernandez,Argentina,24,93.1,36.9,Right Foot,Open Play,Normal,False,False,Saved,0.027808638,11,True,0
+3869519,Argentina,Croatia,Ivan Perišić,Croatia,30,106.9,23.2,Right Foot,Open Play,Lob,False,False,Off T,0.034139045,9,True,0
+3869519,Argentina,Croatia,Lionel Andrés Messi Cuccittini,Argentina,33,108.0,40.0,Left Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869519,Argentina,Croatia,Julián Álvarez,Argentina,38,112.7,37.4,Right Foot,Open Play,Volley,False,False,Goal,0.36172354,7,True,1
+3869519,Argentina,Croatia,Rodrigo Javier De Paul,Argentina,40,95.6,51.4,Right Foot,Open Play,Normal,False,False,Blocked,0.027667157,10,True,0
+3869519,Argentina,Croatia,Alexis Mac Allister,Argentina,41,113.5,32.8,Head,Open Play,Normal,False,False,Saved,0.0684051,11,True,0
+3869519,Argentina,Croatia,Luka Modrić,Croatia,44,92.9,46.3,Right Foot,Open Play,Normal,False,False,Blocked,0.026162526,10,True,0
+3869519,Argentina,Croatia,Mario Pašalić,Croatia,44,119.4,45.8,Right Foot,Open Play,Half Volley,False,True,Off T,0.07864248,10,True,0
+3869519,Argentina,Croatia,Leandro Daniel Paredes,Argentina,48,85.0,44.8,Right Foot,Open Play,Normal,False,False,Saved,0.014370957,10,True,0
+3869519,Argentina,Croatia,Lionel Andrés Messi Cuccittini,Argentina,57,112.7,30.1,Left Foot,Open Play,Normal,True,False,Saved,0.10581502,7,True,0
+3869519,Argentina,Croatia,Mislav Oršić,Croatia,57,98.4,22.8,Right Foot,Open Play,Normal,False,False,Blocked,0.021008598,8,True,0
+3869519,Argentina,Croatia,Dejan Lovren,Croatia,61,112.7,40.1,Head,Open Play,Normal,True,False,Blocked,0.09374543,10,True,0
+3869519,Argentina,Croatia,Julián Álvarez,Argentina,68,113.3,45.4,Right Foot,Open Play,Normal,False,True,Goal,0.33366448,7,True,1
+3869519,Argentina,Croatia,Ivan Perišić,Croatia,72,82.3,43.9,Left Foot,Free Kick,Normal,False,False,Saved,0.00752127,11,True,0
+3869519,Argentina,Croatia,Ivan Perišić,Croatia,74,85.8,21.3,Left Foot,Open Play,Normal,False,False,Off T,0.0058680973,10,True,0
+3869519,Argentina,Croatia,Mislav Oršić,Croatia,77,108.0,21.9,Right Foot,Open Play,Normal,False,False,Off T,0.011610668,9,True,0
+3869519,Argentina,Croatia,Alexis Mac Allister,Argentina,82,107.1,46.7,Right Foot,Open Play,Volley,False,True,Off T,0.14140838,10,True,0
+3869519,Argentina,Croatia,Lovro Majer,Croatia,88,96.0,35.4,Left Foot,Open Play,Half Volley,False,False,Saved,0.044770177,9,True,0
+3869519,Argentina,Croatia,Nikola Vlašić,Croatia,92,103.6,52.3,Left Foot,Open Play,Normal,False,False,Off T,0.049129687,10,True,0
+3869519,Argentina,Croatia,Dejan Lovren,Croatia,94,89.3,36.5,Left Foot,Open Play,Normal,False,False,Off T,0.02342664,10,True,0
+3869354,England,France,Philip Foden,England,3,100.2,40.0,Left Foot,Open Play,Half Volley,False,False,Blocked,0.022691524,9,True,0
+3869354,England,France,Olivier Giroud,France,10,110.3,38.2,Head,Open Play,Diving Header,False,False,Saved,0.21537142,8,True,0
+3869354,England,France,Aurélien Djani Tchouaméni,France,16,92.5,43.5,Right Foot,Open Play,Normal,False,False,Goal,0.027870113,10,True,1
+3869354,England,France,Luke Shaw,England,20,98.0,53.2,Left Foot,Free Kick,Normal,False,False,Saved,0.05589417,11,True,0
+3869354,England,France,Harry Kane,England,21,113.6,52.2,Right Foot,Open Play,Normal,False,True,Saved,0.07522586,8,True,0
+3869354,England,France,Jude Bellingham,England,21,117.3,35.7,Head,Open Play,Normal,True,False,Blocked,0.21807538,8,True,0
+3869354,England,France,Harry Kane,England,28,96.7,57.1,Right Foot,Open Play,Normal,False,False,Saved,0.018916143,10,True,0
+3869354,England,France,Kylian Mbappé Lottin,France,38,107.9,32.9,Left Foot,Open Play,Half Volley,False,True,Off T,0.06798863,11,True,0
+3869354,England,France,Jude Bellingham,England,46,101.1,48.0,Right Foot,Open Play,Half Volley,False,True,Saved,0.046397094,11,True,0
+3869354,England,France,Harry Maguire,England,47,116.2,30.9,Head,Open Play,Normal,True,False,Blocked,0.048588943,10,True,0
+3869354,England,France,Jordan Brian Henderson,England,51,101.1,56.4,Right Foot,Open Play,Half Volley,False,True,Blocked,0.017202334,9,True,0
+3869354,England,France,Harry Kane,England,53,108.1,40.1,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869354,England,France,Adrien Rabiot,France,54,95.6,43.2,Left Foot,Open Play,Half Volley,False,True,Saved,0.06667264,6,True,0
+3869354,England,France,Bukayo Saka,England,59,103.2,47.6,Right Foot,Open Play,Normal,True,False,Saved,0.07073746,8,True,0
+3869354,England,France,Ousmane Dembélé,France,60,99.5,53.8,Left Foot,Open Play,Normal,False,False,Blocked,0.030820057,9,True,0
+3869354,England,France,Harry Kane,England,61,99.1,53.8,Left Foot,Open Play,Normal,False,False,Saved,0.029508974,10,True,0
+3869354,England,France,Harry Maguire,England,69,109.1,35.0,Head,Open Play,Normal,False,False,Post,0.07199757,10,True,0
+3869354,England,France,Luke Shaw,England,70,108.4,21.7,Left Foot,Open Play,Normal,False,False,Blocked,0.006951497,8,True,0
+3869354,England,France,Olivier Giroud,France,74,112.9,47.0,Head,Open Play,Normal,True,False,Off T,0.075690374,8,True,0
+3869354,England,France,Olivier Giroud,France,76,111.3,40.5,Left Foot,Open Play,Volley,False,True,Saved,0.20829616,8,True,0
+3869354,England,France,Olivier Giroud,France,77,114.7,36.4,Head,Open Play,Normal,True,False,Goal,0.14665264,10,True,1
+3869354,England,France,Harry Kane,England,83,108.1,40.1,Right Foot,Penalty,Normal,False,False,Off T,0.7835,1,True,0
+3869354,England,France,Mason Mount,England,88,89.5,44.7,Right Foot,Open Play,Normal,False,False,Off T,0.024138648,10,True,0
+3869354,England,France,Marcus Rashford,England,100,97.5,34.1,Right Foot,Free Kick,Normal,False,False,Off T,0.07922588,11,True,0
+3869552,France,Morocco,Kylian Mbappé Lottin,France,4,108.5,47.3,Left Foot,Open Play,Normal,True,False,Blocked,0.09459595,9,True,0
+3869552,France,Morocco,Theo Bernard François Hernández,France,4,115.7,31.5,Left Foot,Open Play,Half Volley,False,True,Goal,0.0979349,9,True,1
+3869552,France,Morocco,Azzedine Ounahi,Morocco,9,95.5,26.2,Right Foot,Open Play,Normal,False,False,Saved,0.01924696,9,True,0
+3869552,France,Morocco,Hakim Ziyech,Morocco,16,106.4,54.6,Right Foot,Open Play,Normal,False,False,Off T,0.06111174,7,True,0
+3869552,France,Morocco,Olivier Giroud,France,16,105.4,26.8,Left Foot,Open Play,Normal,False,False,Post,0.09802507,5,True,0
+3869552,France,Morocco,Achraf Hakimi Mouh,Morocco,25,95.3,53.3,Right Foot,Open Play,Normal,False,False,Blocked,0.020597277,9,True,0
+3869552,France,Morocco,Aurélien Djani Tchouaméni,France,32,96.0,32.9,Right Foot,Open Play,Normal,False,True,Blocked,0.040336993,7,True,0
+3869552,France,Morocco,Olivier Giroud,France,34,111.9,44.5,Head,Open Play,Normal,True,False,Blocked,0.060999498,9,True,0
+3869552,France,Morocco,Youssouf Fofana,France,34,104.3,46.5,Left Foot,Open Play,Half Volley,False,True,Off T,0.061363008,9,True,0
+3869552,France,Morocco,Kylian Mbappé Lottin,France,35,111.7,30.9,Right Foot,Open Play,Normal,False,False,Blocked,0.15100354,4,True,0
+3869552,France,Morocco,Olivier Giroud,France,35,105.8,42.5,Left Foot,Open Play,Normal,False,True,Off T,0.2635025,7,True,0
+3869552,France,Morocco,Raphaël Varane,France,39,113.7,47.9,Right Foot,Open Play,Volley,False,True,Off T,0.07554505,10,True,0
+3869552,France,Morocco,Jawad El Yamiq,Morocco,43,107.2,33.9,Right Foot,Open Play,Overhead Kick,False,True,Saved to Post,0.06408756,10,True,0
+3869552,France,Morocco,Sofiane Boufal,Morocco,43,96.7,37.2,Right Foot,Open Play,Half Volley,False,True,Off T,0.035300843,11,True,0
+3869552,France,Morocco,Jules Koundé,France,46,94.0,50.6,Right Foot,Open Play,Half Volley,True,False,Blocked,0.01766911,10,True,0
+3869552,France,Morocco,Yahia Attiyat allah,Morocco,52,109.8,35.1,Right Foot,Open Play,Half Volley,False,True,Wayward,0.24936919,9,True,0
+3869552,France,Morocco,Sofyan Amrabat,Morocco,53,92.5,36.0,Right Foot,Open Play,Normal,False,False,Off T,0.020691318,11,True,0
+3869552,France,Morocco,Marcus Thuram,France,70,114.5,45.5,Head,Open Play,Normal,True,False,Off T,0.115658596,11,True,0
+3869552,France,Morocco,Youssouf Fofana,France,73,111.6,27.3,Left Foot,Open Play,Normal,False,False,Off T,0.040043775,8,True,0
+3869552,France,Morocco,Kylian Mbappé Lottin,France,78,107.2,29.8,Right Foot,Open Play,Normal,True,False,Blocked,0.033641826,8,True,0
+3869552,France,Morocco,Randal Kolo Muani,France,78,115.6,43.8,Right Foot,Open Play,Normal,False,True,Goal,0.8521293,8,True,1
+3869552,France,Morocco,Zakaria Aboukhlal,Morocco,85,107.1,41.0,Head,Open Play,Normal,True,False,Wayward,0.024939176,10,True,0
+3869552,France,Morocco,Abdessamad Ezzalzouli,Morocco,92,106.9,32.9,Right Foot,Open Play,Normal,False,False,Blocked,0.05950738,10,True,0
+3869552,France,Morocco,Azzedine Ounahi,Morocco,92,103.0,48.2,Right Foot,Open Play,Normal,False,False,Blocked,0.06379096,10,True,0
+3869552,France,Morocco,Azzedine Ounahi,Morocco,93,98.1,48.0,Left Foot,Open Play,Normal,False,False,Blocked,0.03807111,11,True,0
+3869552,France,Morocco,Azzedine Ounahi,Morocco,93,108.6,44.6,Right Foot,Open Play,Half Volley,False,False,Blocked,0.067406826,9,True,0
+3869552,France,Morocco,Abderrazak Hamdallah,Morocco,93,115.9,37.4,Other,Open Play,Normal,False,False,Blocked,0.50624365,9,True,0
+3869420,Croatia,Brazil,Vinícius José Paixão de Oliveira Júnior,Brazil,4,98.8,20.8,Right Foot,Open Play,Normal,False,False,Saved,0.008460451,9,True,0
+3869420,Croatia,Brazil,Ivan Perišić,Croatia,12,112.2,43.2,Right Foot,Open Play,Half Volley,False,True,Off T,0.19016835,8,True,0
+3869420,Croatia,Brazil,Andrej Kramarić,Croatia,18,99.5,27.0,Right Foot,Open Play,Normal,False,False,Blocked,0.026674595,9,True,0
+3869420,Croatia,Brazil,Vinícius José Paixão de Oliveira Júnior,Brazil,19,103.0,34.8,Right Foot,Open Play,Normal,False,True,Blocked,0.06970771,10,True,0
+3869420,Croatia,Brazil,Neymar da Silva Santos Junior,Brazil,20,107.2,24.9,Right Foot,Open Play,Normal,False,False,Saved,0.025347186,9,True,0
+3869420,Croatia,Brazil,Carlos Henrique Casimiro,Brazil,22,96.4,49.8,Right Foot,Open Play,Normal,False,True,Blocked,0.030699778,9,True,0
+3869420,Croatia,Brazil,Ivan Perišić,Croatia,29,100.8,20.7,Right Foot,Open Play,Normal,False,False,Off T,0.012010745,10,True,0
+3869420,Croatia,Brazil,Neymar da Silva Santos Junior,Brazil,41,100.9,17.2,Right Foot,Free Kick,Normal,False,False,Saved,0.008240742,11,True,0
+3869420,Croatia,Brazil,Ivan Perišić,Croatia,50,111.9,41.4,Head,Open Play,Normal,True,False,Wayward,0.11005159,11,True,0
+3869420,Croatia,Brazil,Neymar da Silva Santos Junior,Brazil,54,112.6,29.0,Left Foot,Open Play,Normal,False,True,Saved,0.16692519,7,True,0
+3869420,Croatia,Brazil,Carlos Henrique Casimiro,Brazil,65,89.1,28.8,Right Foot,Free Kick,Normal,False,False,Blocked,0.026057322,11,True,0
+3869420,Croatia,Brazil,Lucas Tolentino Coelho de Lima,Brazil,65,111.6,34.5,Left Foot,Open Play,Half Volley,False,True,Saved,0.26807922,8,True,0
+3869420,Croatia,Brazil,Éder Gabriel Militão,Brazil,66,101.4,53.7,Right Foot,Open Play,Normal,False,False,Blocked,0.04353941,9,True,0
+3869420,Croatia,Brazil,Andrej Kramarić,Croatia,70,101.2,57.3,Left Foot,Open Play,Normal,False,False,Blocked,0.030721588,9,True,0
+3869420,Croatia,Brazil,Neymar da Silva Santos Junior,Brazil,75,114.1,28.2,Left Foot,Open Play,Normal,False,True,Saved,0.12963046,8,True,0
+3869420,Croatia,Brazil,Lucas Tolentino Coelho de Lima,Brazil,79,104.6,32.8,Left Foot,Open Play,Normal,False,True,Saved,0.092192985,9,True,0
+3869420,Croatia,Brazil,Richarlison de Andrade,Brazil,81,109.4,41.0,Head,Open Play,Normal,True,False,Off T,0.067200735,9,True,0
+3869420,Croatia,Brazil,Nikola Vlašić,Croatia,84,107.0,54.2,Right Foot,Open Play,Normal,False,False,Blocked,0.026884926,10,True,0
+3869420,Croatia,Brazil,Éder Gabriel Militão,Brazil,85,102.5,50.1,Right Foot,Open Play,Normal,False,True,Blocked,0.04975106,10,True,0
+3869420,Croatia,Brazil,Éder Gabriel Militão,Brazil,85,104.7,46.8,Left Foot,Open Play,Half Volley,False,True,Blocked,0.06132018,10,True,0
+3869420,Croatia,Brazil,Antony Matheus dos Santos,Brazil,93,94.6,56.8,Left Foot,Open Play,Normal,False,False,Saved,0.013999131,10,True,0
+3869420,Croatia,Brazil,Pedro Guilherme Abreu dos Santos,Brazil,91,112.9,49.4,Head,Open Play,Normal,False,False,Wayward,0.057022728,11,True,0
+3869420,Croatia,Brazil,Pedro Guilherme Abreu dos Santos,Brazil,100,107.2,38.8,Right Foot,Open Play,Volley,False,True,Saved,0.113875866,8,True,0
+3869420,Croatia,Brazil,Marcelo Brozović,Croatia,102,103.7,46.4,Right Foot,Open Play,Normal,False,True,Off T,0.12467693,6,True,0
+3869420,Croatia,Brazil,Danilo Luiz da Silva,Brazil,104,96.9,22.6,Right Foot,Open Play,Normal,False,False,Off T,0.0154907415,10,True,0
+3869420,Croatia,Brazil,Neymar da Silva Santos Junior,Brazil,105,116.5,47.2,Right Foot,Open Play,Normal,False,False,Goal,0.4674385,9,True,1
+3869420,Croatia,Brazil,Bruno Petković,Croatia,116,103.2,38.6,Left Foot,Open Play,Normal,False,True,Goal,0.09977819,7,True,1
+3869420,Croatia,Brazil,Lovro Majer,Croatia,119,91.5,55.0,Left Foot,Open Play,Normal,False,False,Off T,0.01192189,10,True,0
+3869420,Croatia,Brazil,Carlos Henrique Casimiro,Brazil,121,114.0,31.0,Left Foot,Open Play,Half Volley,False,True,Saved,0.10135116,10,True,0
+3869420,Croatia,Brazil,Nikola Vlašić,Croatia,120,108.0,40.0,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869420,Croatia,Brazil,Rodrygo Silva de Goes,Brazil,120,107.9,40.0,Right Foot,Penalty,Normal,False,False,Saved,0.7835,0,False,0
+3869420,Croatia,Brazil,Lovro Majer,Croatia,121,108.0,40.0,Left Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869420,Croatia,Brazil,Carlos Henrique Casimiro,Brazil,122,108.0,40.0,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869420,Croatia,Brazil,Luka Modrić,Croatia,123,108.0,40.0,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869420,Croatia,Brazil,Pedro Guilherme Abreu dos Santos,Brazil,123,108.0,40.0,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869420,Croatia,Brazil,Mislav Oršić,Croatia,124,108.0,40.0,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869420,Croatia,Brazil,Marcos Aoás Corrêa,Brazil,125,108.0,40.0,Right Foot,Penalty,Normal,False,False,Post,0.7835,1,True,0
+3869220,Morocco,Spain,Achraf Hakimi Mouh,Morocco,11,93.4,27.5,Right Foot,Free Kick,Normal,False,False,Off T,0.041958537,11,True,0
+3869220,Morocco,Spain,Marco Asensio Willemsen,Spain,25,115.0,25.0,Left Foot,Open Play,Half Volley,False,False,Off T,0.025564773,4,True,0
+3869220,Morocco,Spain,Noussair Mazraoui,Morocco,32,89.4,37.7,Left Foot,Open Play,Normal,False,False,Saved,0.023416335,9,True,0
+3869220,Morocco,Spain,Nayef Aguerd,Morocco,41,113.2,43.7,Head,Open Play,Normal,False,False,Off T,0.25141555,10,True,0
+3869220,Morocco,Spain,Daniel Olmo Carvajal,Spain,54,110.2,12.6,Right Foot,Open Play,Normal,False,True,Saved,0.0073576192,11,True,0
+3869220,Morocco,Spain,Daniel Olmo Carvajal,Spain,77,97.2,31.3,Right Foot,Open Play,Half Volley,False,True,Off T,0.031760626,10,True,0
+3869220,Morocco,Spain,Álvaro Borja Morata Martín,Spain,81,118.8,50.9,Right Foot,Open Play,Normal,False,True,Wayward,0.017266534,7,True,0
+3869220,Morocco,Spain,Walid Cheddira,Morocco,85,110.6,40.8,Right Foot,Open Play,Half Volley,False,True,Saved Off Target,0.119254045,9,True,0
+3869220,Morocco,Spain,Álvaro Borja Morata Martín,Spain,90,115.3,51.1,Head,Open Play,Normal,False,False,Off T,0.049165204,11,True,0
+3869220,Morocco,Spain,Aymeric Laporte,Spain,95,107.7,38.8,Head,Open Play,Normal,False,False,Blocked,0.04145577,11,True,0
+3869220,Morocco,Spain,Alejandro Balde Martínez,Spain,99,112.5,28.9,Left Foot,Open Play,Normal,False,False,Blocked,0.077706024,8,True,0
+3869220,Morocco,Spain,Rodrigo Hernández Cascante,Spain,102,79.9,46.8,Right Foot,Open Play,Normal,False,False,Off T,0.0056476467,11,True,0
+3869220,Morocco,Spain,Walid Cheddira,Morocco,103,109.7,47.1,Left Foot,Open Play,Normal,True,False,Saved,0.1301347,9,True,0
+3869220,Morocco,Spain,Marcos Llorente Moreno,Spain,106,100.3,53.3,Right Foot,Open Play,Half Volley,False,True,Blocked,0.024551911,10,True,0
+3869220,Morocco,Spain,Abdelhamid Sabiri,Morocco,105,59.6,39.7,Right Foot,Open Play,Lob,False,True,Off T,0.004195439,11,True,0
+3869220,Morocco,Spain,Sergio Busquets i Burgos,Spain,120,102.6,47.1,Left Foot,Open Play,Normal,False,False,Blocked,0.0709334,11,True,0
+3869220,Morocco,Spain,Carlos Soler Barragán,Spain,121,104.3,44.4,Head,Open Play,Normal,False,False,Blocked,0.039505202,10,True,0
+3869220,Morocco,Spain,Pablo Sarabia García,Spain,122,117.8,48.1,Right Foot,Open Play,Volley,False,True,Post,0.10407615,8,True,0
+3869220,Morocco,Spain,Abdelhamid Sabiri,Morocco,120,108.0,40.0,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869220,Morocco,Spain,Pablo Sarabia García,Spain,121,108.0,40.0,Left Foot,Penalty,Normal,False,False,Post,0.7835,1,True,0
+3869220,Morocco,Spain,Hakim Ziyech,Morocco,121,108.0,40.0,Left Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869220,Morocco,Spain,Carlos Soler Barragán,Spain,122,108.0,40.0,Right Foot,Penalty,Normal,False,False,Saved,0.7835,0,False,0
+3869220,Morocco,Spain,Badr Banoun,Morocco,123,108.0,40.0,Right Foot,Penalty,Normal,False,False,Saved,0.7835,0,False,0
+3869220,Morocco,Spain,Sergio Busquets i Burgos,Spain,124,108.0,40.0,Right Foot,Penalty,Normal,False,False,Saved,0.7835,0,False,0
+3869220,Morocco,Spain,Achraf Hakimi Mouh,Morocco,125,108.0,40.0,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869219,Japan,Croatia,Shogo Taniguchi,Japan,2,112.6,38.8,Head,Open Play,Normal,True,False,Off T,0.11361285,11,True,0
+3869219,Japan,Croatia,Ivan Perišić,Croatia,7,116.7,29.0,Right Foot,Open Play,Normal,False,False,Saved,0.05943511,7,True,0
+3869219,Japan,Croatia,Andrej Kramarić,Croatia,7,114.5,38.3,Left Foot,Open Play,Half Volley,True,False,Blocked,0.17775308,7,True,0
+3869219,Japan,Croatia,Joško Gvardiol,Croatia,23,101.1,43.6,Left Foot,Open Play,Normal,False,True,Off T,0.061746918,10,True,0
+3869219,Japan,Croatia,Daichi Kamada,Japan,40,114.1,28.8,Right Foot,Open Play,Normal,False,False,Wayward,0.08994952,9,True,0
+3869219,Japan,Croatia,Daizen Maeda,Japan,42,113.5,44.3,Left Foot,Open Play,Half Volley,True,True,Goal,0.45874894,9,True,1
+3869219,Japan,Croatia,Daichi Kamada,Japan,45,94.7,38.3,Right Foot,Open Play,Normal,False,False,Off T,0.03904812,8,True,0
+3869219,Japan,Croatia,Mateo Kovačić,Croatia,48,100.1,47.1,Right Foot,Open Play,Volley,False,True,Off T,0.02993381,11,True,0
+3869219,Japan,Croatia,Hidemasa Morita,Japan,49,98.2,36.8,Right Foot,Open Play,Half Volley,False,True,Wayward,0.041140273,9,True,0
+3869219,Japan,Croatia,Ivan Perišić,Croatia,54,106.0,34.1,Head,Open Play,Normal,False,False,Goal,0.02684295,11,True,1
+3869219,Japan,Croatia,Wataru Endo,Japan,56,94.4,52.9,Right Foot,Open Play,Normal,False,False,Saved,0.019910807,10,True,0
+3869219,Japan,Croatia,Wataru Endo,Japan,59,90.0,41.9,Right Foot,Open Play,Normal,True,False,Blocked,0.020528734,11,True,0
+3869219,Japan,Croatia,Hidemasa Morita,Japan,59,97.8,36.3,Right Foot,Open Play,Normal,False,True,Blocked,0.052081473,10,True,0
+3869219,Japan,Croatia,Ritsu Doan,Japan,59,100.4,43.7,Left Foot,Open Play,Normal,False,False,Saved,0.056113943,9,True,0
+3869219,Japan,Croatia,Luka Modrić,Croatia,62,96.3,48.9,Right Foot,Open Play,Half Volley,False,False,Saved,0.031055314,10,True,0
+3869219,Japan,Croatia,Ivan Perišić,Croatia,65,95.5,48.2,Left Foot,Open Play,Normal,False,False,Blocked,0.018378427,10,True,0
+3869219,Japan,Croatia,Andrej Kramarić,Croatia,65,98.9,23.8,Right Foot,Open Play,Normal,False,False,Blocked,0.018472007,10,True,0
+3869219,Japan,Croatia,Ante Budimir,Croatia,65,109.5,45.1,Head,Open Play,Normal,False,False,Off T,0.10111922,10,True,0
+3869219,Japan,Croatia,Mario Pašalić,Croatia,73,107.5,44.5,Head,Open Play,Normal,False,False,Off T,0.035465226,11,True,0
+3869219,Japan,Croatia,Ivan Perišić,Croatia,76,98.1,30.4,Left Foot,Open Play,Normal,False,False,Blocked,0.030077945,8,True,0
+3869219,Japan,Croatia,Mario Pašalić,Croatia,85,110.5,42.8,Head,Open Play,Normal,True,False,Off T,0.052599985,8,True,0
+3869219,Japan,Croatia,Shogo Taniguchi,Japan,91,114.6,49.3,Head,Open Play,Normal,False,False,Off T,0.0608747,11,True,0
+3869219,Japan,Croatia,Ivan Perišić,Croatia,100,107.2,34.1,Right Foot,Open Play,Half Volley,False,True,Blocked,0.07439702,11,True,0
+3869219,Japan,Croatia,Borna Barišić,Croatia,100,95.1,31.3,Left Foot,Open Play,Volley,False,True,Blocked,0.015196718,11,True,0
+3869219,Japan,Croatia,Kaoru Mitoma,Japan,104,99.8,34.6,Right Foot,Open Play,Normal,False,False,Saved,0.054134306,8,True,0
+3869219,Japan,Croatia,Wataru Endo,Japan,104,95.7,37.1,Right Foot,Open Play,Volley,False,True,Blocked,0.02615668,9,True,0
+3869219,Japan,Croatia,Takumi Minamino,Japan,104,102.6,40.3,Right Foot,Open Play,Volley,False,True,Blocked,0.03667642,11,True,0
+3869219,Japan,Croatia,Marko Livaja,Croatia,113,112.8,47.7,Head,Open Play,Normal,True,False,Saved,0.047236525,11,True,0
+3869219,Japan,Croatia,Mislav Oršić,Croatia,120,106.8,19.7,Right Foot,Open Play,Normal,False,False,Blocked,0.009676031,10,True,0
+3869219,Japan,Croatia,Lovro Majer,Croatia,120,99.8,33.0,Right Foot,Open Play,Normal,False,True,Off T,0.06501122,9,True,0
+3869219,Japan,Croatia,Takumi Minamino,Japan,120,108.1,40.1,Right Foot,Penalty,Normal,False,False,Saved,0.7835,0,False,0
+3869219,Japan,Croatia,Nikola Vlašić,Croatia,120,108.1,40.1,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869219,Japan,Croatia,Kaoru Mitoma,Japan,121,108.1,40.1,Right Foot,Penalty,Normal,False,False,Saved,0.7835,0,False,0
+3869219,Japan,Croatia,Marcelo Brozović,Croatia,121,108.1,40.1,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869219,Japan,Croatia,Takuma Asano,Japan,122,108.1,40.1,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869219,Japan,Croatia,Marko Livaja,Croatia,123,108.1,40.1,Right Foot,Penalty,Normal,False,False,Post,0.7835,1,True,0
+3869219,Japan,Croatia,Maya Yoshida,Japan,123,108.1,40.1,Right Foot,Penalty,Normal,False,False,Saved,0.7835,0,False,0
+3869219,Japan,Croatia,Mario Pašalić,Croatia,124,108.1,40.1,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869253,Brazil,South Korea,Neymar da Silva Santos Junior,Brazil,6,111.3,44.4,Right Foot,Open Play,Normal,False,True,Wayward,0.083826184,9,True,0
+3869253,Brazil,South Korea,Vinícius José Paixão de Oliveira Júnior,Brazil,6,110.0,29.9,Right Foot,Open Play,Normal,False,False,Goal,0.13057186,9,True,1
+3869253,Brazil,South Korea,Neymar da Silva Santos Junior,Brazil,12,108.0,40.0,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869253,Brazil,South Korea,Hee-Chan Hwang,South Korea,16,90.4,28.0,Right Foot,Open Play,Normal,False,False,Saved,0.016991004,11,True,0
+3869253,Brazil,South Korea,In-Beom Hwang,South Korea,16,91.7,46.4,Left Foot,Open Play,Normal,False,False,Off T,0.026666574,10,True,0
+3869253,Brazil,South Korea,Hee-Chan Hwang,South Korea,24,82.7,33.0,Right Foot,Open Play,Normal,False,False,Saved,0.0058221314,9,True,0
+3869253,Brazil,South Korea,Richarlison de Andrade,Brazil,28,110.7,43.3,Left Foot,Open Play,Normal,False,False,Goal,0.5379008,9,True,1
+3869253,Brazil,South Korea,Raphael Dias Belloli,Brazil,30,94.7,30.7,Left Foot,Open Play,Normal,False,False,Off T,0.02589997,10,True,0
+3869253,Brazil,South Korea,Hee-Chan Hwang,South Korea,31,119.3,30.8,Right Foot,Open Play,Normal,False,False,Saved,0.017834108,8,True,0
+3869253,Brazil,South Korea,Carlos Henrique Casimiro,Brazil,33,93.6,43.2,Right Foot,Open Play,Normal,False,True,Off T,0.029429397,10,True,0
+3869253,Brazil,South Korea,Lucas Tolentino Coelho de Lima,Brazil,35,110.0,44.8,Right Foot,Open Play,Volley,True,True,Goal,0.08633457,7,True,1
+3869253,Brazil,South Korea,Lucas Tolentino Coelho de Lima,Brazil,45,112.0,49.2,Left Foot,Open Play,Normal,False,True,Saved,0.2577265,9,True,0
+3869253,Brazil,South Korea,Richarlison de Andrade,Brazil,48,110.3,51.6,Right Foot,Open Play,Normal,False,False,Saved,0.2681848,6,True,0
+3869253,Brazil,South Korea,Neymar da Silva Santos Junior,Brazil,48,111.4,42.3,Other,Open Play,Normal,True,False,Off T,0.26870713,6,True,0
+3869253,Brazil,South Korea,Raphael Dias Belloli,Brazil,45,104.3,51.7,Left Foot,Open Play,Normal,False,False,Saved,0.04634087,7,True,0
+3869253,Brazil,South Korea,Heung-Min Son,South Korea,46,105.3,27.9,Right Foot,Open Play,Normal,False,False,Saved,0.1490943,5,True,0
+3869253,Brazil,South Korea,Raphael Dias Belloli,Brazil,53,110.4,50.6,Left Foot,Open Play,Normal,False,False,Saved,0.080992505,10,True,0
+3869253,Brazil,South Korea,Vinícius José Paixão de Oliveira Júnior,Brazil,53,110.4,26.8,Right Foot,Open Play,Normal,True,False,Off T,0.05640157,9,True,0
+3869253,Brazil,South Korea,Raphael Dias Belloli,Brazil,57,91.0,34.0,Left Foot,Free Kick,Normal,False,False,Blocked,0.04321825,10,True,0
+3869253,Brazil,South Korea,Raphael Dias Belloli,Brazil,61,114.6,51.1,Right Foot,Open Play,Normal,False,False,Saved,0.16284284,9,True,0
+3869253,Brazil,South Korea,Hee-Chan Hwang,South Korea,67,106.8,51.7,Right Foot,Open Play,Half Volley,False,True,Saved,0.04724954,9,True,0
+3869253,Brazil,South Korea,Seung-Ho Paik,South Korea,75,93.7,39.8,Left Foot,Open Play,Half Volley,False,False,Goal,0.023081098,11,True,1
+3869253,Brazil,South Korea,Daniel Alves da Silva,Brazil,88,111.1,53.1,Right Foot,Open Play,Overhead Kick,False,True,Blocked,0.027839905,9,True,0
+3869253,Brazil,South Korea,Gleison Bremer Silva Nascimento,Brazil,89,116.1,41.0,Head,Open Play,Normal,False,False,Saved,0.34439024,11,True,0
+3869253,Brazil,South Korea,Hee-Chan Hwang,South Korea,89,112.9,53.6,Right Foot,Open Play,Half Volley,False,False,Off T,0.058088522,5,True,0
+3869253,Brazil,South Korea,Daniel Alves da Silva,Brazil,92,88.4,46.1,Right Foot,Open Play,Normal,False,False,Off T,0.027316706,10,True,0
+3869152,France,Poland,Raphaël Varane,France,3,114.3,40.0,Head,Open Play,Normal,True,False,Off T,0.1462742,11,True,0
+3869152,France,Poland,Ousmane Dembélé,France,10,116.0,51.8,Right Foot,Open Play,Normal,False,False,Blocked,0.040392082,10,True,0
+3869152,France,Poland,Aurélien Djani Tchouaméni,France,12,87.8,30.9,Right Foot,Open Play,Normal,False,False,Saved,0.017185243,10,True,0
+3869152,France,Poland,Ousmane Dembélé,France,16,99.2,46.7,Left Foot,Open Play,Normal,False,False,Saved,0.07651916,7,True,0
+3869152,France,Poland,Robert Lewandowski,Poland,20,92.5,43.3,Left Foot,Open Play,Normal,False,False,Off T,0.03323787,8,True,0
+3869152,France,Poland,Jules Koundé,France,21,94.5,56.1,Right Foot,Open Play,Normal,False,False,Saved,0.01624438,10,True,0
+3869152,France,Poland,Przemysław Frankowski,Poland,24,109.5,24.7,Right Foot,Open Play,Normal,False,True,Blocked,0.043646414,9,True,0
+3869152,France,Poland,Robert Lewandowski,Poland,32,94.8,26.6,Right Foot,Free Kick,Normal,False,False,Blocked,0.042642463,10,True,0
+3869152,France,Poland,Matty Cash,Poland,33,99.1,56.2,Right Foot,Open Play,Normal,False,True,Wayward,0.023505978,9,True,0
+3869152,France,Poland,Kylian Mbappé Lottin,France,34,111.5,24.9,Left Foot,Open Play,Normal,False,False,Saved,0.047962468,10,True,0
+3869152,France,Poland,Olivier Giroud,France,35,105.2,44.5,Left Foot,Open Play,Half Volley,False,True,Wayward,0.046657436,11,True,0
+3869152,France,Poland,Piotr Zieliński,Poland,37,106.6,41.6,Right Foot,Open Play,Normal,False,True,Saved,0.13905574,9,True,0
+3869152,France,Poland,Piotr Zieliński,Poland,37,111.4,43.9,Left Foot,Open Play,Half Volley,False,True,Blocked,0.2098723,9,True,0
+3869152,France,Poland,Jakub Kamiński,Poland,37,114.1,50.5,Right Foot,Open Play,Half Volley,False,True,Blocked,0.07224382,9,True,0
+3869152,France,Poland,Olivier Giroud,France,43,105.6,32.3,Left Foot,Open Play,Normal,False,False,Goal,0.28635955,10,True,1
+3869152,France,Poland,Jakub Kamiński,Poland,45,108.8,51.7,Right Foot,Open Play,Half Volley,False,False,Blocked,0.03898995,10,True,0
+3869152,France,Poland,Antoine Griezmann,France,47,106.9,63.2,Left Foot,Free Kick,Normal,False,False,Saved,0.008752431,11,True,0
+3869152,France,Poland,Theo Bernard François Hernández,France,47,98.0,38.5,Right Foot,Open Play,Volley,False,True,Off T,0.032634486,11,True,0
+3869152,France,Poland,Kylian Mbappé Lottin,France,55,102.0,26.7,Right Foot,Open Play,Normal,False,False,Blocked,0.02943752,8,True,0
+3869152,France,Poland,Kylian Mbappé Lottin,France,62,110.2,26.3,Right Foot,Open Play,Normal,False,True,Wayward,0.054253228,10,True,0
+3869152,France,Poland,Olivier Giroud,France,65,115.8,46.8,Left Foot,Open Play,Volley,True,True,Off T,0.12365263,8,True,0
+3869152,France,Poland,Kamil Glik,Poland,70,114.0,32.0,Head,Open Play,Normal,True,False,Off T,0.041239407,11,True,0
+3869152,France,Poland,Kylian Mbappé Lottin,France,73,104.8,28.6,Right Foot,Open Play,Normal,False,False,Goal,0.08738103,7,True,1
+3869152,France,Poland,Theo Bernard François Hernández,France,80,105.0,33.4,Right Foot,Open Play,Normal,False,False,Off T,0.069959894,11,True,0
+3869152,France,Poland,Kylian Mbappé Lottin,France,90,106.2,25.2,Right Foot,Open Play,Normal,False,False,Goal,0.042708755,10,True,1
+3869152,France,Poland,Robert Lewandowski,Poland,91,105.6,48.7,Right Foot,Open Play,Half Volley,True,True,Wayward,0.061160102,8,True,0
+3869152,France,Poland,Robert Lewandowski,Poland,93,113.0,40.0,Head,Open Play,Normal,True,False,Blocked,0.10443308,10,True,0
+3869152,France,Poland,Robert Lewandowski,Poland,98,108.0,40.0,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3869117,Netherlands,United States,Christian Pulisic,United States,2,107.1,34.9,Left Foot,Open Play,Half Volley,False,True,Saved,0.3196895,11,True,0
+3869117,Netherlands,United States,Memphis Depay,Netherlands,9,104.9,43.7,Right Foot,Open Play,Normal,False,True,Goal,0.16183718,8,True,1
+3869117,Netherlands,United States,Daley Blind,Netherlands,17,103.6,30.6,Left Foot,Open Play,Normal,False,True,Off T,0.07337185,7,True,0
+3869117,Netherlands,United States,Memphis Depay,Netherlands,20,106.1,62.1,Right Foot,Open Play,Half Volley,False,True,Off T,0.008920797,5,True,0
+3869117,Netherlands,United States,Timothy Weah,United States,42,97.5,53.3,Right Foot,Open Play,Half Volley,False,False,Saved,0.028368456,11,True,0
+3869117,Netherlands,United States,Sergino Dest,United States,43,105.2,46.2,Right Foot,Open Play,Normal,False,False,Blocked,0.07418261,8,True,0
+3869117,Netherlands,United States,Daley Blind,Netherlands,45,107.6,38.5,Right Foot,Open Play,Normal,False,True,Goal,0.2502288,10,True,1
+3869117,Netherlands,United States,Weston McKennie,United States,48,109.1,36.5,Head,Open Play,Normal,True,False,Wayward,0.03899759,10,True,0
+3869117,Netherlands,United States,Tim Ream,United States,48,116.5,37.1,Left Foot,Open Play,Half Volley,False,False,Saved,0.2582279,10,True,0
+3869117,Netherlands,United States,Weston McKennie,United States,48,108.4,37.0,Head,Open Play,Normal,True,False,Wayward,0.06857926,10,True,0
+3869117,Netherlands,United States,Sergino Dest,United States,50,100.9,57.3,Left Foot,Open Play,Normal,False,False,Wayward,0.01609117,9,True,0
+3869117,Netherlands,United States,Christian Pulisic,United States,52,98.4,27.3,Right Foot,Open Play,Normal,False,False,Saved,0.040512722,7,True,0
+3869117,Netherlands,United States,Weston McKennie,United States,53,102.1,35.0,Left Foot,Open Play,Half Volley,False,False,Off T,0.053084504,9,True,0
+3869117,Netherlands,United States,Cody Mathès Gakpo,Netherlands,60,100.0,50.7,Left Foot,Open Play,Normal,False,False,Blocked,0.053106464,10,True,0
+3869117,Netherlands,United States,Memphis Depay,Netherlands,60,98.6,47.0,Right Foot,Open Play,Normal,False,True,Saved,0.046333984,10,True,0
+3869117,Netherlands,United States,Timothy Weah,United States,62,99.1,51.0,Left Foot,Open Play,Normal,False,False,Blocked,0.04334448,7,True,0
+3869117,Netherlands,United States,Virgil van Dijk,Netherlands,70,111.8,41.3,Head,Open Play,Normal,True,False,Off T,0.08036702,11,True,0
+3869117,Netherlands,United States,Teun Koopmeiners,Netherlands,70,94.5,37.8,Left Foot,Open Play,Normal,False,False,Saved,0.04472613,9,True,0
+3869117,Netherlands,United States,Memphis Depay,Netherlands,70,113.1,34.4,Head,Open Play,Diving Header,False,False,Saved,0.27671057,5,True,0
+3869117,Netherlands,United States,Giovanni Reyna,United States,73,98.9,49.9,Left Foot,Open Play,Normal,False,False,Off T,0.042619057,9,True,0
+3869117,Netherlands,United States,Haji Wright,United States,74,115.2,55.6,Right Foot,Open Play,Normal,False,False,Blocked,0.046546377,7,True,0
+3869117,Netherlands,United States,Haji Wright,United States,75,115.1,45.2,Right Foot,Open Play,Normal,False,True,Goal,0.3636808,10,True,1
+3869117,Netherlands,United States,Steven Bergwijn,Netherlands,77,109.5,32.8,Right Foot,Open Play,Normal,False,True,Off T,0.25042096,6,True,0
+3869117,Netherlands,United States,Christian Pulisic,United States,78,99.5,25.3,Left Foot,Open Play,Normal,False,False,Saved,0.031073315,10,True,0
+3869117,Netherlands,United States,Denzel Dumfries,Netherlands,80,113.5,44.3,Left Foot,Open Play,Volley,False,True,Goal,0.23592436,9,True,1
+3869117,Netherlands,United States,Walker Zimmerman,United States,85,107.2,43.0,Right Foot,Open Play,Volley,False,False,Off T,0.05674074,11,True,0
+3869117,Netherlands,United States,Giovanni Reyna,United States,88,103.1,51.4,Left Foot,Open Play,Normal,False,False,Blocked,0.043403003,10,True,0
+3869117,Netherlands,United States,Yunus Dimoara Musah,United States,93,103.9,44.2,Right Foot,Open Play,Half Volley,False,True,Blocked,0.054460905,9,True,0
+3869117,Netherlands,United States,Haji Wright,United States,94,111.3,40.2,Head,Open Play,Normal,True,False,Wayward,0.072495155,11,True,0
+3857270,Portugal,Uruguay,Mathías Olivera Miramontes,Uruguay,2,98.2,27.8,Left Foot,Open Play,Normal,False,False,Off T,0.039672486,8,True,0
+3857270,Portugal,Uruguay,William Silva de Carvalho,Portugal,2,104.9,30.5,Right Foot,Open Play,Volley,False,True,Off T,0.048683427,9,True,0
+3857270,Portugal,Uruguay,Bruno Miguel Borges Fernandes,Portugal,7,90.8,53.9,Right Foot,Open Play,Normal,False,False,Off T,0.014580331,9,True,0
+3857270,Portugal,Uruguay,José María Giménez de Vargas,Uruguay,11,109.4,37.1,Head,Open Play,Normal,False,False,Off T,0.050594334,11,True,0
+3857270,Portugal,Uruguay,João Félix Sequeira,Portugal,15,101.0,30.9,Right Foot,Open Play,Normal,False,False,Blocked,0.033737455,9,True,0
+3857270,Portugal,Uruguay,Cristiano Ronaldo dos Santos Aveiro,Portugal,17,96.0,23.4,Right Foot,Free Kick,Normal,False,False,Blocked,0.026755862,11,True,0
+3857270,Portugal,Uruguay,Rúben Diogo Da Silva Neves,Portugal,19,92.4,50.0,Right Foot,Open Play,Half Volley,False,True,Blocked,0.015326656,10,True,0
+3857270,Portugal,Uruguay,Rodrigo Bentancur Colmán,Uruguay,31,106.8,41.3,Right Foot,Open Play,Normal,False,False,Saved,0.49410823,7,True,0
+3857270,Portugal,Uruguay,Cristiano Ronaldo dos Santos Aveiro,Portugal,34,99.4,24.7,Left Foot,Open Play,Normal,False,False,Blocked,0.029249214,9,True,0
+3857270,Portugal,Uruguay,João Félix Sequeira,Portugal,34,91.6,31.8,Right Foot,Open Play,Normal,False,False,Blocked,0.022321237,10,True,0
+3857270,Portugal,Uruguay,Rodrigo Bentancur Colmán,Uruguay,35,108.4,29.5,Right Foot,Open Play,Normal,False,True,Wayward,0.07433986,8,True,0
+3857270,Portugal,Uruguay,Bruno Miguel Borges Fernandes,Portugal,36,93.1,33.0,Right Foot,Open Play,Normal,False,False,Blocked,0.028039778,9,True,0
+3857270,Portugal,Uruguay,João Félix Sequeira,Portugal,51,107.9,27.1,Left Foot,Open Play,Normal,False,False,Off T,0.036293734,8,True,0
+3857270,Portugal,Uruguay,Bruno Miguel Borges Fernandes,Portugal,53,99.4,14.6,Right Foot,Open Play,Normal,False,False,Goal,0.0077694156,11,True,1
+3857270,Portugal,Uruguay,Cristiano Ronaldo dos Santos Aveiro,Portugal,56,84.9,19.1,Right Foot,Open Play,Normal,True,False,Wayward,0.007159395,11,True,0
+3857270,Portugal,Uruguay,Edinson Roberto Cavani Gómez,Uruguay,57,102.9,39.7,Right Foot,Open Play,Volley,False,True,Off T,0.07401822,6,True,0
+3857270,Portugal,Uruguay,Darwin Gabriel Núñez Ribeiro,Uruguay,59,92.8,43.6,Right Foot,Open Play,Normal,False,False,Saved,0.03092143,10,True,0
+3857270,Portugal,Uruguay,Mathías Olivera Miramontes,Uruguay,64,108.1,33.8,Head,Open Play,Normal,True,False,Blocked,0.041303303,9,True,0
+3857270,Portugal,Uruguay,Maximiliano Gómez González,Uruguay,74,99.2,43.2,Right Foot,Open Play,Normal,False,True,Post,0.047642853,10,True,0
+3857270,Portugal,Uruguay,Luis Alberto Suárez Díaz,Uruguay,77,115.6,34.0,Left Foot,Open Play,Half Volley,False,False,Off T,0.088375136,11,True,0
+3857270,Portugal,Uruguay,Giorgian Daniel De Arrascaeta Benedetti,Uruguay,78,109.3,50.0,Right Foot,Open Play,Normal,False,True,Saved,0.2560759,5,True,0
+3857270,Portugal,Uruguay,Rafael Alexandre Conceição Leão,Portugal,82,95.3,49.1,Right Foot,Open Play,Normal,False,False,Off T,0.026902085,7,True,0
+3857270,Portugal,Uruguay,Federico Santiago Valverde Dipetta,Uruguay,85,88.2,44.5,Right Foot,Open Play,Normal,False,False,Off T,0.019629322,11,True,0
+3857270,Portugal,Uruguay,Bruno Miguel Borges Fernandes,Portugal,92,108.0,40.0,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3857270,Portugal,Uruguay,Bruno Miguel Borges Fernandes,Portugal,97,117.7,50.0,Right Foot,Open Play,Volley,False,True,Saved,0.032710962,6,True,0
+3857270,Portugal,Uruguay,Bruno Miguel Borges Fernandes,Portugal,98,100.6,35.0,Right Foot,Open Play,Half Volley,False,False,Post,0.100704454,9,True,0
+3857263,Spain,Germany,Daniel Olmo Carvajal,Spain,6,100.5,26.1,Right Foot,Open Play,Normal,False,False,Saved to Post,0.032144632,9,True,0
+3857263,Spain,Germany,Jordi Alba Ramos,Spain,21,96.6,23.3,Right Foot,Open Play,Normal,False,False,Off T,0.021667236,9,True,0
+3857263,Spain,Germany,Serge Gnabry,Germany,24,102.8,56.6,Left Foot,Open Play,Normal,False,False,Off T,0.028963488,9,True,0
+3857263,Spain,Germany,Ferrán Torres García,Spain,25,102.8,46.4,Left Foot,Open Play,Normal,False,False,Blocked,0.068952255,7,True,0
+3857263,Spain,Germany,Antonio Rüdiger,Germany,29,89.6,25.9,Right Foot,Open Play,Normal,False,False,Off T,0.0065071667,11,True,0
+3857263,Spain,Germany,Ferrán Torres García,Spain,35,109.8,54.6,Right Foot,Open Play,Normal,False,False,Blocked,0.04777013,9,True,0
+3857263,Spain,Germany,Antonio Rüdiger,Germany,44,113.7,60.2,Right Foot,Open Play,Half Volley,False,False,Saved,0.008851705,11,True,0
+3857263,Spain,Germany,Joshua Kimmich,Germany,55,105.8,40.6,Right Foot,Open Play,Normal,False,True,Saved,0.09558376,8,True,0
+3857263,Spain,Germany,Daniel Olmo Carvajal,Spain,58,85.8,31.1,Right Foot,Open Play,Normal,False,False,Saved,0.0118638035,10,True,0
+3857263,Spain,Germany,Álvaro Borja Morata Martín,Spain,61,113.2,34.3,Right Foot,Open Play,Normal,False,True,Goal,0.31874228,8,True,1
+3857263,Spain,Germany,Leon Goretzka,Germany,63,96.2,39.7,Right Foot,Open Play,Normal,False,False,Blocked,0.036448006,9,True,0
+3857263,Spain,Germany,Marco Asensio Willemsen,Spain,64,101.7,45.4,Left Foot,Open Play,Normal,False,True,Off T,0.13836038,6,True,0
+3857263,Spain,Germany,Niclas Füllkrug,Germany,72,111.2,41.5,Right Foot,Open Play,Normal,False,True,Wayward,0.3730103,9,True,0
+3857263,Spain,Germany,Jamal Musiala,Germany,72,110.1,50.1,Right Foot,Open Play,Normal,False,True,Saved,0.28996226,9,True,0
+3857263,Spain,Germany,Serge Gnabry,Germany,72,104.9,23.6,Right Foot,Open Play,Volley,False,False,Blocked,0.024480116,9,True,0
+3857263,Spain,Germany,Niclas Füllkrug,Germany,73,111.3,42.8,Head,Open Play,Normal,False,False,Off T,0.065169856,11,True,0
+3857263,Spain,Germany,Joshua Kimmich,Germany,80,98.9,25.7,Right Foot,Free Kick,Normal,False,False,Blocked,0.053563386,11,True,0
+3857263,Spain,Germany,Niclas Füllkrug,Germany,82,110.8,51.9,Right Foot,Open Play,Normal,False,False,Goal,0.16441207,9,True,1
+3857259,Cameroon,Serbia,Aleksandar Mitrović,Serbia,5,110.4,33.0,Head,Open Play,Normal,False,False,Off T,0.06545554,9,True,0
+3857259,Cameroon,Serbia,Aleksandar Mitrović,Serbia,10,114.4,54.2,Left Foot,Open Play,Normal,False,False,Post,0.016927462,10,True,0
+3857259,Cameroon,Serbia,Filip Kostić,Serbia,10,108.2,21.4,Left Foot,Open Play,Normal,False,False,Off T,0.012009094,8,True,0
+3857259,Cameroon,Serbia,Nicolas Alexis Julio N'Koulou Ndoubena,Cameroon,15,95.9,33.9,Left Foot,Open Play,Normal,False,True,Off T,0.046143826,10,True,0
+3857259,Cameroon,Serbia,Aleksandar Mitrović,Serbia,16,108.9,38.6,Right Foot,Open Play,Half Volley,True,True,Off T,0.063389905,9,True,0
+3857259,Cameroon,Serbia,Pierre Kunde Malong,Cameroon,18,108.1,60.1,Right Foot,Open Play,Half Volley,False,False,Saved,0.009715966,5,True,0
+3857259,Cameroon,Serbia,Pierre Kunde Malong,Cameroon,19,96.8,50.1,Right Foot,Open Play,Normal,False,True,Blocked,0.029523049,11,True,0
+3857259,Cameroon,Serbia,Nicolas Alexis Julio N'Koulou Ndoubena,Cameroon,28,115.2,33.5,Head,Open Play,Normal,False,False,Blocked,0.09064111,11,True,0
+3857259,Cameroon,Serbia,Jean-Charles Castelletto,Cameroon,28,118.5,43.2,Right Foot,Open Play,Volley,False,True,Goal,0.8945071,11,True,1
+3857259,Cameroon,Serbia,Pierre Kunde Malong,Cameroon,42,103.5,53.8,Right Foot,Open Play,Normal,False,False,Saved,0.0845098,5,True,0
+3857259,Cameroon,Serbia,Pierre Kunde Malong,Cameroon,42,110.5,55.1,Right Foot,Open Play,Normal,False,True,Off T,0.056867022,5,True,0
+3857259,Cameroon,Serbia,Strahinja Pavlović,Serbia,45,110.7,42.8,Head,Open Play,Normal,False,False,Goal,0.07892812,11,True,1
+3857259,Cameroon,Serbia,Sergej Milinković-Savić,Serbia,47,99.6,46.7,Left Foot,Open Play,Normal,False,False,Goal,0.058657028,9,True,1
+3857259,Cameroon,Serbia,Aleksandar Mitrović,Serbia,50,98.4,45.9,Right Foot,Open Play,Normal,False,False,Blocked,0.08318807,6,True,0
+3857259,Cameroon,Serbia,Saša Lukić,Serbia,51,103.0,49.6,Right Foot,Open Play,Half Volley,False,True,Blocked,0.039666813,10,True,0
+3857259,Cameroon,Serbia,Aleksandar Mitrović,Serbia,52,113.6,40.2,Right Foot,Open Play,Normal,False,True,Goal,0.8974681,6,True,1
+3857259,Cameroon,Serbia,Vincent Paté Aboubakar,Cameroon,59,106.5,47.6,Left Foot,Open Play,Normal,False,False,Blocked,0.05176351,7,True,0
+3857259,Cameroon,Serbia,Karl Brillant Toko Ekambi,Cameroon,61,106.4,24.5,Right Foot,Open Play,Normal,False,False,Saved,0.02132554,6,True,0
+3857259,Cameroon,Serbia,Sergej Milinković-Savić,Serbia,62,96.4,47.8,Right Foot,Open Play,Lob,True,False,Off T,0.10917903,5,True,0
+3857259,Cameroon,Serbia,Vincent Paté Aboubakar,Cameroon,62,104.4,49.0,Right Foot,Open Play,Lob,False,False,Goal,0.28323865,5,True,1
+3857259,Cameroon,Serbia,Jean-Eric Maxim Choupo-Moting,Cameroon,65,111.0,37.0,Left Foot,Open Play,Normal,False,True,Goal,0.46942416,4,True,1
+3857259,Cameroon,Serbia,Nikola Milenković,Serbia,69,110.5,45.7,Head,Open Play,Normal,True,False,Wayward,0.0304652,9,True,0
+3857259,Cameroon,Serbia,Aleksandar Mitrović,Serbia,75,110.1,55.7,Right Foot,Open Play,Normal,False,True,Saved,0.10947208,5,True,0
+3857259,Cameroon,Serbia,Sergej Milinković-Savić,Serbia,77,95.2,48.2,Right Foot,Open Play,Normal,False,False,Off T,0.032438725,10,True,0
+3857259,Cameroon,Serbia,Vincent Paté Aboubakar,Cameroon,86,94.0,24.8,Right Foot,Open Play,Normal,False,False,Saved,0.025639288,9,True,0
+3857259,Cameroon,Serbia,Aleksandar Mitrović,Serbia,88,105.1,38.3,Right Foot,Open Play,Normal,False,True,Off T,0.1134657,8,True,0
+3857259,Cameroon,Serbia,Georges-Kévin Nkoudou Mbida,Cameroon,94,103.3,13.7,Right Foot,Free Kick,Normal,False,False,Saved,0.0070103277,11,True,0
+3857259,Cameroon,Serbia,Marko Grujić,Serbia,94,92.3,33.6,Right Foot,Open Play,Half Volley,False,False,Saved,0.027356416,11,True,0
+3857283,Belgium,Morocco,Michy Batshuayi Tunga,Belgium,4,110.0,29.6,Left Foot,Open Play,Normal,False,True,Saved,0.13561569,7,True,0
+3857283,Belgium,Morocco,Kevin De Bruyne,Belgium,15,95.2,30.1,Right Foot,Open Play,Half Volley,False,True,Blocked,0.023734333,11,True,0
+3857283,Belgium,Morocco,Amadou Onana,Belgium,16,114.6,38.6,Head,Open Play,Normal,False,False,Off T,0.22733837,11,True,0
+3857283,Belgium,Morocco,Thomas Meunier,Belgium,18,101.1,27.4,Right Foot,Open Play,Normal,False,False,Saved,0.050302412,9,True,0
+3857283,Belgium,Morocco,Hakim Ziyech,Morocco,20,88.5,52.0,Left Foot,Open Play,Normal,True,False,Off T,0.010982664,11,True,0
+3857283,Belgium,Morocco,Selim Amallah,Morocco,27,106.0,49.7,Right Foot,Open Play,Volley,False,True,Off T,0.054105066,9,True,0
+3857283,Belgium,Morocco,Achraf Hakimi Mouh,Morocco,34,109.4,56.3,Right Foot,Open Play,Normal,True,False,Off T,0.054164495,6,True,0
+3857283,Belgium,Morocco,Kevin De Bruyne,Belgium,34,94.1,42.1,Left Foot,Open Play,Normal,True,False,Blocked,0.021631707,9,True,0
+3857283,Belgium,Morocco,Kevin De Bruyne,Belgium,38,112.6,6.7,Right Foot,Free Kick,Normal,False,False,Off T,0.007375095,11,True,0
+3857283,Belgium,Morocco,Hakim Ziyech,Morocco,49,95.2,48.1,Left Foot,Open Play,Normal,False,False,Saved,0.02991042,8,True,0
+3857283,Belgium,Morocco,Eden Hazard,Belgium,51,104.9,58.7,Right Foot,Open Play,Normal,False,False,Saved,0.009158539,8,True,0
+3857283,Belgium,Morocco,Amadou Onana,Belgium,51,111.4,40.8,Head,Open Play,Normal,True,False,Off T,0.06452631,11,True,0
+3857283,Belgium,Morocco,Sofiane Boufal,Morocco,56,106.6,22.0,Right Foot,Open Play,Normal,False,False,Off T,0.01369968,8,True,0
+3857283,Belgium,Morocco,Noussair Mazraoui,Morocco,60,87.4,35.3,Right Foot,Open Play,Normal,False,True,Off T,0.022188112,11,True,0
+3857283,Belgium,Morocco,Dries Mertens,Belgium,64,97.9,37.7,Right Foot,Open Play,Normal,False,False,Saved,0.065653466,9,True,0
+3857283,Belgium,Morocco,Azzedine Ounahi,Morocco,68,87.6,38.2,Right Foot,Open Play,Normal,False,False,Off T,0.023304239,8,True,0
+3857283,Belgium,Morocco,Romain Saïss,Morocco,72,118.0,36.4,Other,Open Play,Normal,False,False,Goal,0.56495196,11,True,1
+3857283,Belgium,Morocco,Jan Vertonghen,Belgium,81,109.1,37.6,Head,Open Play,Normal,True,False,Off T,0.03727616,9,True,0
+3857283,Belgium,Morocco,Abderrazak Hamdallah,Morocco,90,116.6,28.9,Left Foot,Open Play,Normal,False,False,Saved,0.036752854,5,True,0
+3857283,Belgium,Morocco,Zakaria Aboukhlal,Morocco,91,110.3,46.8,Right Foot,Open Play,Normal,False,True,Goal,0.18104906,7,True,1
+3857286,Qatar,Ecuador,Enner Remberto Valencia Lastra,Ecuador,15,108.1,40.1,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3857286,Qatar,Ecuador,Romario Andrés Ibarra Mina,Ecuador,28,96.5,46.4,Right Foot,Open Play,Normal,True,False,Off T,0.057691004,9,True,0
+3857286,Qatar,Ecuador,Enner Remberto Valencia Lastra,Ecuador,30,109.6,38.0,Head,Open Play,Normal,False,False,Goal,0.08878088,9,True,1
+3857286,Qatar,Ecuador,Abdelkarim Hassan Al Haj Fadlalla,Qatar,32,88.4,22.4,Left Foot,Open Play,Normal,False,False,Off T,0.0062173195,10,True,0
+3857286,Qatar,Ecuador,Almoez Ali Zainalabiddin Abdulla,Qatar,49,113.0,43.7,Head,Open Play,Normal,False,False,Off T,0.21267414,9,True,0
+3857286,Qatar,Ecuador,Angelo Smit Preciado Quiñónez,Ecuador,51,91.7,61.5,Right Foot,Open Play,Normal,False,False,Off T,0.0066099144,11,True,0
+3857286,Qatar,Ecuador,Romario Andrés Ibarra Mina,Ecuador,54,101.9,32.3,Right Foot,Open Play,Normal,False,False,Saved,0.07894745,6,True,0
+3857286,Qatar,Ecuador,Pedro Miguel Correia,Qatar,61,106.5,47.5,Head,Open Play,Normal,True,False,Off T,0.030855335,8,True,0
+3857286,Qatar,Ecuador,Akram Hassan Afif,Qatar,74,92.1,23.1,Right Foot,Open Play,Normal,False,False,Off T,0.009109482,10,True,0
+3857286,Qatar,Ecuador,Mohammed Muntari,Qatar,85,100.2,55.2,Right Foot,Open Play,Half Volley,False,True,Off T,0.045332674,4,True,0
+3857286,Qatar,Ecuador,Kevin José Rodríguez Cortez,Ecuador,94,112.3,37.4,Head,Open Play,Normal,False,False,Off T,0.13848205,9,True,0
+3857300,Argentina,Saudi Arabia,Lionel Andrés Messi Cuccittini,Argentina,1,104.5,44.5,Left Foot,Open Play,Normal,False,True,Saved,0.15308252,10,True,0
+3857300,Argentina,Saudi Arabia,Lionel Andrés Messi Cuccittini,Argentina,9,108.0,40.0,Left Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3857300,Argentina,Saudi Arabia,Alejandro Darío Gómez,Argentina,20,98.4,20.2,Right Foot,Open Play,Normal,False,False,Off T,0.011924569,10,True,0
+3857300,Argentina,Saudi Arabia,Lautaro Javier Martínez,Argentina,41,113.2,33.8,Head,Open Play,Normal,False,False,Blocked,0.0877444,11,True,0
+3857300,Argentina,Saudi Arabia,Rodrigo Javier De Paul,Argentina,41,101.1,41.8,Right Foot,Open Play,Half Volley,False,True,Off T,0.050540753,11,True,0
+3857300,Argentina,Saudi Arabia,Saleh Khalid Al Shehri,Saudi Arabia,47,108.0,29.6,Left Foot,Open Play,Normal,False,False,Goal,0.080592275,5,True,1
+3857300,Argentina,Saudi Arabia,Nawaf Shaker Al Abid,Saudi Arabia,52,104.9,54.1,Left Foot,Open Play,Normal,False,False,Blocked,0.040064447,7,True,0
+3857300,Argentina,Saudi Arabia,Salem Mohammed Al Dawsari,Saudi Arabia,52,102.4,25.3,Right Foot,Open Play,Normal,False,False,Goal,0.03280492,9,True,1
+3857300,Argentina,Saudi Arabia,Lisandro Martínez,Argentina,62,111.1,39.9,Right Foot,Open Play,Normal,False,True,Blocked,0.33156127,9,True,0
+3857300,Argentina,Saudi Arabia,Nicolás Alejandro Tagliafico,Argentina,62,116.1,37.2,Other,Open Play,Normal,False,False,Saved,0.63619345,8,True,0
+3857300,Argentina,Saudi Arabia,Lautaro Javier Martínez,Argentina,68,116.5,31.1,Head,Open Play,Normal,True,False,Off T,0.077176735,11,True,0
+3857300,Argentina,Saudi Arabia,Ángel Fabián Di María Hernández,Argentina,71,111.4,54.4,Right Foot,Open Play,Normal,False,False,Saved,0.0639515,8,True,0
+3857300,Argentina,Saudi Arabia,Ángel Fabián Di María Hernández,Argentina,73,86.7,57.3,Left Foot,Open Play,Half Volley,False,False,Blocked,0.015201165,10,True,0
+3857300,Argentina,Saudi Arabia,Enzo Fernandez,Argentina,75,108.2,39.6,Head,Open Play,Normal,False,False,Off T,0.036932193,11,True,0
+3857300,Argentina,Saudi Arabia,Lionel Andrés Messi Cuccittini,Argentina,79,92.8,47.1,Left Foot,Free Kick,Normal,False,False,Off T,0.056788407,11,True,0
+3857300,Argentina,Saudi Arabia,Lionel Andrés Messi Cuccittini,Argentina,83,113.6,32.2,Head,Open Play,Normal,False,False,Saved,0.077553175,5,True,0
+3857300,Argentina,Saudi Arabia,Nicolás Hernán Otamendi,Argentina,90,109.5,37.8,Head,Open Play,Normal,True,False,Wayward,0.048093256,11,True,0
+3857300,Argentina,Saudi Arabia,Julián Álvarez,Argentina,100,112.5,33.2,Head,Open Play,Normal,True,False,Saved,0.061390053,8,True,0
+3857299,South Korea,Ghana,Gue-Sung Cho,South Korea,3,111.9,44.7,Left Foot,Open Play,Normal,True,True,Blocked,0.09163986,9,True,0
+3857299,South Korea,Ghana,Woo-Yeong Jeong,South Korea,7,96.7,49.1,Right Foot,Open Play,Normal,False,False,Blocked,0.03008143,11,True,0
+3857299,South Korea,Ghana,Min Jae Kim,South Korea,7,114.5,47.9,Head,Open Play,Normal,False,False,Wayward,0.059008703,11,True,0
+3857299,South Korea,Ghana,In-Beom Hwang,South Korea,7,95.7,54.9,Right Foot,Open Play,Normal,False,False,Blocked,0.019586006,11,True,0
+3857299,South Korea,Ghana,Gue-Sung Cho,South Korea,17,115.4,30.4,Head,Open Play,Normal,False,False,Blocked,0.055939306,11,True,0
+3857299,South Korea,Ghana,Mohamed Salisu,Ghana,23,115.5,37.9,Left Foot,Open Play,Half Volley,False,True,Goal,0.4040968,11,True,1
+3857299,South Korea,Ghana,Mohammed Kudus,Ghana,33,113.1,41.8,Head,Open Play,Normal,False,False,Goal,0.20083603,8,True,1
+3857299,South Korea,Ghana,Woo-Young Jung,South Korea,44,100.6,20.0,Right Foot,Open Play,Normal,False,False,Off T,0.010946972,11,True,0
+3857299,South Korea,Ghana,Thomas Teye Partey,Ghana,49,118.3,36.2,Head,Open Play,Normal,True,False,Off T,0.21468838,10,True,0
+3857299,South Korea,Ghana,Tariq Lamptey,Ghana,49,104.8,52.1,Left Foot,Open Play,Normal,False,False,Off T,0.07450179,8,True,0
+3857299,South Korea,Ghana,Gue-Sung Cho,South Korea,52,111.6,36.7,Head,Open Play,Normal,False,False,Saved,0.07677545,8,True,0
+3857299,South Korea,Ghana,Gue-Sung Cho,South Korea,57,112.6,38.4,Head,Open Play,Normal,False,False,Goal,0.23484395,8,True,1
+3857299,South Korea,Ghana,Gue-Sung Cho,South Korea,60,115.5,43.7,Head,Open Play,Normal,True,False,Goal,0.16237147,9,True,1
+3857299,South Korea,Ghana,Iñaki Williams Arthuer,Ghana,67,109.2,32.5,Right Foot,Open Play,Normal,False,True,Wayward,0.10557394,8,True,0
+3857299,South Korea,Ghana,Mohammed Kudus,Ghana,67,108.4,48.6,Left Foot,Open Play,Normal,False,True,Goal,0.15416233,7,True,1
+3857299,South Korea,Ghana,Kang-In Lee,South Korea,74,90.9,45.4,Left Foot,Free Kick,Normal,False,False,Saved,0.034794893,11,True,0
+3857299,South Korea,Ghana,Heung-Min Son,South Korea,75,110.9,29.2,Right Foot,Open Play,Normal,False,False,Blocked,0.065267496,9,True,0
+3857299,South Korea,Ghana,Kang-In Lee,South Korea,75,114.2,56.1,Left Foot,Open Play,Normal,False,False,Blocked,0.011154885,8,True,0
+3857299,South Korea,Ghana,Jin-Su Kim,South Korea,75,112.0,30.1,Left Foot,Open Play,Volley,False,True,Blocked,0.19109753,6,True,0
+3857299,South Korea,Ghana,Salis Abdul Samed,Ghana,82,96.1,40.1,Right Foot,Open Play,Volley,False,True,Off T,0.026676558,11,True,0
+3857299,South Korea,Ghana,Jin-Su Kim,South Korea,83,107.7,23.5,Left Foot,Open Play,Normal,False,False,Off T,0.03964235,9,True,0
+3857299,South Korea,Ghana,Jin-Su Kim,South Korea,85,112.0,33.2,Head,Open Play,Normal,True,False,Wayward,0.054534186,7,True,0
+3857299,South Korea,Ghana,Heung-Min Son,South Korea,90,109.6,28.5,Right Foot,Open Play,Normal,False,False,Blocked,0.060233038,9,True,0
+3857299,South Korea,Ghana,Young-Gwon Kim,South Korea,90,103.6,37.6,Left Foot,Open Play,Normal,False,False,Blocked,0.064945966,9,True,0
+3857299,South Korea,Ghana,Sang-Ho Na,South Korea,90,113.0,49.3,Head,Open Play,Normal,True,False,Saved,0.05996953,8,True,0
+3857299,South Korea,Ghana,Gue-Sung Cho,South Korea,93,111.6,23.1,Left Foot,Open Play,Normal,False,True,Saved,0.014336902,10,True,0
+3857299,South Korea,Ghana,Kang-In Lee,South Korea,99,98.5,56.8,Left Foot,Open Play,Normal,False,False,Off T,0.025138553,11,True,0
+3857299,South Korea,Ghana,Kyung-Won Kwon,South Korea,100,83.8,54.1,Left Foot,Open Play,Normal,False,False,Blocked,0.005484339,11,True,0
+3857293,Ghana,Uruguay,Jordan Ayew,Ghana,15,101.8,36.6,Right Foot,Open Play,Normal,True,False,Saved,0.07146578,9,True,0
+3857293,Ghana,Uruguay,André Ayew Pelé,Ghana,20,108.0,40.0,Left Foot,Penalty,Normal,False,False,Saved,0.7835,0,False,0
+3857293,Ghana,Uruguay,Darwin Gabriel Núñez Ribeiro,Uruguay,22,106.8,29.0,Right Foot,Open Play,Lob,False,True,Blocked,0.15781382,7,True,0
+3857293,Ghana,Uruguay,Luis Alberto Suárez Díaz,Uruguay,25,108.6,33.4,Right Foot,Open Play,Normal,False,False,Saved,0.2733873,7,True,0
+3857293,Ghana,Uruguay,Giorgian Daniel De Arrascaeta Benedetti,Uruguay,25,118.0,42.7,Head,Open Play,Normal,False,False,Goal,0.71106935,7,True,1
+3857293,Ghana,Uruguay,Giorgian Daniel De Arrascaeta Benedetti,Uruguay,31,110.8,31.2,Right Foot,Open Play,Volley,True,True,Goal,0.16736692,7,True,1
+3857293,Ghana,Uruguay,Mohammed Kudus,Ghana,36,94.7,45.8,Left Foot,Open Play,Normal,False,False,Blocked,0.041819587,8,True,0
+3857293,Ghana,Uruguay,José María Giménez de Vargas,Uruguay,49,106.5,42.5,Head,Open Play,Normal,True,False,Off T,0.03238874,10,True,0
+3857293,Ghana,Uruguay,Osman Bukari,Ghana,45,104.7,50.8,Right Foot,Open Play,Half Volley,False,False,Off T,0.08441304,8,True,0
+3857293,Ghana,Uruguay,Facundo Pellistri Rebollo,Uruguay,64,107.5,33.2,Right Foot,Open Play,Normal,False,False,Off T,0.099497445,9,True,0
+3857293,Ghana,Uruguay,Federico Santiago Valverde Dipetta,Uruguay,69,92.5,22.5,Right Foot,Open Play,Volley,False,True,Saved,0.0066686436,10,True,0
+3857293,Ghana,Uruguay,Federico Santiago Valverde Dipetta,Uruguay,69,93.0,21.1,Right Foot,Open Play,Normal,False,False,Off T,0.008103582,11,True,0
+3857293,Ghana,Uruguay,Mohammed Kudus,Ghana,70,95.7,47.2,Right Foot,Open Play,Normal,False,False,Off T,0.04665373,9,True,0
+3857293,Ghana,Uruguay,Federico Santiago Valverde Dipetta,Uruguay,76,59.0,4.0,Right Foot,Open Play,Normal,False,False,Off T,0.003913026,11,True,0
+3857293,Ghana,Uruguay,Antoine Semenyo,Ghana,78,109.6,28.0,Left Foot,Open Play,Normal,False,False,Off T,0.12024433,9,True,0
+3857293,Ghana,Uruguay,Mohammed Kudus,Ghana,80,96.8,42.8,Left Foot,Open Play,Normal,False,False,Saved,0.05586675,9,True,0
+3857293,Ghana,Uruguay,Mohammed Kudus,Ghana,94,108.0,43.6,Left Foot,Open Play,Half Volley,False,False,Blocked,0.10750313,7,True,0
+3857293,Ghana,Uruguay,Maximiliano Gómez González,Uruguay,94,93.0,49.4,Right Foot,Open Play,Normal,False,False,Saved,0.030132728,5,True,0
+3857293,Ghana,Uruguay,Kamaldeen Sulemana,Ghana,95,99.5,50.6,Right Foot,Open Play,Normal,False,False,Saved,0.081227794,6,True,0
+3857293,Ghana,Uruguay,Sebastián Coates Nión,Uruguay,96,108.8,43.0,Right Foot,Open Play,Normal,False,True,Off T,0.103292696,6,True,0
+3857293,Ghana,Uruguay,Diego Nicolás De La Cruz Arcosa,Uruguay,99,91.4,33.9,Right Foot,Free Kick,Normal,False,False,Saved,0.0429242,10,True,0
+3857291,Spain,Costa Rica,Daniel Olmo Carvajal,Spain,4,112.4,45.9,Right Foot,Open Play,Volley,False,True,Off T,0.20824905,8,True,0
+3857291,Spain,Costa Rica,Marco Asensio Willemsen,Spain,8,102.5,40.7,Left Foot,Open Play,Normal,False,True,Off T,0.1501565,9,True,0
+3857291,Spain,Costa Rica,Daniel Olmo Carvajal,Spain,10,112.3,39.3,Right Foot,Open Play,Lob,False,False,Goal,0.48925844,9,True,1
+3857291,Spain,Costa Rica,Marco Asensio Willemsen,Spain,20,105.8,33.4,Left Foot,Open Play,Half Volley,False,True,Goal,0.09218961,8,True,1
+3857291,Spain,Costa Rica,Ferrán Torres García,Spain,30,108.1,40.1,Right Foot,Penalty,Normal,False,False,Goal,0.7835,0,False,1
+3857291,Spain,Costa Rica,Marco Asensio Willemsen,Spain,42,91.7,29.8,Left Foot,Open Play,Normal,False,False,Blocked,0.015886325,10,True,0
+3857291,Spain,Costa Rica,Marco Asensio Willemsen,Spain,49,110.5,30.5,Left Foot,Open Play,Normal,False,False,Off T,0.04809784,8,True,0
+3857291,Spain,Costa Rica,Marco Asensio Willemsen,Spain,47,100.5,45.7,Left Foot,Open Play,Normal,False,False,Off T,0.08547543,8,True,0
+3857291,Spain,Costa Rica,Ferrán Torres García,Spain,53,114.7,49.4,Left Foot,Open Play,Normal,False,False,Goal,0.10498973,9,True,1
+3857291,Spain,Costa Rica,Daniel Olmo Carvajal,Spain,61,92.0,25.7,Right Foot,Open Play,Normal,False,False,Off T,0.017297672,10,True,0
+3857291,Spain,Costa Rica,Álvaro Borja Morata Martín,Spain,62,112.0,54.0,Right Foot,Open Play,Normal,False,False,Off T,0.06487478,5,True,0
+3857291,Spain,Costa Rica,Daniel Olmo Carvajal,Spain,69,110.3,29.3,Head,Open Play,Normal,False,False,Saved,0.033574425,8,True,0
+3857291,Spain,Costa Rica,Pablo Martín Páez Gavira,Spain,73,103.0,45.8,Right Foot,Open Play,Volley,False,True,Goal,0.056229107,8,True,1
+3857291,Spain,Costa Rica,Carlos Soler Barragán,Spain,89,109.7,40.1,Right Foot,Open Play,Normal,False,True,Goal,0.33333436,9,True,1
+3857291,Spain,Costa Rica,Álvaro Borja Morata Martín,Spain,91,104.0,36.4,Left Foot,Open Play,Normal,False,True,Goal,0.16366571,10,True,1
+3857291,Spain,Costa Rica,Carlos Soler Barragán,Spain,95,102.5,42.5,Right Foot,Open Play,Normal,False,True,Off T,0.10654532,8,True,0
+3857291,Spain,Costa Rica,Carlos Soler Barragán,Spain,97,103.5,16.7,Right Foot,Free Kick,Normal,False,False,Blocked,0.008599174,11,True,0
+3857281,Croatia,Canada,Alphonso Davies,Canada,1,109.6,36.4,Head,Open Play,Normal,True,False,Goal,0.08130363,8,True,1
+3857281,Croatia,Canada,Marko Livaja,Croatia,21,109.5,36.8,Right Foot,Open Play,Normal,False,True,Saved,0.4341785,8,True,0
+3857281,Croatia,Canada,Marko Livaja,Croatia,34,109.9,50.0,Right Foot,Open Play,Normal,False,False,Saved,0.24546398,6,True,0
+3857281,Croatia,Canada,Andrej Kramarić,Croatia,35,114.1,29.4,Left Foot,Open Play,Normal,False,True,Goal,0.14639324,10,True,1
+3857281,Croatia,Canada,Marko Livaja,Croatia,43,101.0,39.1,Right Foot,Open Play,Normal,False,False,Goal,0.13916126,9,True,1
+3857281,Croatia,Canada,Andrej Kramarić,Croatia,46,98.7,33.1,Left Foot,Open Play,Normal,False,False,Off T,0.059277993,7,True,0
+3857281,Croatia,Canada,Jonathan Osorio,Canada,48,98.3,50.1,Right Foot,Open Play,Normal,False,False,Off T,0.03829635,10,True,0
+3857281,Croatia,Canada,Andrej Kramarić,Croatia,53,108.2,42.1,Right Foot,Open Play,Normal,False,True,Saved,0.24875651,8,True,0
+3857281,Croatia,Canada,Jonathan David,Canada,55,96.4,39.9,Right Foot,Open Play,Normal,False,True,Saved,0.052886155,9,True,0
+3857281,Croatia,Canada,Tajon Buchanan,Canada,57,99.8,52.9,Right Foot,Open Play,Normal,False,False,Blocked,0.023891453,8,True,0
+3857281,Croatia,Canada,Alphonso Davies,Canada,62,101.1,59.8,Left Foot,Free Kick,Normal,False,False,Blocked,0.011981465,11,True,0
+3857281,Croatia,Canada,Andrej Kramarić,Croatia,69,106.8,47.1,Left Foot,Open Play,Normal,True,False,Goal,0.10933437,10,True,1
+3857281,Croatia,Canada,Andrej Kramarić,Croatia,71,115.1,46.8,Left Foot,Open Play,Half Volley,False,True,Wayward,0.1355834,9,True,0
+3857281,Croatia,Canada,David Junior Hoilett,Canada,76,92.2,33.0,Right Foot,Open Play,Normal,False,False,Off T,0.019849088,10,True,0
+3857281,Croatia,Canada,Ivan Perišić,Croatia,77,115.3,26.9,Left Foot,Open Play,Normal,False,False,Saved,0.031612467,7,True,0
+3857281,Croatia,Canada,Marcelo Brozović,Croatia,77,110.3,42.6,Left Foot,Open Play,Normal,False,True,Saved,0.30414897,7,True,0
+3857281,Croatia,Canada,Ivan Perišić,Croatia,81,96.0,26.3,Left Foot,Open Play,Normal,False,False,Off T,0.02367336,9,True,0
+3857281,Croatia,Canada,Mislav Oršić,Croatia,89,98.2,35.1,Right Foot,Open Play,Normal,False,True,Saved,0.045590583,7,True,0
+3857281,Croatia,Canada,David Junior Hoilett,Canada,92,98.1,33.5,Right Foot,Open Play,Half Volley,False,True,Blocked,0.03737635,10,True,0
+3857281,Croatia,Canada,David Junior Hoilett,Canada,92,99.5,26.7,Right Foot,Open Play,Volley,False,False,Off T,0.02121069,11,True,0
+3857281,Croatia,Canada,Lovro Majer,Croatia,93,109.2,45.4,Left Foot,Open Play,Normal,False,True,Goal,0.68703645,2,True,1
+3857280,Cameroon,Brazil,Frederico Rodrigues Santos,Brazil,1,108.7,38.6,Left Foot,Open Play,Normal,False,True,Wayward,0.29454654,9,True,0
+3857280,Cameroon,Brazil,Antony Matheus dos Santos,Brazil,1,103.3,25.5,Left Foot,Open Play,Normal,False,False,Wayward,0.038875267,11,True,0
+3857280,Cameroon,Brazil,Gabriel Teodoro Martinelli Silva,Brazil,13,111.8,34.5,Head,Open Play,Normal,False,False,Saved,0.12449543,7,True,0
+3857280,Cameroon,Brazil,Gabriel Fernando de Jesus,Brazil,14,113.4,48.9,Head,Open Play,Normal,False,False,Off T,0.044797283,10,True,0
+3857280,Cameroon,Brazil,Frederico Rodrigues Santos,Brazil,21,107.6,39.2,Right Foot,Open Play,Half Volley,False,True,Blocked,0.083684884,10,True,0
+3857280,Cameroon,Brazil,Rodrygo Silva de Goes,Brazil,29,94.0,42.7,Right Foot,Free Kick,Normal,False,False,Blocked,0.0651609,11,True,0
+3857280,Cameroon,Brazil,Daniel Alves da Silva,Brazil,33,96.7,29.3,Right Foot,Free Kick,Normal,False,False,Off T,0.06485747,11,True,0
+3857280,Cameroon,Brazil,Antony Matheus dos Santos,Brazil,37,105.6,52.3,Left Foot,Open Play,Normal,False,False,Saved,0.033440635,7,True,0
+3857280,Cameroon,Brazil,Gabriel Teodoro Martinelli Silva,Brazil,45,101.3,45.2,Right Foot,Open Play,Normal,False,False,Saved,0.047920834,8,True,0
+3857280,Cameroon,Brazil,Rodrygo Silva de Goes,Brazil,46,107.8,50.0,Right Foot,Open Play,Normal,True,True,Off T,0.06651591,9,True,0
+3857280,Cameroon,Brazil,Bryan Mbeumo,Cameroon,47,113.5,47.4,Head,Open Play,Normal,False,False,Saved,0.11827337,8,True,0
+3857280,Cameroon,Brazil,Vincent Paté Aboubakar,Cameroon,50,109.5,54.0,Right Foot,Open Play,Normal,False,True,Off T,0.07058843,11,True,0
+3857280,Cameroon,Brazil,Gabriel Fernando de Jesus,Brazil,52,111.9,36.3,Right Foot,Open Play,Normal,False,True,Saved,0.27918908,8,True,0
+3857280,Cameroon,Brazil,Pierre Kunde Malong,Cameroon,53,91.8,17.8,Right Foot,Open Play,Normal,False,False,Off T,0.006493906,10,True,0
+3857280,Cameroon,Brazil,Gabriel Teodoro Martinelli Silva,Brazil,55,108.9,25.7,Right Foot,Open Play,Normal,False,False,Saved,0.038835723,6,True,0
+3857280,Cameroon,Brazil,Éder Gabriel Militão,Brazil,56,105.3,39.2,Left Foot,Open Play,Half Volley,False,False,Saved,0.075584605,10,True,0
+3857280,Cameroon,Brazil,Antony Matheus dos Santos,Brazil,57,101.0,51.2,Left Foot,Open Play,Normal,False,False,Saved,0.037848417,8,True,0
+3857280,Cameroon,Brazil,Bruno Guimarães Rodriguez Moura,Brazil,72,99.9,37.6,Right Foot,Open Play,Normal,True,False,Off T,0.086029716,8,True,0
+3857280,Cameroon,Brazil,Jules Olivier Ntcham,Cameroon,77,92.8,35.5,Right Foot,Open Play,Normal,False,False,Saved,0.03332142,9,True,0
+3857280,Cameroon,Brazil,Vincent Paté Aboubakar,Cameroon,79,104.1,25.5,Right Foot,Open Play,Normal,False,False,Blocked,0.042308386,10,True,0
+3857280,Cameroon,Brazil,Christopher Wooh,Cameroon,80,106.3,39.9,Right Foot,Open Play,Half Volley,False,True,Wayward,0.05692788,11,True,0
+3857280,Cameroon,Brazil,Bruno Guimarães Rodriguez Moura,Brazil,83,114.9,44.0,Right Foot,Open Play,Normal,True,True,Blocked,0.14917652,8,True,0
+3857280,Cameroon,Brazil,Pedro Guilherme Abreu dos Santos,Brazil,88,104.2,47.1,Left Foot,Open Play,Normal,True,False,Off T,0.18481041,11,True,0
+3857280,Cameroon,Brazil,Vincent Paté Aboubakar,Cameroon,91,106.7,40.7,Head,Open Play,Normal,False,False,Goal,0.05544736,8,True,1
+3857280,Cameroon,Brazil,Pedro Guilherme Abreu dos Santos,Brazil,95,108.8,37.5,Head,Open Play,Normal,False,False,Off T,0.07645427,9,True,0
+3857280,Cameroon,Brazil,Bruno Guimarães Rodriguez Moura,Brazil,96,112.9,39.8,Head,Open Play,Normal,False,False,Saved,0.17098139,10,True,0
+3857280,Cameroon,Brazil,Gabriel Teodoro Martinelli Silva,Brazil,97,115.1,36.0,Head,Open Play,Normal,False,False,Off T,0.1945778,9,True,0
+3857280,Cameroon,Brazil,Bruno Guimarães Rodriguez Moura,Brazil,98,114.1,35.3,Right Foot,Open Play,Half Volley,False,True,Off T,0.22043578,9,True,0
+3857279,France,Australia,Ousmane Dembélé,France,1,95.0,47.8,Left Foot,Open Play,Volley,False,True,Blocked,0.018982504,11,True,0
+3857279,France,Australia,Riley McGree,Australia,2,89.5,39.1,Right Foot,Open Play,Normal,False,False,Off T,0.030384658,9,True,0
+3857279,France,Australia,Craig Goodwin,Australia,8,114.2,31.3,Left Foot,Open Play,Half Volley,False,True,Goal,0.19147108,6,True,1
+3857279,France,Australia,Theo Bernard François Hernández,France,12,92.7,34.0,Left Foot,Open Play,Volley,False,True,Wayward,0.017692888,11,True,0
+3857279,France,Australia,Mitchell Thomas Duke,Australia,21,91.1,46.9,Right Foot,Open Play,Normal,False,False,Off T,0.017896876,8,True,0
+3857279,France,Australia,Antoine Griezmann,France,25,112.1,52.7,Right Foot,Open Play,Half Volley,False,False,Blocked,0.034694295,10,True,0
+3857279,France,Australia,Adrien Rabiot,France,26,111.6,42.0,Head,Open Play,Normal,False,False,Goal,0.16905431,10,True,1
+3857279,France,Australia,Olivier Giroud,France,28,112.3,39.8,Head,Open Play,Normal,True,False,Off T,0.17925091,11,True,0
+3857279,France,Australia,Olivier Giroud,France,31,110.5,39.2,Right Foot,Open Play,Normal,False,True,Goal,0.77927965,6,True,1
+3857279,France,Australia,Kylian Mbappé Lottin,France,36,105.0,47.2,Right Foot,Open Play,Half Volley,False,True,Blocked,0.08709453,9,True,0
+3857279,France,Australia,Olivier Giroud,France,36,104.5,38.9,Right Foot,Open Play,Half Volley,False,True,Off T,0.14067347,9,True,0
+3857279,France,Australia,Ousmane Dembélé,France,39,106.5,38.2,Right Foot,Open Play,Half Volley,False,True,Off T,0.08098688,10,True,0
+3857279,France,Australia,Antoine Griezmann,France,41,99.5,47.5,Left Foot,Open Play,Normal,False,True,Off T,0.04884043,11,True,0
+3857279,France,Australia,Kylian Mbappé Lottin,France,44,112.9,40.2,Right Foot,Open Play,Volley,False,True,Off T,0.5517509,7,True,0
+3857279,France,Australia,Jackson Irvine,Australia,46,110.1,43.4,Head,Open Play,Normal,False,False,Post,0.083539926,8,True,0
+3857279,France,Australia,Aurélien Djani Tchouaméni,France,49,96.3,40.8,Right Foot,Open Play,Normal,False,True,Blocked,0.035826564,10,True,0
+3857279,France,Australia,Olivier Giroud,France,49,111.6,44.2,Left Foot,Open Play,Overhead Kick,False,True,Off T,0.07860331,8,True,0
+3857279,France,Australia,Kylian Mbappé Lottin,France,60,107.5,31.1,Right Foot,Open Play,Normal,False,True,Blocked,0.12751806,10,True,0
+3857279,France,Australia,Kylian Mbappé Lottin,France,62,109.2,30.1,Left Foot,Open Play,Normal,False,False,Blocked,0.07606661,9,True,0
+3857279,France,Australia,Ibrahima Konaté,France,62,113.0,40.0,Head,Open Play,Normal,True,False,Off T,0.096129,11,True,0
+3857279,France,Australia,Kylian Mbappé Lottin,France,63,108.0,25.2,Right Foot,Open Play,Normal,False,False,Blocked,0.027555656,8,True,0
+3857279,France,Australia,Antoine Griezmann,France,66,105.3,36.2,Left Foot,Open Play,Normal,False,True,Blocked,0.17584424,9,True,0
+3857279,France,Australia,Kylian Mbappé Lottin,France,66,115.7,24.7,Left Foot,Open Play,Normal,False,True,Wayward,0.013371275,9,True,0
+3857279,France,Australia,Kylian Mbappé Lottin,France,67,113.5,42.2,Head,Open Play,Normal,True,False,Goal,0.14142905,11,True,1
+3857279,France,Australia,Olivier Giroud,France,70,113.5,42.6,Head,Open Play,Normal,False,False,Goal,0.16888039,9,True,1
+3857279,France,Australia,Ibrahima Konaté,France,89,112.1,41.4,Head,Open Play,Normal,False,False,Saved,0.07988335,11,True,0
+3857279,France,Australia,Theo Bernard François Hernández,France,90,112.8,32.1,Head,Open Play,Normal,True,False,Saved,0.041087516,8,True,0
+3857262,South Korea,Portugal,Ricardo Jorge Luz Horta,Portugal,4,113.6,47.0,Right Foot,Open Play,Normal,False,True,Goal,0.29158956,8,True,1
+3857262,South Korea,Portugal,João Pedro Cavaco Cancelo,Portugal,14,117.5,20.6,Right Foot,Open Play,Normal,False,False,Saved,0.010523141,9,True,0
+3857262,South Korea,Portugal,Heung-Min Son,South Korea,15,108.5,21.6,Right Foot,Open Play,Normal,False,False,Blocked,0.011031977,10,True,0
+3857262,South Korea,Portugal,Gue-Sung Cho,South Korea,16,111.1,32.0,Head,Open Play,Normal,False,False,Saved,0.040536147,11,True,0
+3857262,South Korea,Portugal,Young-Gwon Kim,South Korea,26,116.7,38.0,Left Foot,Open Play,Half Volley,False,True,Goal,0.6242964,11,True,1
+3857262,South Korea,Portugal,In-Beom Hwang,South Korea,30,98.2,31.4,Left Foot,Open Play,Normal,False,True,Blocked,0.020656463,10,True,0
+3857262,South Korea,Portugal,José Diogo Dalot Teixeira,Portugal,33,92.8,40.0,Left Foot,Open Play,Normal,False,False,Saved,0.036435805,7,True,0
+3857262,South Korea,Portugal,Vitor Machado Ferreira,Portugal,34,91.6,45.7,Right Foot,Open Play,Half Volley,False,True,Saved,0.017112639,11,True,0
+3857262,South Korea,Portugal,Cristiano Ronaldo dos Santos Aveiro,Portugal,36,110.6,56.3,Right Foot,Open Play,Normal,False,True,Blocked,0.022429451,8,True,0
+3857262,South Korea,Portugal,Heung-Min Son,South Korea,39,94.6,44.2,Left Foot,Open Play,Half Volley,False,False,Saved,0.024709688,10,True,0
+3857262,South Korea,Portugal,Matheus Luiz Nunes,Portugal,40,92.6,58.9,Right Foot,Open Play,Normal,False,False,Off T,0.007849269,11,True,0
+3857262,South Korea,Portugal,Vitor Machado Ferreira,Portugal,41,97.8,46.9,Right Foot,Open Play,Normal,False,False,Saved,0.03675865,10,True,0
+3857262,South Korea,Portugal,Cristiano Ronaldo dos Santos Aveiro,Portugal,41,112.7,35.0,Head,Open Play,Diving Header,False,False,Off T,0.28873095,7,True,0
+3857262,South Korea,Portugal,Ricardo Jorge Luz Horta,Portugal,43,104.3,43.4,Left Foot,Open Play,Normal,False,False,Saved,0.11468789,10,True,0
+3857262,South Korea,Portugal,Ricardo Jorge Luz Horta,Portugal,46,101.8,45.2,Right Foot,Open Play,Normal,False,False,Blocked,0.052517958,8,True,0
+3857262,South Korea,Portugal,Heung-Min Son,South Korea,55,104.5,54.7,Right Foot,Open Play,Normal,False,True,Blocked,0.023785131,6,True,0
+3857262,South Korea,Portugal,Jae-Sung Lee,South Korea,56,97.9,50.9,Left Foot,Open Play,Volley,False,True,Off T,0.021393217,11,True,0
+3857262,South Korea,Portugal,Heung-Min Son,South Korea,65,98.1,47.1,Left Foot,Open Play,Normal,False,False,Saved,0.039930075,10,True,0
+3857262,South Korea,Portugal,In-Beom Hwang,South Korea,66,98.4,35.1,Left Foot,Open Play,Normal,False,False,Saved,0.100738145,8,True,0
+3857262,South Korea,Portugal,Heung-Min Son,South Korea,69,111.1,52.8,Right Foot,Open Play,Volley,False,True,Blocked,0.04621987,8,True,0
+3857262,South Korea,Portugal,Rafael Alexandre Conceição Leão,Portugal,71,94.1,55.0,Right Foot,Open Play,Normal,False,False,Off T,0.029762346,8,True,0
+3857262,South Korea,Portugal,Kang-In Lee,South Korea,73,88.0,49.4,Left Foot,Free Kick,Normal,False,False,Off T,0.023724081,11,True,0
+3857262,South Korea,Portugal,João Maria Lobo Alves Palhinha Gonçalves,Portugal,80,88.8,40.2,Right Foot,Open Play,Normal,False,False,Blocked,0.021024177,9,True,0
+3857262,South Korea,Portugal,João Pedro Cavaco Cancelo,Portugal,89,112.1,25.0,Left Foot,Open Play,Normal,False,False,Blocked,0.04430043,10,True,0
+3857262,South Korea,Portugal,Hee-Chan Hwang,South Korea,90,108.3,44.6,Right Foot,Open Play,Normal,False,True,Goal,0.42196128,9,True,1
