@@ -6,6 +6,8 @@ models (a logistic regression baseline and a PyTorch neural net), and a
 React/TypeScript frontend that visualizes every shot on a pitch and lets you
 click anywhere to get a live prediction.
 
+**[→ Live interactive demo](https://claude.ai/code/artifact/7945cded-efa0-4f5f-86fc-2e2f6d4543ed)** — no setup needed, every prediction runs client-side off the actual trained model weights.
+
 ## Why this exists
 
 A small, honest demonstration of applied ML in football analytics: real data,
